@@ -1,0 +1,848 @@
+# notice commission des sondages
+# source_pdf: archives/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf
+# extraction: pdfplumber (layout=True)
+
+--- page 1 ---
+
+Les  intentions    de  vote   à l’élection    présidentielle
+
+                                     Notice    technique      détaillée
+
+           FD N°122961
+           Contact Ifop :
+
+           Frédéric Dabi
+           Département Opinion et Stratégies d'Entreprise
+           TEL : 01 45 84 14 44
+           prenom.nom@ifop.com
+           NOVEMBRE 2026
+
+--- page 2 ---
+
+Méthodologie
+
+        Ce document présente les résultats d’une étude réalisée par l’Ifop. Elle respecte fidèlement
+
+        les principes scientifiques et déontologiques de l’enquête par sondage. Les enseignements
+        qu’elle indique reflètent un état de l’opinion à l’instant de sa réalisation et non pas une
+        prédiction.
+
+        Aucune publication totale ou partielle ne peut être faite sans l’accord exprès de l’Ifop.
+
+         Etude réalisée par Ifop-Fiducial pour LCI, Le Figaro et Sud
+         Radio
+
+             Echantillon    L’enquête a été menée auprès d’un échantillon de 1 694 personnes
+
+                            inscrites sur les listes électorales, extrait d’un échantillon de
+                            1 820 personnes, représentatif de la population française âgée de
+
+                            18 ans et plus.
+
+            Méthodologie
+                            La représentativité de l’échantillon a été assurée par la méthode
+                            des quotas (sexe, âge, profession de la personne interrogée) après
+
+                            stratification par région et catégorie d'agglomération.
+
+            Mode de recueil
+                            Les interviews ont été réalisées par questionnaire auto-administré
+
+                            en ligne du 27 novembre au 30 novembre 2026.
+
+        Nota Bene : Conditions d’interrogation : Les questions ont été placées à la suite des questions permettant
+        d’établir les quotas.
+
+        Tout interviewé ayant complété un questionnaire a obtenu des points cumulables pour une valeur inférieure
+        à 1 euro.
+          •  L’enquête a fait l’objet d’un redressement sociodémographique (données INSEE 2022) et d’un
+             redressement politique sur la base de la reconstitution des votes suivants : présidentielle 2022 1er
+             tour, européennes 2024, législatives 2024 1er tour
+
+               La présente notice est consultable sur le site de la commission des sondages
+
+        NOTICE TECHNIQUE                                                  2
+
+        Les intentions de vote à l’élection présidentielle  Novembre 2026
+
+--- page 3 ---
+
+Précision  relative  aux marges   d’erreur
+
+        La théorie statistique permet de mesurer l’incertitude à attacher à chaque résultat
+        d’une enquête. Cette incertitude s’exprime par un intervalle de confiance situé de
+
+        part et d’autre de la valeur observée et dans lequel la vraie valeur a une probabilité
+        déterminée de se trouver. Cette incertitude, communément appelée « marge
+        d’erreur », varie en fonction de la taille de l’échantillon et du pourcentage observé
+
+        comme le montre le tableau ci-dessous :
+
+                   INTERVALLE  DE CONFIANCE  A 95% DE CHANCE
+
+                  Si le pourcentage trouvé est…
+          Taille de 5 ou 95% 10 ou 90% 20 ou 80% 30 ou 70% 40 ou 60% 50%
+         l’échantillon
+
+           100       4,4      6,0       8,0      9,2       9,8      10,0
+           200       3,1      4,2       5,7      6,5       6,9      7,1
+           300       2,5      3,5       4,6      5,3       5,7      5,8
+           400       2,2      3,0       4,0      4,6       4,9      5,0
+           500       1,9      2,7       3,6      4,1       4,4      4,5
+           600       1,8      2,4       3,3      3,7       4,0      4,1
+           700       1,6      2,3       3,0      3,5       3,7      3,8
+           800       1,5      2,1       2,8      3,2       3,5      3,5
+           900       1,4      2,0       2,6      3,0       3,2      3,3
+
+           1 000     1,4      1,8       2,5      2,8       3,0      3,1
+           1 100     1,3      1,8       2,4      2,7       2,9      3,0
+           1 200     1,2      1,7       2,3      2,6       2,8      2,8
+           1 300     1,2      1,6       2,2      2,5       2,7      2,7
+           1 400     1,1      1,6       2,1      2,4       2,6      2,6
+           1 500     1,1      1,5       2,0      2,3       2,4      2,5
+           2 000     1,0      1,3       1,8      2,0       2,2      2,2
+           3 000     0,8      1,1       1,4      1,6       1,8      1,8
+
+        Exemple de lecture du tableau : dans le cas d'un échantillon de 1 000 personnes, si le pourcentage mesuré est de 10 %,
+        la marge d'erreur est égale à 1,8. Le vrai pourcentage est donc compris entre 8,2 % et 11,8 %.
+        Exemple de lecture du tableau : dans le cas d'un échantillon de 1 100 personnes, si le pourcentage mesuré est de 10 %,
+        la marge d'erreur est égale à 1,8. Le vrai pourcentage est donc compris entre 8,2 % et 11,8 %.
+        Exemple de lecture du tableau : dans le cas d'un échantillon de 1 200 personnes, si le pourcentage mesuré est de 10 %,
+        la marge d'erreur est égale à 1,7. Le vrai pourcentage est donc compris entre 8,3 % et 11,7 %.
+
+        Exemple de lecture du tableau : dans le cas d'un échantillon de 1 300 personnes, si le pourcentage mesuré est de 10 %,
+        la marge d'erreur est égale à 1,6. Le vrai pourcentage est donc compris entre 8,4 % et 11,6 %.
+        Exemple de lecture du tableau : dans le cas d'un échantillon de 1 400 personnes, si le pourcentage mesuré est de 10 %,
+        la marge d'erreur est égale à 1,6. Le vrai pourcentage est donc compris entre 8,4 % et 11,6 %.
+        Exemple de lecture du tableau : dans le cas d'un échantillon de 1 500 personnes, si le pourcentage mesuré est de 10 %,
+        la marge d'erreur est égale à 1,5. Le vrai pourcentage est donc compris entre 8,5 % et 11,5 %.
+
+        NOTICE TECHNIQUE                                                  3
+
+        Les intentions de vote à l’élection présidentielle  Novembre 2026
+
+--- page 4 ---
+
+Structure  de l’échantillon
+
+                                                         Brut     Redressé
+                                                          %         %
+        SEXE
+           Un homme                                      48,6       47,7
+
+           Une femme                                     51,4       52,3
+        AGE
+           De18a24ans                                    10,8       10,3
+           De25a34ans                                    14,5       14,8
+           De35a49ans                                    23,9       24,0
+           De50a64ans                                    22,9       24,4
+           De65a74ans                                    14,4       14,0
+
+           A75ansetplus                                  13,5       12,5
+        REGION
+           GrandEst                                       9,1       8,5
+           NouvelleAquitaine                              8,6       9,5
+           AuvergneRhoneAlpes1                           13,0       12,3
+           BourgogneFrancheComte1                         3,5       4,3
+
+           Bretagne2                                      4,6       5,2
+           CentreValDeLoire1                              3,8       3,9
+           IleDeFrance2                                  18,8       18,4
+           Occitanie                                      9,3       9,4
+           HautsdeFrance                                  9,8       8,9
+           Normandie1                                     4,7       5,1
+           PaysDeLaLoire2                                 6,3       5,8
+
+           PACACorse                                      8,4       8,5
+        AGGLO
+           Commune rurale                                23,2       21,1
+           Unité urbaine de 2 000 à 19 999 hab.          16,3       18,2
+           Unité urbaine de 20 000 à 99 999 hab.         14,9       13,9
+           Unité urbaine de 100 000 à 199 999 hab.       31,4       30,6
+
+           Agglomération parisienne                      14,2       16,3
+        PROFESSION
+           Agriculteurs1                                  0,7       0,7
+           Artisans1                                      2,9       3,8
+           Cadres1                                        9,8       11,2
+           Intermediaires1                               14,2       15,0
+           Employes1                                     17,9       15,8
+
+           Ouvriers1                                     13,5       12,1
+           Inactifs                                      41,0       41,3
+        DIPLOME
+           ENCOURSDETUDES                                12,1       6,8
+           Total SANSDIPLOME, CEP, BEPC                   7,1       23,0
+           CAPBEP                                        16,6       22,3
+
+           BACBP                                         22,6       16,5
+           Total SUPCOURT, SUPLONG                       41,6       31,4
+         * En raison des arrondis, les totaux sont susceptibles d’être supérieurs ou inférieurs à 100 de 0,1 point.
+        NOTICE TECHNIQUE                                                  4
+
+        Les intentions de vote à l’élection présidentielle  Novembre 2026
+
+--- page 5 ---
+
+Reconstitution   du  1er tour de l’élection  présidentielle
+
+                                      2022
+
+                                                      Brut       Redressé
+
+                                                       (%)        (%)
+         • Nathalie Arthaud ......................................................................... 1,9 0,6
+
+         • Philippe Poutou ........................................................................... 1,3 0,8
+
+         • Fabien Roussel ............................................................................. 2,9 2,3
+         • Jean-Luc Mélenchon .................................................................... 12,3 21,5
+
+         • Anne Hidalgo................................................................................ 2,3 1,7
+         • Yannick Jadot ............................................................................... 5,9 4,6
+
+         • Emmanuel Macron ...................................................................... 26,4 27,8
+
+         • Valérie Pécresse ........................................................................... 6,2 4,8
+         • Nicolas Dupont-Aignan ................................................................ 2,4 2,1
+
+         • Marine Le Pen .............................................................................. 31,6 23,5
+         • Éric Zemmour............................................................................... 3,7 7,1
+
+         • Jean Lassalle ................................................................................. 3,0 3,2
+
+           TOTAL .......................................................................................... 100 100
+
+            - Ne se prononcent pas ......................................................... 23,2
+
+         * En raison des arrondis, les totaux sont susceptibles d’être supérieurs ou inférieurs à 100 de 0,1 point.
+
+        NOTICE TECHNIQUE                                                  5
+
+        Les intentions de vote à l’élection présidentielle  Novembre 2026
+
+--- page 6 ---
+
+Reconstitution    du vote  aux  élections  européennes    2024
+
+                                                      Brut       Redressé
+
+                                                       (%)         (%)
+           Une liste d’extrême gauche                  1,0        0,7
+
+           La liste de La France insoumise             8,2        9,8
+
+           La liste du Parti Communiste                2,2        2,4
+           La liste du Parti Socialiste et de Place Publique 11,9 13,8
+
+           La liste des Ecologistes                    7,8        5,4
+           La liste de Renaissance                    13,9        14,5
+
+           La liste du Parti Animaliste                1,8        2,0
+
+           Une liste divers écologistes                0,7        2,0
+           La liste Les Républicains                  10,4        7,3
+
+           La liste Alliance Rurale                    0,7        2,4
+           La liste du Rassemblement National         36,4        31,7
+
+           La liste Reconquête                         3,1        5,4
+
+           La liste des Patriotes                      0,5        0,9
+           La liste de l’UPR                           0,5        1,0
+
+           Une autre liste                             1,0        0,7
+          TOTAL                                       100,0       100,0
+
+          Ne se prononcent pas                        34,6
+
+         * En raison des arrondis, les totaux sont susceptibles d’être supérieurs ou inférieurs à 100 de 0,1 point.
+
+        NOTICE TECHNIQUE                                                  6
+
+        Les intentions de vote à l’élection présidentielle  Novembre 2026
+
+--- page 7 ---
+
+Reconstitution   du  1er tour des  élections législatives  2024
+
+                                                      Brut       Redressé
+
+                                                       (%)         (%)
+           Extrême gauche                              2,0         1,2
+
+           NFP                                        25,0        28,7
+
+           Divers gauche                               0,8         1,0
+           ENS Ensemble !                             20,5        22,4
+
+           Divers centre                               1,0         0,8
+           LR & DVD                                   10,9         9,5
+
+           RN & alliés                                37,1        34,0
+
+           Droite souverainiste, divers EXD - Reconquête 1,4       1,1
+           DIVERS                                      1,3         1,3
+
+         TOTAL                                        100,0       100,0
+          Ne se prononcent pas                        32,5
+
+         * En raison des arrondis, les totaux sont susceptibles d’être supérieurs ou inférieurs à 100 de 0,1 point.
+
+        NOTICE TECHNIQUE                                                  7
+
+        Les intentions de vote à l’élection présidentielle  Novembre 2026
+
+--- page 8 ---
+
+L’intention   d’aller voter
+
+        Question :  [Aux personnes inscrites sur les listes électorales] Vous personnellement,
+                    envisagez-vous d’aller voter à la prochaine élection présidentielle qui aura lieu le
+                    18 avril 2027 ?
+
+         Base : Ensemble des personnes inscrites sur les listes électorales Brut Redressé
+                                                       (%)        (%)
+
+         • Oui ............................................................................................... 96,2 95,0
+
+         • Non .............................................................................................. 3,8 5,0
+           TOTAL .......................................................................................... 100 100
+
+        A la demande du commanditaire du projet, nous n’avons pas proposé d’item « Ne se prononce pas »
+
+        Question :  [Aux personnes inscrites sur les listes électorales envisageant d’aller voter à la
+                    prochaine élection présidentielle, N=1630] Et diriez-vous que… ?
+
+                                                      Brut       Redressé
+                                                       (%)        (%)
+
+         • C’est tout à fait certain ............................................................... 79,1 79,1
+
+         • C’est pratiquement certain ......................................................... 16,3 16,6
+         • Il y a de grandes chances ............................................................ 3,4 3,0
+
+         • Ce n’est pas certain ..................................................................... 1,2 1,3
+
+           TOTAL .......................................................................................... 100 100
+
+        A la demande du commanditaire du projet, nous n’avons pas proposé d’item « Ne se prononce pas »
+
+        * En raison des arrondis, les totaux sont susceptibles d’être supérieurs ou inférieurs à 100 de 0,1 point
+
+        NOTICE TECHNIQUE                                                  8
+
+        Les intentions de vote à l’élection présidentielle  Novembre 2026
+
+--- page 9 ---
+
+Les intentions  de  vote à l’élection  présidentielle  –
+
+                            Hypothèse    offre élargie
+
+        Question : Si dimanche prochain se déroulait le premier tour de l’élection
+                   présidentielle, pour lequel des candidats suivants y aurait-il le plus de
+
+                   chances que vous votiez ?
+
+                         En pourcentage des suffrages exprimés
+
+                                                           Résultats
+                          Base : Ensemble des personnes inscrites sur les listes électorales
+                                                           publiés
+                                                            (%)
+                   Nathalie Arthaud                         0,5
+                   Jean-Luc Mélenchon                       17
+                   Fabien Roussel                           1,5
+                   Marine Tondelier                         2
+                   Raphaël Glucksmann                       8
+                   Karim Bouamrane                          -
+                   Gabriel Attal                            3
+                   Edouard Philippe                         8
+
+                   Dominique de Villepin                    2
+                   Bruno Retailleau                         3
+                   David Lisnard                            15
+                   Nicolas Dupont-Aignan                    1,5
+                   Marine Le Pen                            34
+                   Éric Zemmour                             2
+                   Natacha Polony                           1
+                   Teddy Riner                              1,5
+                   TOTAL                                    100
+                   Nsp N=252
+                   Abstention N=45
+                   Blanc ou nul N=78
+
+        Les intentions de vote mesurent un rapport de force à un moment donné. Elles ne peuvent en aucun cas être
+        considérées comme étant prédictives des résultats du scrutin. La marge d’erreur des résultats d’ensemble s’établit,
+        selon les scores visés, entre ± 1,3 et 2,7 points (1089 inscrits certains d’aller voter ayant exprimé une intention de
+        vote).
+
+        NOTICE TECHNIQUE                                                  9
+
+        Les intentions de vote à l’élection présidentielle  Novembre 2026
+
+--- page 10 ---
+
+Les intentions  de  vote à l’élection  présidentielle  –
+
+        Hypothèse    avec  quatre  candidats   de la droite et du  centre
+
+        Question : Si dimanche prochain se déroulait le premier tour de l’élection
+                   présidentielle, pour lequel des candidats suivants y aurait-il le plus de
+
+                   chances que vous votiez ?
+
+                         En pourcentage des suffrages exprimés
+
+                                                           Résultats
+                          Base : Ensemble des personnes inscrites sur les listes électorales
+                                                           publiés
+
+                                                            (%)
+                   Nathalie Arthaud                         0,5
+                   Jean-Luc Mélenchon                      17,5
+                   Fabien Roussel                           2
+                   Marine Tondelier                         2
+                   Raphaël Glucksmann                       8
+                   Gabriel Attal                            3,5
+                   Edouard Philippe                         8
+                   Dominique de Villepin                    2
+                   Bruno Retailleau                         3
+                   David Lisnard                            15
+                   Nicolas Dupont-Aignan                    1,5
+                   Marine Le Pen                            35
+                   Éric Zemmour                             2
+                   TOTAL                                    100
+                   Nsp N=232
+                   Abstention N=42
+                   Blanc ou nul N=93
+        Les intentions de vote mesurent un rapport de force à un moment donné. Elles ne peuvent en aucun cas être
+        considérées comme étant prédictives des résultats du scrutin. La marge d’erreur des résultats d’ensemble s’établit,
+        selon les scores visés, entre ± 1,3 et 2,7 points (1096 inscrits certains d’aller voter ayant exprimé une intention de
+        vote).
+
+        NOTICE TECHNIQUE                                                  10
+
+        Les intentions de vote à l’élection présidentielle  Novembre 2026
+
+--- page 11 ---
+
+La sûreté  du choix  à l’élection présidentielle   2027
+
+        Question : Diriez-vous que vous êtes sûr(e) de votre choix ou que vous pouvez
+                   encore changer d’avis ?
+
+         Base : Ensemble des personnes inscrites sur les listes électorales ayant Brut Redressé
+         exprimé l’intention d’aller voter pour un candidat (N=1377)
+                                                       (%)        (%)
+
+         • Oui ............................................................................................... 67,8 65,3
+
+         • Non .............................................................................................. 32,2 34,7
+           TOTAL .......................................................................................... 100 100
+
+        NOTICE TECHNIQUE                                                  11
+
+        Les intentions de vote à l’élection présidentielle  Novembre 2026
+
+--- page 12 ---
+
+Les intentions  de  vote à l’élection  présidentielle  –
+
+                     Hypothèse    E. Philippe  et D. Lisnard
+
+        Question : Si dimanche prochain se déroulait le premier tour de l’élection
+                   présidentielle, pour lequel des candidats suivants y aurait-il le plus de
+
+                   chances que vous votiez ?
+
+                         En pourcentage des suffrages exprimés
+
+                                                           Résultats
+                          Base : Ensemble des personnes inscrites sur les listes électorales
+                                                           publiés
+
+                                                            (%)
+                   Nathalie Arthaud                         0,5
+                   Jean-Luc Mélenchon                      17,5
+                   Fabien Roussel                           2
+                   Marine Tondelier                         2,5
+                   Raphaël Glucksmann                       9,5
+                   Edouard Philippe                         10
+                   Dominique de Villepin                    2
+                   David Lisnard                           16,5
+                   Nicolas Dupont-Aignan                    1,5
+                   Marine Le Pen                            36
+                   Éric Zemmour                             2
+                   TOTAL                                    100
+                   Nsp N=239
+                   Abstention N=49
+                   Blanc ou nul N=96
+        Les intentions de vote mesurent un rapport de force à un moment donné. Elles ne peuvent en aucun cas être
+        considérées comme étant prédictives des résultats du scrutin. La marge d’erreur des résultats d’ensemble s’établit,
+        selon les scores visés, entre ± 1,3 et 2,9 points (1086 inscrits certains d’aller voter ayant exprimé une intention de
+        vote).
+
+        NOTICE TECHNIQUE                                                  12
+
+        Les intentions de vote à l’élection présidentielle  Novembre 2026
+
+--- page 13 ---
+
+Les intentions  de  vote à l’élection  présidentielle  –
+
+          Hypothèse    G.  Attal candidat  unique   de la droite  et du
+                                     centre
+
+        Question : Si dimanche prochain se déroulait le premier tour de l’élection
+                   présidentielle, pour lequel des candidats suivants y aurait-il le plus de
+
+                   chances que vous votiez ?
+
+                         En pourcentage des suffrages exprimés
+
+                                                           Résultats
+                          Base : Ensemble des personnes inscrites sur les listes électorales
+                                                           publiés
+
+                                                            (%)
+                   Nathalie Arthaud                         1,5
+                   Jean-Luc Mélenchon                       20
+                   Fabien Roussel                           3,5
+                   Raphaël Glucksmann                       16
+                   Gabriel Attal                            13
+                   Nicolas Dupont-Aignan                    3
+                   Marine Le Pen                            39
+                   Éric Zemmour                             4
+                   TOTAL                                    100
+                   Nsp N=259
+                   Abstention N=64
+                   Blanc ou nul N=167
+        Les intentions de vote mesurent un rapport de force à un moment donné. Elles ne peuvent en aucun cas être
+        considérées comme étant prédictives des résultats du scrutin. La marge d’erreur des résultats d’ensemble s’établit,
+        selon les scores visés, entre ± 1,4 et 3,0 points (1013 inscrits certains d’aller voter ayant exprimé une intention de
+        vote).
+
+        NOTICE TECHNIQUE                                                  13
+
+        Les intentions de vote à l’élection présidentielle  Novembre 2026
+
+--- page 14 ---
+
+Les intentions  de  vote à l’élection  présidentielle  –
+
+         Hypothèse    E. Philippe candidat   unique   de la droite et du
+                                     centre
+
+        Question : Si dimanche prochain se déroulait le premier tour de l’élection
+                   présidentielle, pour lequel des candidats suivants y aurait-il le plus de
+
+                   chances que vous votiez ?
+
+                         En pourcentage des suffrages exprimés
+
+                                                           Résultats
+                          Base : Ensemble des personnes inscrites sur les listes électorales
+                                                           publiés
+
+                                                            (%)
+                   Nathalie Arthaud                         1
+                   Jean-Luc Mélenchon                       20
+                   Fabien Roussel                           3
+                   Raphaël Glucksmann                       13
+                   Edouard Philippe                         19
+                   Nicolas Dupont-Aignan                    3,5
+                   Marine Le Pen                            36
+                   Éric Zemmour                             4,5
+                   TOTAL                                    100
+                   Nsp N=239
+                   Abstention N=72
+                   Blanc ou nul N=140
+
+        Les intentions de vote mesurent un rapport de force à un moment donné. Elles ne peuvent en aucun cas être
+        considérées comme étant prédictives des résultats du scrutin. La marge d’erreur des résultats d’ensemble s’établit,
+        selon les scores visés, entre ± 1,4 et 3,0 points (1036 inscrits certains d’aller voter ayant exprimé une intention de
+        vote).
+
+        NOTICE TECHNIQUE                                                  14
+
+        Les intentions de vote à l’élection présidentielle  Novembre 2026
+
+--- page 15 ---
+
+Les intentions  de  vote à l’élection  présidentielle  –
+
+         Hypothèse    B. Retailleau  candidat   unique   de la droite et
+
+                                    du centre
+
+        Question : Si dimanche prochain se déroulait le premier tour de l’élection
+
+                   présidentielle, pour lequel des candidats suivants y aurait-il le plus de
+                   chances que vous votiez ?
+
+                         En pourcentage des suffrages exprimés
+
+                                                           Résultats
+                          Base : Ensemble des personnes inscrites sur les listes électorales
+                                                           publiés
+                                                            (%)
+                   Nathalie Arthaud                         1
+                   Jean-Luc Mélenchon                       21
+                   Fabien Roussel                           3,5
+
+                   Raphaël Glucksmann                       17
+                   Bruno Retailleau                         13
+                   Nicolas Dupont-Aignan                    3,5
+                   Marine Le Pen                            37
+                   Éric Zemmour                             4
+                   TOTAL                                    100
+                   Nsp N=269
+                   Abstention N=72
+                   Blanc ou nul N=152
+        Les intentions de vote mesurent un rapport de force à un moment donné. Elles ne peuvent en aucun cas être
+        considérées comme étant prédictives des résultats du scrutin. La marge d’erreur des résultats d’ensemble s’établit,
+        selon les scores visés, entre ± 1,4 et 3,0 points (1010 inscrits certains d’aller voter ayant exprimé une intention de
+        vote).
+
+        NOTICE TECHNIQUE                                                  15
+
+        Les intentions de vote à l’élection présidentielle  Novembre 2026
+
+--- page 16 ---
+
+Les intentions  de  vote à l’élection  présidentielle  –
+
+         Hypothèse    D. Lisnard  candidat   unique  de  la droite et du
+                                     centre
+
+        Question : Si dimanche prochain se déroulait le premier tour de l’élection
+                   présidentielle, pour lequel des candidats suivants y aurait-il le plus de
+
+                   chances que vous votiez ?
+
+                         En pourcentage des suffrages exprimés
+
+                                                           Résultats
+                          Base : Ensemble des personnes inscrites sur les listes électorales
+                                                           publiés
+
+                                                            (%)
+                   Nathalie Arthaud                         1
+                   Jean-Luc Mélenchon                       20
+                   Fabien Roussel                           3
+                   Raphaël Glucksmann                       14
+                   David Lisnard                            22
+                   Nicolas Dupont-Aignan                    2,5
+                   Marine Le Pen                            34
+                   Éric Zemmour                             3,5
+                   TOTAL                                    100
+                   Nsp N=263
+                   Abstention N=56
+                   Blanc ou nul N=127
+
+        Les intentions de vote mesurent un rapport de force à un moment donné. Elles ne peuvent en aucun cas être
+        considérées comme étant prédictives des résultats du scrutin. La marge d’erreur des résultats d’ensemble s’établit,
+        selon les scores visés, entre ± 1,4 et 2,8 points (1030 inscrits certains d’aller voter ayant exprimé une intention de
+        vote).
+
+        NOTICE TECHNIQUE                                                  16
+
+        Les intentions de vote à l’élection présidentielle  Novembre 2026
+
+--- page 17 ---
+
+Les  intentions  de vote  au  second  tour  de l’élection
+
+         présidentielle   - Hypothèse   J.L. Mélenchon    vs. M. Le  Pen
+
+        Question : Si dimanche prochain se déroulait le second tour de l'élection
+                   présidentielle, pour lequel des candidats suivants y aurait-il le plus de
+
+                   chances que vous votiez ?
+
+                         En pourcentage des suffrages exprimés
+
+                                                           Résultats
+                          Base : Ensemble des personnes inscrites sur les listes électorales
+                                                           publiés
+
+                                                            (%)
+                   Jean-Luc Mélenchon                       32
+                   Marine Le Pen                            68
+                   TOTAL                                    100
+                   Nsp N=139
+                   Abstention N=113
+                   Blanc ou nul N=342
+        Les intentions de vote mesurent un rapport de force à un moment donné. Elles ne peuvent en aucun cas être
+        considérées comme étant prédictives des résultats du scrutin. La marge d’erreur des résultats d’ensemble s’établit,
+        selon les scores visés, à ± 3,0 points (912 inscrits certains d’aller voter ayant exprimé une intention de vote).
+
+        NOTICE TECHNIQUE                                                  17
+
+        Les intentions de vote à l’élection présidentielle  Novembre 2026
+
+--- page 18 ---
+
+Les  intentions  de vote  au  second  tour  de l’élection
+
+         présidentielle   - Hypothèse   R. Glucksmann     vs. M. Le Pen
+
+        Question : Si dimanche prochain se déroulait le second tour de l'élection
+                   présidentielle, pour lequel des candidats suivants y aurait-il le plus de
+
+                   chances que vous votiez ?
+
+                         En pourcentage des suffrages exprimés
+
+                                                           Résultats
+                          Base : Ensemble des personnes inscrites sur les listes électorales
+                                                           publiés
+
+                                                            (%)
+                   Raphaël Glucksmann                       41
+                   Marine Le Pen                            59
+                   TOTAL                                    100
+                   Nsp N=151
+                   Abstention N=78
+                   Blanc ou nul N=242
+
+        Les intentions de vote mesurent un rapport de force à un moment donné. Elles ne peuvent en aucun cas être
+        considérées comme étant prédictives des résultats du scrutin. La marge d’erreur des résultats d’ensemble s’établit,
+        selon les scores visés, à ± 3,0 points (1009 inscrits certains d’aller voter ayant exprimé une intention de vote).
+
+        NOTICE TECHNIQUE                                                  18
+
+        Les intentions de vote à l’élection présidentielle  Novembre 2026
+
+--- page 19 ---
+
+Les  intentions  de vote  au  second  tour  de l’élection
+
+             présidentielle   - Hypothèse   G. Attal  vs. M. Le Pen
+
+        Question : Si dimanche prochain se déroulait le second tour de l'élection
+                   présidentielle, pour lequel des candidats suivants y aurait-il le plus de
+
+                   chances que vous votiez ?
+
+                         En pourcentage des suffrages exprimés
+
+                                                           Résultats
+                          Base : Ensemble des personnes inscrites sur les listes électorales
+                                                           publiés
+
+                                                            (%)
+                   Gabriel Attal                            40
+                   Marine Le Pen                            60
+                   TOTAL                                    100
+                   Nsp N=148
+                   Abstention N=88
+                   Blanc ou nul N=291
+        Les intentions de vote mesurent un rapport de force à un moment donné. Elles ne peuvent en aucun cas être
+        considérées comme étant prédictives des résultats du scrutin. La marge d’erreur des résultats d’ensemble s’établit,
+        selon les scores visés, à ± 3,0 points (959 inscrits certains d’aller voter ayant exprimé une intention de vote).
+
+        NOTICE TECHNIQUE                                                  19
+
+        Les intentions de vote à l’élection présidentielle  Novembre 2026
+
+--- page 20 ---
+
+Les  intentions  de vote  au  second  tour  de l’élection
+
+            présidentielle  - Hypothèse    E. Philippe vs. M.  Le Pen
+
+        Question : Si dimanche prochain se déroulait le second tour de l'élection
+                   présidentielle, pour lequel des candidats suivants y aurait-il le plus de
+
+                   chances que vous votiez ?
+
+                         En pourcentage des suffrages exprimés
+
+                                                           Résultats
+                          Base : Ensemble des personnes inscrites sur les listes électorales
+                                                           publiés
+
+                                                            (%)
+                   Edouard Philippe                         43
+                   Marine Le Pen                            57
+                   TOTAL                                    100
+                   Nsp N=134
+                   Abstention N=93
+                   Blanc ou nul N=267
+
+        Les intentions de vote mesurent un rapport de force à un moment donné. Elles ne peuvent en aucun cas être
+        considérées comme étant prédictives des résultats du scrutin. La marge d’erreur des résultats d’ensemble s’établit,
+        selon les scores visés, à ± 3,0 points (978 inscrits certains d’aller voter ayant exprimé une intention de vote).
+
+        NOTICE TECHNIQUE                                                  20
+
+        Les intentions de vote à l’élection présidentielle  Novembre 2026
+
+--- page 21 ---
+
+Les  intentions  de vote  au  second  tour  de l’élection
+
+           présidentielle  - Hypothèse   B. Retailleau  vs. M.  Le Pen
+
+        Question : Si dimanche prochain se déroulait le second tour de l'élection
+                   présidentielle, pour lequel des candidats suivants y aurait-il le plus de
+
+                   chances que vous votiez ?
+
+                         En pourcentage des suffrages exprimés
+
+                                                           Résultats
+                          Base : Ensemble des personnes inscrites sur les listes électorales
+                                                           publiés
+
+                                                            (%)
+                   Bruno Retailleau                         39
+                   Marine Le Pen                            61
+                   TOTAL                                    100
+                   Nsp N=160
+                   Abstention N=108
+                   Blanc ou nul N=372
+
+        Les intentions de vote mesurent un rapport de force à un moment donné. Elles ne peuvent en aucun cas être
+        considérées comme étant prédictives des résultats du scrutin. La marge d’erreur des résultats d’ensemble s’établit,
+        selon les scores visés, à ± 3,2 points (870 inscrits certains d’aller voter ayant exprimé une intention de vote).
+
+        NOTICE TECHNIQUE                                                  21
+
+        Les intentions de vote à l’élection présidentielle  Novembre 2026
+
+--- page 22 ---
+
+Les  intentions  de vote  au  second  tour  de l’élection
+
+            présidentielle   - Hypothèse   D. Lisnard  vs. M. Le  Pen
+
+        Question : Si dimanche prochain se déroulait le second tour de l'élection
+                   présidentielle, pour lequel des candidats suivants y aurait-il le plus de
+
+                   chances que vous votiez ?
+
+                         En pourcentage des suffrages exprimés
+
+                                                           Résultats
+                          Base : Ensemble des personnes inscrites sur les listes électorales
+                                                           publiés
+
+                                                            (%)
+                   David Lisnard                            47
+                   Marine Le Pen                            53
+                   TOTAL                                    100
+                   Nsp N=169
+                   Abstention N=100
+                   Blanc ou nul N=303
+
+        Les intentions de vote mesurent un rapport de force à un moment donné. Elles ne peuvent en aucun cas être
+        considérées comme étant prédictives des résultats du scrutin. La marge d’erreur des résultats d’ensemble s’établit,
+        selon les scores visés, à ± 3,3 points (911 inscrits certains d’aller voter ayant exprimé une intention de vote).
+
+        NOTICE TECHNIQUE                                                  22
+
+        Les intentions de vote à l’élection présidentielle  Novembre 2026
