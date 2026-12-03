@@ -1,0 +1,1772 @@
+# notice commission des sondages
+# source_pdf: archives/2026/decembre/10407-pres-barometre-politique-verian-le-figaro-magazine-2-decembre.pdf
+# extraction: pdfplumber (layout=True)
+
+--- page 1 ---
+
+Le       baromètre
+
+     politique                   Figaro
+
+     magazine
+
+     réalisé  par  Verian
+
+     Décembre       2026
+
+    Notice   pour   le  site de  la Commission       des   Sondages
+
+                                                                                                              Contact   Verian
+
+                                                                                           laure.salvaing@veriangroup.com
+
+--- page 2 ---
+
+Notice        pour      la   Commission               des     Sondages
+
+     Précisions    sur la méthodologie
+
+       Enquête Verian pour Le Figaro Magazine
+
+       Date de publication dans le Figaro Magazine :    vendredi 4 décembre  2026
+
+       Levée d’embargo  :                               mercredi 2 décembre  2026 à 18h00
+
+       Date de terrain                                  Du 28 au 29 novembre  2026
+
+       Nombre  d’interviews                             1000
+
+       Mode  de recueil                                 Les interviews ont été réalisées en ligne sur Panel. Les panélistes ayant
+                                                        complété  le questionnaire obtiennent des points cumulables pour une
+
+                                                        valeur inférieure à 1 euro
+
+       Echantillon                                      Echantillon représentatif de la population âgée de 18 ans et plus. La
+                                                        représentativité de l’échantillon est assurée par la méthode des quotas
+
+                                                        (sexe, âge, profession de la personne de référence et région).
+
+       Redressement                                     L’enquête a fait l’objet d’un redressement sociodémographique
+                                                        (données  INSEE) sur les variables de quotas.
+
+       Marge  d’erreur                                   Les résultats de cette enquête sont soumis aux marges d’erreurs
+                                                        inhérentes aux lois statistiques, elles sont précisées plus loin.
+
+     Verian Baromètre politique Verian pour le Figaro Magazine                                                                 2
+
+--- page 3 ---
+
+Un     sondage                                    réalisé       pour
+
+     La  cote  de  confiance    du  couple   exécutif                              Le  top  5 des  personnalités   politiques
+
+                                                                                         Marine LE PEN  (-2)  41
+         Emmanuel                            Sébastien
+                                                          Total Confiance
+                       Total Confiance
+          MACRON                             LECORNU                                   Jordan BARDELLA (-1)    40
+                       12%                                19%
+                                 (-2)                             (=)
+                                                                                        David LISNARD (+9) 32
+                                                                                      Marion MARECHAL  (-2) 27
+                       Total Pas                          Total Pas
+                       Confiance                          Confiance                    Bruno RETAILLEAU (-1) 22
+                                                          72%                      Les  partis politiques
+                        83%                                        (=)
+                                 (+1)
+                                                                                   Evolutions calculées par rapport à la vague de Septembre2026
+                                                                                             (+1)        15          % Bonne opinion
+                                                                                             (+2)         16
+                                                                                             (+1)             23
+                                                                                      Place publique    13
+                                                                                                               24
+                                                                                             (-2)
+                                                                                                          16
+                                                                                             (-3)
+     Le climat   social                                                                                    17
+                                                                                             (-3)
+                                                                                                         15
+                                                                                             (+1)
+     Evolutions calculées par rapport à la vague de Septembre2026                                          18
+                                                                                             (+3)
+            3%    Les choses vont en         84%   Les choses ont tendance                   (+1)                27
+                                                                                      Nouvelle Energie     17
+            (-1)  s’améliorant               (+4)  à aller plus mal
+                                                                                                         15
+                                                                                             (=)
+                                                                                                             21
+                                                                                             (-1)
+                                                                                                                       38
+                                                                                             (=)
+                                                                                                           18
+     Verian Baromètre politique Verian pour le Figaro Magazine                               (-1)                  Décembre 2026 3
+
+--- page 4 ---
+
+Optimisme                      et     pessimisme
+
+      dans          l’opinion                publique
+
+BaromètreV eproialintique Verian pour le Figaro Magazine                                                                    Décembre 2026
+
+--- page 5 ---
+
+Optimisme              et   pessimisme              dans      l’opinion         publique
+
+      Quand vous regardez la manière dont évoluent la France et les Français, avez-vous l'impression que les
+      choses vont en s'améliorant ou au contraire qu'elles ont tendance à aller plus mal ?
+
+                84 86      83        86       85   83       84                  82     84              Les choses ont tendance
+                         81     81        80                                       81                  à aller plus mal
+          78         76                               77           76     77            80 (+4)
+                        73                                      72          74     76                       Sympathisants LFI 78  (-3)
+                                           75                                 73                            Sympathisants PS 93  (+15)
+     61             71       72                  73                        71                          Sympathisants Ecologistes 92  (-2)
+             68                        65                      65 67 63 64                              Sympathisants RE (LREM) 71  (+16)
+        61                                                 63        62                                     Sympathisants LR 92  (+7)
+      59
+                                                        57                                                 Sympathisants RN  (+1)
+                                                                                                                      89
+                       50                                                                              Sans préférence partisane 80  (+3)
+                                                                                                      Résultats selon la sympathie partisane
+      29               28
+                                                                                                      Les choses vont en               *En raison de la faiblesse des effectifs, les
+         22                                               21                                          s’améliorant                     résultats sont à interpréter avec prudence.
+                        19                             19
+                                                               16
+             14              14
+                    12                 13  11    12             14 10                                      Sympathisants LFI 12 (+1)
+      15                             6                          12   9 9   6  7   5    3                    Sympathisants PS 4 (=)
+            8               8            5         7   9     7      7 7   5 5    5     4   (-1)        Sympathisants Ecologistes 0 (=)
+                 5                            3                                      2
+      11111111111111111111111111111111111111111111111111111111111111111111111111                        Sympathisants RE (LREM) 0  (-10)
+      00000000000000000000000000000000000000000000000000000000000000000000000000
+      -6 0 -0 1 -2 0 -6 0 -0 1 -2 0 -6 0 -0 1 -2 0 -6 0 -0 1 -2 0 -6 0 -0 1 -2 0 -6 0 -0 1 -2 0 -6 0 -0 1 -2 0 -6 0 -0 1 -2 0 -6 0 -0 1 -2 0 -6 0 -0 1 -2 0 -6 0 -0 1 -2 0 -6 0 -0 1 -2 0 -6 0 -0 1 -2 0 -6 0 -0 1 -2 0 -6 0 -0 1 -2 0 -6 0 -0 1 -2 0 -6 0 -0 1 -2 0 -6 0 -0 1 -2 0 -6 0 -0 1 -2 0 -6 0 -0 1 -2 0 -6 0 -0 1 -2 0 -6 0 -0 1 -2 0 -6 0 -0 1 -2 0 -6 0 -0 1 -2 0 -6 0 -0 1 Sympathisants LR 2  (-2)
+      -2-2-3-3-3-4-4-4-5-5-5-6-6-6-7-7-7-8-8-8-9-9-9-0-0-0-1-1-1-2-2-2-3-3-3-4-4-4-5-5-5-6-6-6-7-7-7-8-8-8-9-9-9-0-0-0-1-1-1-2-2-2-3-3-3-4-4-4-5-5-5-6-6-6
+      00000000000000000000000111111111111111111111111111111222222222222222222222                           Sympathisants RN 2 (-1)
+      00000000000000000000000000000000000000000000000000000000000000000000000000
+      22222222222222222222222222222222222222222222222222222222222222222222222222
+                                                                                                       Sans préférence partisane 0 (-1)
+     Les évolutions sont calculées par rapport à la vague de Septembre2026
+     Verian Baromètre politique Verian pour le Figaro Magazine                                                     Décembre 2026 5
+
+--- page 6 ---
+
+Les        cotes          de      confiance
+
+      de      l’exécutif
+
+BaromètreV eproialintique Verian pour le Figaro Magazine                                                                    Décembre 2026
+
+--- page 7 ---
+
+La    cote     de    confiance           d’Emmanuel                Macron
+
+      Faites-vous tout à fait confiance, plutôt confiance, plutôt pas confiance ou pas du tout confiance
+      à Emmanuel Macron pour résoudre les problèmes qui se posent en France actuellement ?
+
+             Tout à fait 2 (=)   Total Confiance
+             confiance                                                                                                84    83
+                                  12%       (-2)                       77                                     78   80
+              Plutôt                                                           73
+             confiance 10 (-2)                                                                      70
+
+                                                              57 57
+                                                                                                        63
+                                  Total
+                                                                                   55
+                                                                                               48
+                                  Pas Confiance                                    40          45
+                                                                                                   35
+             Plutôt pas
+             confiance 21 (+3)    83%        (+1)             38 38          32                         29
+                                                                                                              25
+                                                                                                                   22
+                                                                                24
+                                                                        21                                                  12
+                                                                                                               17
+             Pas du tout 62 (-2)                                                                                     11
+             confiance
+                                                              7777888888999999000011111122222233333344444455555666666
+                                                              1111111111111111222222222222222222222222222222222222222
+                                                              0000000000000000000000000000000000000000000000000000000
+                                                              2222222222222222222222222222222222222222222222222222222
+                                                              n
+                                                              iu J
+                                                               tû
+                                                               o A
+                                                                e
+                                                                rb o tc O
+                                                                 e
+                                                                 rb m e c
+                                                                 é
+                                                                  re
+                                                                  irv é F
+                                                                    lirv
+                                                                    A
+                                                                     n
+                                                                     iu J
+                                                                      tû
+                                                                      o A
+                                                                       e
+                                                                       rb o tc O
+                                                                        e
+                                                                        rb m e c
+                                                                        é
+                                                                         re
+                                                                         irv é F
+                                                                           lirv
+                                                                           A
+                                                                            n
+                                                                            iu J
+                                                                             tû
+                                                                             o A
+                                                                              e
+                                                                              rb o tc O
+                                                                               e
+                                                                               rb m e c
+                                                                               é
+                                                                                re
+                                                                                irv é F
+                                                                                  te
+                                                                                  lliu J
+                                                                                   e
+                                                                                   rb m e tp
+                                                                                    e
+                                                                                    rb m e v
+                                                                                    o
+                                                                                     re
+                                                                                     iv n a J
+                                                                                      s
+                                                                                      ra M
+                                                                                       ia
+                                                                                       M
+                                                                                         te
+                                                                                         lliu J
+                                                                                          e
+                                                                                          rb m e tp
+                                                                                           e
+                                                                                           rb m e v
+                                                                                           o
+                                                                                            re
+                                                                                            iv n a J
+                                                                                             s
+                                                                                             ra M
+                                                                                              ia
+                                                                                              M
+                                                                                               te
+                                                                                               lliu J
+                                                                                                 e
+                                                                                                 rb m e tp
+                                                                                                  e
+                                                                                                  rb m e v
+                                                                                                  o
+                                                                                                   re
+                                                                                                   iv n a J
+                                                                                                    s
+                                                                                                    ra M
+                                                                                                     ia
+                                                                                                     M
+                                                                                                      te
+                                                                                                      lliu J
+                                                                                                        e
+                                                                                                        rb m e tp
+                                                                                                         e
+                                                                                                         rb m e v
+                                                                                                         o
+                                                                                                          re
+                                                                                                          iv n a J
+                                                                                                           s
+                                                                                                           ra M
+                                                                                                            ia
+                                                                                                            M
+                                                                                                             te
+                                                                                                             lliu J
+                                                                                                               e
+                                                                                                               rb o tc O
+                                                                                                                e
+                                                                                                                rb m e c
+                                                                                                                é
+                                                                                                                 re
+                                                                                                                 irv é F
+                                                                                                                  lirv
+                                                                                                                  A
+                                                                                                                   n
+                                                                                                                   iu J
+                                                                                                                    e
+                                                                                                                    rb m e tp
+                                                                                                                      e
+                                                                                                                      rb m e v
+                                                                                                                      o
+                                                                                                                       re
+                                                                                                                       iv n a J
+                                                                                                                        s
+                                                                                                                        ra M
+                                                                                                                         ia
+                                                                                                                         M
+                                                                                                                          te
+                                                                                                                          lliu J
+                                                                                                                           e
+                                                                                                                           rb o tc O
+                                                                                                                            e
+                                                                                                                            rb m e c
+                                                                                                                            é
+           Sans opinion                                          D      D      D   e S N  e S N  e S N  e S N   D   e S N   D
+                 5%
+     Verian Baromètre politique Verian pour le Figaro Magazine                                                   Décembre 2026 7
+
+--- page 8 ---
+
+La    cote     de    confiance           des    Présidents            depuis        2007
+
+                                                               87
+                                                  85
+                                                                                                                      84
+                                                                                                                             83
+                                                         82
+                                                                                                                78
+                                                                            77
+                              76
+                                                                                   73
+                                                                                                      70
+                                                     75
+      65   66     65                                                                                               73     74
+      63
+                                                                                                  61
+                                                                                 66
+                                                                   57
+                                    55                                                                    63
+                    57
+                56
+                                                                                          54
+                                                                                                45
+                                                                       4541
+                41                                                                      40      48
+                                                                                            39
+      34
+                                                                                 32
+                                                                   38
+                                    37                                                                    29
+           32     32                                                                              32
+      31                                             23
+                                                                                                                    22    22
+                                                                                                      26
+                                                                                   24
+                                                                            21
+                              20                                                                                             12
+                                                                                                                17
+                                                         15
+                                                  13
+                                                               11                                                     11
+        Sarkozy                       Hollande                       Macron
+      7 7 8 8 8 9 9 9 0  0 0 1 1 1 2 2 2 3 3 3 4 4 4 5 5 5 6 6 6 7 7 7 8 8 8 9 9 9 0 0 0  1 1 1 2 2 2 3 3 3 4 4 4 5 5 5 6 6 6
+      0 0 0 0 0 0 0 0 1  1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 2 2  2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+      - n
+      iu
+        -t
+        c o
+          -rv
+          é
+            - n
+            iu
+              -t
+              c o
+                -rv
+                é
+                  - n
+                  iu
+                    -t
+                    c o
+                      -rv
+                      é
+                         - n
+                         iu
+                           -t
+                           c o
+                             -rv
+                             é
+                               - n
+                               iu
+                                 -t
+                                 c o
+                                   -rv
+                                   é
+                                     - n
+                                     iu
+                                       -t
+                                       c o
+                                         -rv
+                                         é
+                                           - n
+                                           iu
+                                             -t
+                                             c o
+                                               -rv
+                                               é
+                                                 - n
+                                                 iu
+                                                   -t
+                                                   c o
+                                                     -rv
+                                                     é
+                                                       -n
+                                                       iu
+                                                         -t
+                                                         c o
+                                                           -rv
+                                                           é
+                                                             - n
+                                                             iu
+                                                               -t
+                                                               c o
+                                                                 -rv
+                                                                 é
+                                                                   - n
+                                                                   iu
+                                                                     -t
+                                                                     c o
+                                                                       -rv
+                                                                       é
+                                                                         - n
+                                                                         iu
+                                                                           -t
+                                                                           c o
+                                                                             -rv
+                                                                             é
+                                                                               - n
+                                                                               iu
+                                                                                 -t
+                                                                                 c o
+                                                                                   -rv
+                                                                                   é
+                                                                                     - n
+                                                                                     iu
+                                                                                       -t
+                                                                                       c o
+                                                                                          -rv
+                                                                                          é
+                                                                                            - n
+                                                                                            iu
+                                                                                              -t
+                                                                                              c o
+                                                                                                -rv
+                                                                                                é
+                                                                                                  - n
+                                                                                                  iu
+                                                                                                    -t
+                                                                                                    c o
+                                                                                                      -rv
+                                                                                                      é
+                                                                                                        - n
+                                                                                                        iu
+                                                                                                          -t
+                                                                                                          c o
+                                                                                                            -rv
+                                                                                                            é
+                                                                                                              - n
+                                                                                                              iu
+                                                                                                                -t
+                                                                                                                c o
+                                                                                                                  -rv
+                                                                                                                  é
+                                                                                                                    - n
+                                                                                                                    iu
+                                                                                                                      -t
+                                                                                                                      c o
+                                                                                                                        -rv
+                                                                                                                        é
+                                                                                                                          -n
+                                                                                                                          iu
+                                                                                                                            -t
+                                                                                                                            c o
+      j   f j   f j   f  j   f j   f j   f j   f j   f j   f j   f j   f j   f j   f j    f j   f j   f j   f j   f j   f j
+                                                        Confiance    Pas confiance
+     Verian Baromètre politique Verian pour le Figaro Magazine                                                   Décembre 2026 8
+
+--- page 9 ---
+
+La    structure          détaillée        de    la   cote     de    confiance
+
+     d’Emmanuel                Macron
+                                               (1/2)
+
+                                                     TOTAL CONFIANCE TOTAL PAS CONFIANCE
+                                                    ENSEMBLE 12% (-2)| 83% (+1)
+   Sexe
+                                       Homme  (=)                15        80              (-2)
+                                       Femme  (-2)                11       85             (+2)
+   Âge
+                                     18 à 24 ans (+5)            19       71              (-11)
+                                     25 à 34 ans (-2)            16        79             (+1)
+                                     35 à 49 ans (=)             13        82              (-2)
+                                     50 à 64 ans (-6)             7         89            (+3)
+                                   65 ans et plus (+1)           14        83             (+1)
+   Profession de la personne de référence
+                                       ST PCS+ (-2)              14        81             (+1)
+                       Cadre, profession intellectuelle (-3)     19        78             (+2)
+                            Profession intermédiaire (-4)         10        86            (+5)
+                                        ST PCS- (-3)              9         86            (+1)
+                                       Employé (-2)               9        85              (=)
+                                        Ouvrier (-5)              9         88            (+3)
+                                 ST Inactif, retraité (+3)       16        80              (-3)
+   Préférence partisane
+                 Grande gauche(EXG, PC, FI, PS, PP, EELV)        18        80
+                               La France Insoumise               16        82
+                                              (+5)                                         (-6)
+                                    Parti socialiste             15        84
+                                              (+4)                                         (-3)
+                             Les Ecologistes (ex EELV)           20        78
+                                              (+12)                                        (-6)
+                Ensemble(Renaissance, MoDem, Horizons)       56        42
+                                              (+14)                                       (-15)
+                                                           71         29
+                                    Renaissance
+                                              (+15)                                       (-15)
+                                                                   5        93
+                     Droite(UDI, Les Républicains, RN, R!)
+                                              (-3)                                        (+1)
+                                                                 17        78
+                                  Les Républicains
+                                              (-1)                                         (-3)
+                                                                   3         97
+                                           RN
+                                              (-2)                                        (+2)
+                                                                  9        81
+                           Sans préférence partisane
+                                              (-4)                                        (+2)
+     Verian Baromètre politique Verian pour le Figaro Magazine                                                     Décembre 2026 9
+
+--- page 10 ---
+
+La    structure          détaillée        de    la   cote     de    confiance
+
+     d’Emmanuel                Macron
+                                               (2/2)
+
+                                                     TOTAL CONFIANCE TOTAL PAS CONFIANCE
+                                                    ENSEMBLE 12% (-2)| 83% (+1)
+
+    Classement Gauche / Droite
+                                   Extrême-gauche (+7)           11         88             (-7)
+                                         Gauche (-2)              10        87             (+2)
+                                          Centre (+3)           24        70               (-4)
+                                           Droite (-2)           17        79              (-1)
+                                     Extrême-droite (-2)          7         92             (+2)
+                                      Sans opinion (-6)           7        79              (+6)
+    Situation professionnelle
+                                         ST Actifs (-3)          12        83              (+1)
+
+                                          Salarié (-4)           11        85              (+3)
+                              Salarié du secteur public (-4)     11        86              (+4)
+                               Salarié du secteur privé (-5)     11        84              (+3)
+                                        ST Inactifs (+4)         16        80              (-4)
+                                         Retraité (+4)           15        82              (-3)
+    Catégorie de revenu de l'interviewé
+                                   Catégorie aisée (+2)          17        80              (-3)
+                        Catégorie moyenne supérieure (=)         13        83              (-2)
+                         Catégorie moyenne inférieure (-3)       12        84              (+3)
+                                 Catégorie modeste (-3)          11        82               (=)
+    Niveau de diplôme
+
+      Enseignement secondaire, technique court, sans diplôme (+1) 12       83               (=)
+                      Baccalauréat, brevet professionnel (-3)    11        84              (+2)
+                              Enseignement supérieur (=)         15        81              (-2)
+
+     Verian Baromètre politique Verian pour le Figaro Magazine                                                   Décembre 2026 10
+
+--- page 11 ---
+
+La    cote     de    confiance           de   Sébastien           Lecornu
+
+      Faites-vous tout à fait confiance, plutôt confiance, plutôt pas confiance ou pas du tout confiance
+      à Sébastien Lecornu pour résoudre les problèmes qui se posent en France actuellement ?
+
+               Tout à fait 4 (+1)  Total Confiance
+               confiance
+                                                                                                                    72   72
+
+                Plutôt   15  (-1)  19%        (=)              68   64    66   66   65   69    67   66    66   68
+               confiance
+
+                                   Total Pas
+                                   Confiance
+               Plutôt pas 24 (-1)
+               confiance
+
+                                   72%        (=)
+                                                                    26
+                                                               21         23   24   24   23    22   24   23    21
+                                                                                                                    19   19
+               Pas du tout
+                         48  (+1)
+               confiance                                        5    6    6    6     6    6    6    6     6    6    6     6
+                                                                2    2    2    2     2    2    2    2     2    2    2     2
+                                                                0    0    0    0     0    0    0    0     0    0    0     0
+                                                                2    2    2    2     2    2    2    2     2    2    2     2
+                                                                e
+                                                                rb m e c
+                                                                é
+                                                                     re
+                                                                     iv n a J
+                                                                          re
+                                                                          irv é F
+                                                                               s
+                                                                               ra M
+                                                                                     lirv
+                                                                                     A
+                                                                                          ia
+                                                                                          M
+                                                                                               n
+                                                                                               iu J
+                                                                                                    te
+                                                                                                    lliu J
+                                                                                                          e
+                                                                                                          rb m e tp
+                                                                                                               e
+                                                                                                               rb o tc O
+                                                                                                                    e
+                                                                                                                    rb m e v
+                                                                                                                    o
+                                                                                                                          e
+                                                                                                                          rb m e c
+                                                                                                                          é
+                                                                D                                         e S       N     D
+             Sans opinion
+                    9%
+     Verian Baromètre politique Verian pour le Figaro Magazine                                                   Décembre 2026 11
+
+--- page 12 ---
+
+La    cote     de    confiance           des    Premiers           Ministres
+
+     depuis        2007
+
+                                                                                                                     82
+                                                             78
+                                               77
+                                                                            74
+                                                                                                                             72
+                                                                                                      71
+                                                                                   70
+                                                                                                           69
+                                65                 65
+                                                                                         64
+                                                                                              63
+                         61
+                  59 59
+      56
+      55                             54                                          62
+         51
+           49                                                      49
+                                                          53                                                    53
+               50                                         43           42
+                                                                                                 48
+           47              38                                                          46                      39
+                                                                                                37
+                                                                                 32
+                  36 36                                            36
+      35
+                             33                                                                                       26
+                                                                                                                          24
+                                30  30             30
+                                                                                              29
+                                                                                                                             19
+                                                                                   25
+                                                                            22                             22
+                                                                                                      21
+                                                             18
+                                               16                                                                  Bayrou
+                                                                                                                   14
+                                                                     Philippe                                     Barnier
+        Fillon                        Ayrault     Valls           Cazeneuve              Castex    Borne     Attal      Lecornu
+      7 7 8 8 8 9 9 9 0  0 0 1 1 1 2 2 2 3 3 3 4 4 4 5 5 5 6 6 6 7 7 7 8 8 8 9 9 9 0 0 0  1 1 1 2 2 2 3 3 3 4 4 4 5 5 5 6 6 6
+      0 0 0 0 0 0 0 0 1  1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 2 2  2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+      - n
+      iu
+        -t
+        c o
+          -rv
+          é
+            - n
+            iu
+              -t
+              c o
+                -rv
+                é
+                  - n
+                  iu
+                    -t
+                    c o
+                      -rv
+                      é
+                         - n
+                         iu
+                           -t
+                           c o
+                             -rv
+                             é
+                               - n
+                               iu
+                                 -t
+                                 c o
+                                   -rv
+                                   é
+                                     - n
+                                     iu
+                                       -t
+                                       c o
+                                         -rv
+                                         é
+                                           - n
+                                           iu
+                                             -t
+                                             c o
+                                               -rv
+                                               é
+                                                 - n
+                                                 iu
+                                                   -t
+                                                   c o
+                                                     -rv
+                                                     é
+                                                       -n
+                                                       iu
+                                                         -t
+                                                         c o
+                                                           -rv
+                                                           é
+                                                             - n
+                                                             iu
+                                                               -t
+                                                               c o
+                                                                 -rv
+                                                                 é
+                                                                   - n
+                                                                   iu
+                                                                     -t
+                                                                     c o
+                                                                       -rv
+                                                                       é
+                                                                         - n
+                                                                         iu
+                                                                           -t
+                                                                           c o
+                                                                             -rv
+                                                                             é
+                                                                               - n
+                                                                               iu
+                                                                                 -t
+                                                                                 c o
+                                                                                   -rv
+                                                                                   é
+                                                                                     - n
+                                                                                     iu
+                                                                                       -t
+                                                                                       c o
+                                                                                          -rv
+                                                                                          é
+                                                                                            - n
+                                                                                            iu
+                                                                                              -t
+                                                                                              c o
+                                                                                                -rv
+                                                                                                é
+                                                                                                  - n
+                                                                                                  iu
+                                                                                                    -t
+                                                                                                    c o
+                                                                                                      -rv
+                                                                                                      é
+                                                                                                        - n
+                                                                                                        iu
+                                                                                                          -t
+                                                                                                          c o
+                                                                                                            -rv
+                                                                                                            é
+                                                                                                              - n
+                                                                                                              iu
+                                                                                                                -t
+                                                                                                                c o
+                                                                                                                  -rv
+                                                                                                                  é
+                                                                                                                    - n
+                                                                                                                    iu
+                                                                                                                      -t
+                                                                                                                      c o
+                                                                                                                        -rv
+                                                                                                                        é
+                                                                                                                          -n
+                                                                                                                          iu
+                                                                                                                            -t
+                                                                                                                            c o
+      j   f j   f j   f  j   f j   f j   f j   f j   f j   f j   f j   f j   f j   f j    f j   f j   f j   f j   f j   f j
+                                                        Confiance    Pas confiance
+     Verian Baromètre politique Verian pour le Figaro Magazine                                                   Décembre 2026 12
+
+--- page 13 ---
+
+La    structure          détaillée        de    la   cote     de    confiance
+
+     de    Sébastien           Lecornu
+                                                (1/2)
+
+                                                     TOTAL CONFIANCE TOTAL PAS CONFIANCE
+
+   Sexe                                             ENSEMBLE  19% (=)| 72% (=)
+                                       Homme  (+1)              22        72               (-2)
+                                       Femme  (-2)               16       73              (+2)
+   Âge
+                                     18 à 24 ans (+7)            19      63                (-9)
+                                     25 à 34 ans (-4)            15       78              (+9)
+                                     35 à 49 ans (+1)            18       72               (-4)
+                                     50 à 64 ans (-5)            13        80             (+5)
+                                   65 ans et plus (+5)          28       66                (-4)
+   Profession de la personne de référence
+                                       ST PCS+ (=)               20       72              (+2)
+                       Cadre, profession intellectuelle (=)     25       67                (-2)
+                            Profession intermédiaire (-1)        15       77              (+6)
+                                        ST PCS- (-7)              10       80             (+5)
+                                       Employé (-6)               9       79              (+4)
+                                        Ouvrier (-6)              11       81             (+5)
+                                 ST Inactif, retraité (+6)      27       65                (-7)
+   Préférence partisane
+                 Grande gauche(EXG, PC, FI, PS, PP, EELV)        19       75
+                               La France Insoumise (+3)          17       77               (-3)
+
+                                    Parti socialiste            26        73
+                                              (+15)                                        (-8)
+                             Les Ecologistes (ex EELV)           17       74
+                                              (-2)                                        (+2)
+                Ensemble(Renaissance, MoDem, Horizons)      71       28
+                                              (+22)                                       (-18)
+                                    Renaissance           85        15
+                                              (+28)                                       (-22)
+                     Droite(UDI, Les Républicains, RN, R!)       13        83
+                                              (=)                                          (=)
+                                  Les Républicains             36       59
+                                              (+6)                                         (-9)
+                                           RN                      4        91
+                                              (-5)                                        (+5)
+                           Sans préférence partisane             14      69
+                                              (-3)                                        (+1)
+     Verian Baromètre politique Verian pour le Figaro Magazine                                                   Décembre 2026 13
+
+--- page 14 ---
+
+La    structure          détaillée        de    la   cote     de    confiance
+
+     de    Sébastien           Lecornu
+                                               (2/2)
+
+                                                     TOTAL CONFIANCE TOTAL PAS CONFIANCE
+
+                                                    ENSEMBLE  19% (=)| 72% (=)
+    Classement Gauche / Droite
+                                   Extrême-gauche (+8)           14        83              (-7)
+                                         Gauche (=)              15       78                (=)
+                                          Centre (+5)           31      56                 (-8)
+                                           Droite (+7)         34        60                (-7)
+                                     Extrême-droite (-6)          9        87              (+7)
+                                      Sans opinion (-5)           9       71               (+9)
+    Situation professionnelle
+                                         ST Actifs (-4)          14       77               (+4)
+
+                                          Salarié (-4)           15       76               (+3)
+                              Salarié du secteur public (-8)     14       78              (+10)
+                               Salarié du secteur privé (-3)     14       76                (=)
+                                        ST Inactifs (+7)        27       65                (-7)
+                                         Retraité (+7)          28       66                (-7)
+    Catégorie de revenu de l'interviewé
+                                   Catégorie aisée (-3)         26        70               (+1)
+                        Catégorie moyenne supérieure (+6)        22       71               (-7)
+                         Catégorie moyenne inférieure (-3)       14       76               (+3)
+                                 Catégorie modeste (-2)          14       77               (+5)
+    Niveau de diplôme
+
+      Enseignement secondaire, technique court, sans diplôme (+3) 17      72               (-3)
+                      Baccalauréat, brevet professionnel (-3)    17       75               (+4)
+                              Enseignement supérieur (=)         20       72               (-1)
+
+     Verian Baromètre politique Verian pour le Figaro Magazine                                                     Décembre 2026 14
+
+--- page 15 ---
+
+Les        cotes          d’avenir
+
+      des       personnalités
+
+BaromètreV eproialintique Verian pour le Figaro Magazine                                                                    Décembre 2026
+
+--- page 16 ---
+
+Les     cotes      d’avenir         des    personnalités               politiques
+
+      Pour chacune des personnalités
+                                             Marine LE PEN  (-2)  41                    Bernard CAZENEUVE (=) 14
+      suivantes, voulez-vous me dire si vous
+      souhaitez lui voir jouer un rôle important Jordan BARDELLA (-1) 40              Nicolas DUPONT-AIGNAN  (-2) 13
+      au cours des mois et des années à venir ? David LISNARD  (+9) 32                   Fabien ROUSSEL  (-2) 12
+                                                                                             Teddy RINER     12
+                                          Marion MARECHAL  (-2) 27
+                                                                                          Marine TONDELIER (=) 12
+                                           Bruno RETAILLEAU (-1) 22
+                                                                                           Michel BARNIER  (-2) 11
+                                           Edouard PHILIPPE  (-5) 22
+                                                                                           Valérie PECRESSE (-1) 11
+                                               Eric CIOTTI (-1) 22                         Elisabeth BORNE (-1) 11
+                                            Robert MÉNARD (=)   21                          Yannick JADOT (=) 10
+                                              Sarah KNAFO  (-3) 21                         Bruno LE MAIRE  (-2) 10
+                                        Raphaël GLUCKSMANN  (-2) 21                         Olivier FAURE (-1) 10
+                                                                                          Yaël BRAUN-PIVET  (-2) 10
+                                          Christine LAGARDE     20
+                                                                                          Laurent WAUQUIEZ (-1) 10
+                                          Gérald DARMANIN  (-2) 20
+                                                                                           Gérard LARCHER (=) 9
+                                             Gabriel ATTAL  (-4) 19
+                                                                                           Ségolène ROYAL  (-3) 9
+                                          François HOLLANDE (=) 18
+                                                                                            Manon AUBRY  (-2) 9
+                                        Jean-Luc MELENCHON  (+3) 17                  François-Xavier BELLAMY  (-3) 8
+                                           Nicolas SARKOZY (+1) 16                        Manuel BOMPARD (-1) 7
+                                                                                                             7
+                                           Xavier BERTRAND (-1) 15                         Mathilde PANOT (=)
+                                                                                                             7
+                                            François RUFFIN (=) 15                        François BAYROU (-1)
+                                                                                                             6
+                                                                                             Aurore BERGÉ (-1)
+                                        Dominique DE VILLEPIN (=) 15
+                                             Eric ZEMMOUR  (-2) 14
+     Verian Baromètre politique Verian pour le Figaro Magazine                                                     Décembre 2026 16
+
+--- page 17 ---
+
+Les     cotes      d’avenir         des    personnalités               politiques
+                                                                                                (1/2)
+                                                                                  Extrême                     Extrême
+                                                                                         Gauche Centre  Droite      Sans opinion
+                                                                                  gauche                       droite
+      Pour chacune des personnalités                                               8(-1)  8(-2)  24(+2) 46(-7) 88(=)  26(-2)
+                                             Marine LE PEN  (-2)  41
+      suivantes, voulez-vous me dire si vous
+                                                                                   5(=)   7(-2)  24(+2) 43(-1) 87(+2) 26(-5)
+      souhaitez lui voir jouer un rôle important Jordan BARDELLA (-1) 40
+      au cours des mois et des années à venir ?                                    7(+4)  14(+7) 32(+13) 56(+21) 48(+9) 7(=)
+                                             David LISNARD  (+9) 32
+                                                                                   4(=)   5(-1)  14(-3) 28(+2) 63(-1) 16(+1)
+                                          Marion MARECHAL  (-2) 27
+                                                                                   5(+3)  6(-4)  21(+4) 45(+12) 34(-4) 3(-9)
+                                           Bruno RETAILLEAU (-1) 22
+                                                                                   11(-1) 19(-19) 36(-3) 36(-4) 15(-2) 10(-3)
+                                           Edouard PHILIPPE  (-5) 22
+                                                                                   5(+2)  2(-1)  10(+5) 28(-3) 52(-2)  5(-2)
+                                               Eric CIOTTI (-1) 22
+                                                                                   5(+2)  8(+2)  11(-4) 34(+4) 42(+3)  9(+1)
+                                            Robert MÉNARD (=)   21
+                                                                                   7(+3)  4(-1)  9(-4)  27(+5) 45(-10) 16(+6)
+                                             Sarah KNAFO  (-3) 21
+                                                                                   28(+11) 42(-8) 31(-7) 27(+6) 6(-2)  3(-7)
+                                       Raphaël GLUCKSMANN  (-2) 21
+                                                                                   8      19     32     37     12      6
+                                          Christine LAGARDE     20
+     * Le positionnement sur l’échelle gauche-droite est                           4(-2)  11(-3) 30(+3) 37(+4) 17(-8) 10(-5)
+     déterminéparlesréponsesàlaquestionsuivante: Gérald DARMANIN  (-2) 20
+     « D'après leurs opinions, on classe habituellement les
+                                                                                   8(+1)  19(-12) 34(-3) 36(+2) 7(-4)  8(-11)
+     Françaissuruneéchelleallantdelagaucheàladroite. Gabriel ATTAL  (-4) 19
+     On peut se classer plus ou moins à gauche ou plus ou
+                                                                                   27(+8) 42(-5) 25(+2) 14(=)   6(+1)  4(-8)
+     moins à droite [échelle en 7 positions]. Vous, François HOLLANDE (=) 18
+     personnellement, où vous classeriez-vous sur cette
+     échelle?»                          Jean-Luc MELENCHON  (+3) 17               68(-3) 36(+10) 10(+5) 9(+1)  7(+3)  3(-2)
+     Les réponses sont regroupées de la manière suivante :                         4(-1)  4(-1)  13(+6) 25(+2) 30(+3)  6(-2)
+                                           Nicolas SARKOZY (+1) 16
+     Extrêmegauche(positions1ou2),Gauche(position3),
+     Centre (position 4), Droite (position 5), Extrême droite                      6(-1)  14(=)  24(-1) 28(+8) 10(-4)  3(-8)
+                                           Xavier BERTRAND (-1) 15
+     (positions6ou7).
+                                                                                   44(+5) 28(-3) 16(=)  11(-2)  5(+1)  4(=)
+     Parmi les Français qui se positionnent à l’extrême François RUFFIN (=) 15
+     gauchedel’échellegauche-droite,68%souhaitentvoir
+                                                                                   19(-10) 21(+3) 23(+7) 16(-2) 7(-2)  6(=)
+     Jean-Luc MELENCHON jouer un rôle important dans les Dominique DE VILLEPIN (=) 15
+     moisetlesannéesàvenir.
+                                             Eric ZEMMOUR  (-2) 14                1(-1)  1(-2)  7(=)   10(+2) 37(-7)  5(=)
+     Verian Baromètre politique Verian pour le Figaro Magazine                                                     Décembre 2026 17
+
+--- page 18 ---
+
+Les     cotes      d’avenir         des    personnalités               politiques
+                                                                                                (2/2)
+                                                                                Extrême                     Extrême
+                                                                                       Gauche Centre  Droite      Sans opinion
+                                                                                gauche                       droite
+      Pour chacune des personnalités                                             12(+5) 18(-4) 20(-1) 20(+1) 7(-1)   6(+1)
+      suivantes, voulez-vous me dire si vous
+                                           Bernard CAZENEUVE (=) 14
+                                                                                 6(-2)  3(-2)  9(+1)  17(=)  25(-4) 10(+4)
+      souhaitez lui voir jouer un rôle important
+                                        Nicolas DUPONT-AIGNAN  (-2) 13
+      au cours des mois et des années à venir ?                                  37(+10) 21(-8) 14(-5) 9(=)  5(=)    2(-3)
+                                              Fabien ROUSSEL  (-2) 12
+                                                                                 11     13     13     19     8      10
+                                                Teddy RINER     12
+                                                                                 43(=)  25(=)  10(-1) 7(=)   3(+1)   2(-5)
+                                            Marine TONDELIER (=) 12
+                                                                                 3(=)   7(-6)  18(=)  21(+4) 9(-2)   4(-6)
+                                              Michel BARNIER  (-2) 11
+                                                                                 5(=)   8(-3)  13(-2) 18(+2) 12(=)   3(-1)
+                                             Valérie PECRESSE (-1) 11
+                                                                                 8(+6)  12(-4) 20(+6) 13(-6) 6(-2)   3(-6)
+                                             Elisabeth BORNE (-1) 11
+                                                                                 22(-1) 22(-5) 13(+1) 11(+5) 2(=)    2(=)
+                                              Yannick JADOT (=) 10
+                                                                                 4(+2)  5(-1)  20(+1) 18(-4) 7(-2)   2(-4)
+                                              Bruno LE MAIRE  (-2) 10
+                                                                                 30(+12) 24(=) 12(+1) 6(-8)  3(=)    1(-4)
+                                               Olivier FAURE (-1) 10
+                                                                                 11(+3) 9(-10) 17(-4) 19(+3) 4(=)    2(-4)
+                                            Yaël BRAUN-PIVET  (-2) 10
+                                                                                 2(-3)  8(+4)  11(=)  16(-3) 15(+1)  2(-5)
+                                            Laurent WAUQUIEZ (-1) 10
+                                                                                 4(=)   5(=)   13(=)  20(+6) 8(+1)   2(-5)
+                                             Gérard LARCHER (=) 9
+                                             Ségolène ROYAL  (-3) 9             25(-4) 21(-5) 10(-1) 6(-5)  3(-2)   2(-3)
+                                               Manon AUBRY  (-2) 9              41(-13) 17(+3) 5(-4) 4(=)   3(=)    4(-1)
+                                        François-Xavier BELLAMY  (-3) 8         3(+1)  1(-6)  6(-1)  21(+2) 11(-7)  2(-3)
+                                            Manuel BOMPARD (-1) 7                31(-10) 12(+5) 5(-2) 7(+1)  2(-1)   2(+1)
+                                             Mathilde PANOT (=) 7                32(-7) 9(+4)  3(-3)  5(+2)  3(=)    2(+1)
+                                                                7
+                                             François BAYROU (-1)                3(=)   4(-3)  13(=)  12(-2) 4(-1)   1(-3)
+                                                                6
+                                               Aurore BERGÉ (-1)                 8(+7)  5(-4)  10(-1) 10(-4) 3(=)    2(=)
+     Verian Baromètre politique Verian pour le Figaro Magazine                                                     Décembre 2026 18
+
+--- page 19 ---
+
+L’opinion
+
+      sur       les      partis
+
+BaromètreV eproialintique Verian pour le Figaro Magazine                                                                    Décembre 2026
+
+--- page 20 ---
+
+L’opinion           sur    les    partis
+
+      Quelle opinion avez-vous de chacune des formations suivantes ?
+     Les évolutions sont calculées par rapport à la vague de Septembre2026
+
+                                        Total             Très    Plutôt   Plutôt  Très          Total
+                                                          bonne   bonne    mauvaise mauvaise               Sans opinion
+                                     Bonne opinion                                          Mauvaise opinion
+                                        (+1) 15                    2 13   30       41          (+1) 71         14
+                                       (+2) 16                    7  9 12       63             (=) 75          9
+
+                                        (+1) 23                  4  19     32     33            (=) 65         12
+
+                   Place publique           13                     3  10  23    27                  50         37
+
+                                        (-2) 24                3   21    25     38            (+4) 63         13
+
+                                        (-3) 16                   3 13   28      39           (+1) 67         17
+                                        (-3) 17                   3 14   29      31           (+5) 60         23
+
+                                        (+1) 15                    3 12    33      35           (=) 68         17
+
+                                       (+3) 18                   2  16   27    26             (-2) 53         29
+
+                                        (+1) 27                 3   24    29     28             (=) 57         16
+
+                  Nouvelle Energie          17                      5 12 21    24                   45         38
+
+                                         (=) 15                    3 12   23     36            (+1) 59         26
+
+                                         (-1) 21                  3  18   26    27             (-1) 53         26
+
+                                         (=) 38                 19  19  13     40              (+1) 53          9
+                                         (-1) 18                                               (+3) 63         19
+                                                                   4 14   23     40
+     Verian Baromètre politique Verian pour le Figaro Magazine                                                     Décembre 2026 20
+
+--- page 21 ---
+
+L’historique                      des       cotes
+
+      d’avenir               des        personnalités
+
+BaromètreV eproialintique Verian pour le Figaro Magazine                                                                    Décembre 2026
+
+--- page 22 ---
+
+La  cote   d’avenir     des   « présidentiables        »
+                50
+
+                45
+                                                               44
+                                                                                                   Marine LE PEN
+                                                                                         41
+                40                                                                                 Edouard PHILIPPE
+                                                                                                   Bruno RETAILLEAU
+                                              36
+                35                                                                                 Gabriel ATTAL
+                                                                                                   Raphaël GLUCKSMANN
+                                                               31
+                                                                                                   Jean-Luc MELENCHON
+                30
+                                     28
+                                                         28                                        François RUFFIN
+                                                                                                   Xavier BERTRAND
+                25
+                     25                                                            23
+                                                   23                                              François HOLLANDE
+                                                                          23            22
+                                                                                           22
+                     21   20                20                                             21      Nicolas DUPONT-AIGNAN
+                20
+                                                                                           19
+                                                              18                          1718     Eric ZEMMOUR
+                                                                          16
+                                                                                           1155
+                                                                                                   Marine TONDELIER
+                15                                                              15   15
+                                                         14
+                                                                                                   Ségolène ROYAL
+                                                                                           14
+                                                                                     12    13
+                                                                                                   Olivier FAURE
+                                                                                           12
+                10               11                                             10
+                                                       10
+                                                                                                   Christine LAGARDE
+                                                                                           9
+                                                                                           10
+                                                                                                   Teddy RINER
+                 5
+                 0
+                     5     6     6    6     6     6    6     6     6    6     6     6    6
+                     2     2     2    2     2     2    2     2     2    2     2     2    2
+                     -     -     -    -     -     -    -     -     -    -     -     -    -
+                     c é d v n a j r v é f s r a m rv a ia m n iu j liu j t û o a t p e s t c o v o n c é d
+     Verian Baromètre politique Verian pour le Figaro Magazine                                                     Décembre 2026 22
+
+--- page 23 ---
+
+La  cote   d’avenir     des   personnalités       du   groupe     Ensemble
+
+                50
+
+                45
+
+                40
+
+                                                36
+                35
+
+                                                      31          31
+                30
+                       29     29                            29                 29
+                                    28    28                                                    Edouard PHILIPPE
+                                              27
+                       27     27    27    27
+                     25                         26                                   26
+                25                                                                              Gabriel ATTAL
+                                                      23          23           23  22
+                                                            22                                  Gérald DARMANIN
+                20
+                                                                                     19         Yaël BRAUN-PIVET
+                                    16    16                                                    Elisabeth BORNE
+                15            15
+                       14     14
+                                                            13    13           13               Bruno LE MAIRE
+                                                                                     10
+                       1122         12          1122  12          12
+                                          11    11          11    11
+                10            10    10    10          1100                     10    10         Rachida DATI
+                                                            9                  9
+                              8                                   8            8     88
+                       7      77    7     7           7           7                  7          François BAYROU
+                       6                  6     6           66                 66    6
+                 5     5            55    5     55    5           5
+                                                      4     4                        4          Aurore BERGÉ
+                                                                                                Catherine VAUTRIN
+                 0
+                      5     6     6     6     6     6     6      6     6     6     6
+                      2     2     2     2     2     2     2      2     2     2     2
+                      -     -     -     -     -     -     -      -     -     -     -
+                      c é d v n a j r v é f s r a m rv a ia m n iu j liu j t û o a t p e s t c o
+     Verian Baromètre politique Verian pour le Figaro Magazine                                                     Décembre 2026 23
+
+--- page 24 ---
+
+La  cote   d’avenir     des   personnalités       d’extrême      gauche
+
+                30
+
+                20
+                                                          18
+
+                                                                                       17
+                                                                                                 Jean-Luc MELENCHON
+                                                                                       15
+                                                                                                 François RUFFIN
+
+                                                                                       12
+                                                                                                 Fabien ROUSSEL
+                10
+                                                                                                 Manon AUBRY
+                                            9               9                          9
+                                                                            8
+                                                                                                 Clémentine AUTAIN
+                            7     7               7    7               7         7
+                       6               6
+                                                                                       77
+                                                                                                 Manuel BOMPARD
+                                                                                                 Mathilde PANOT
+                 0
+                     5     6    6    6     6    6    6     6    6    6     6    6    6
+                     2     2    2    2     2    2    2     2    2    2     2    2    2
+                     -c
+                     é d
+                           -v
+                           n a j
+                                -rv
+                                é f
+                                     -s
+                                     ra m
+                                           -rv
+                                           a
+                                                -ia
+                                                m
+                                                     -n
+                                                     iu j
+                                                           -liu
+                                                           j
+                                                                -tû
+                                                                o a
+                                                                     -tp
+                                                                     e s
+                                                                           -tc
+                                                                           o
+                                                                                -v
+                                                                                o n
+                                                                                     -c
+                                                                                     é d
+     Verian Baromètre politique Verian pour le Figaro Magazine                                                     Décembre 2026 24
+
+--- page 25 ---
+
+La  cote   d’avenir     des   personnalités       du   PS
+
+                     30
+
+                     25
+
+                                                                                     23
+
+                                                                                                   Raphaël GLUCKSMANN
+                                                                               20
+                     20
+                                19
+                                                                                                   François HOLLANDE
+                                          18
+                                                                                           18
+                                                                                                   Bernard CAZENEUVE
+                     15
+                                    15         14                                                  Olivier FAURE
+                                     14
+                                          12
+                                                                                      12           Ségolène ROYAL
+                                                                           11
+                     10                                                          10        10
+                                                         10                                        Jérôme GUEDJ
+                                                                                           9
+                                                                                                   Boris VALLAUD
+                                                 7               7         7
+                                            6         6     6                    6
+                      5
+                      0
+                          5     6    6    6    6     6    6    6     6    6    6    6     6
+                          2     2    2    2    2     2    2    2     2    2    2    2     2
+                          -c
+                          é d
+                                -v
+                                n a j
+                                     -rv
+                                     é f
+                                          -sra
+                                          m
+                                               -rv
+                                               a
+                                                     -ia
+                                                     m
+                                                          -n
+                                                          iu j
+                                                               -liu
+                                                               j
+                                                                     -tû
+                                                                     o a
+                                                                          -tp
+                                                                          e s
+                                                                               -tc
+                                                                               o
+                                                                                    -v
+                                                                                    o n
+                                                                                          -c
+                                                                                          é d
+     Verian Baromètre politique Verian pour le Figaro Magazine                                                     Décembre 2026 25
+
+--- page 26 ---
+
+La  cote   d’avenir     des   personnalités       écologistes
+
+          30
+
+          25
+
+          20
+
+          15
+                                 13
+                                                                                               Marine TONDELIER
+                                 12
+                                                                                       12
+                           11                                                                  Yannick JADOT
+          10                                                                           10
+
+           5
+
+           0
+               -5
+               2 0
+                1
+                0 -2
+                     -6
+                     2 0
+                      1
+                      0 -1
+                           -6
+                           2 0
+                            1
+                            0 -2
+                                -6
+                                2 0
+                                  1
+                                  0 -3
+                                      -6
+                                      2 0
+                                        1
+                                        0 -4
+                                            -6
+                                            2 0
+                                             1
+                                             0 -5
+                                                  -6
+                                                  2 0
+                                                   1
+                                                   0 -6
+                                                        -6
+                                                        2 0
+                                                         1
+                                                         0 -7
+                                                             -6
+                                                             2 0
+                                                               1
+                                                               0 -8
+                                                                   -6
+                                                                   2 0
+                                                                     1
+                                                                     0 -9
+                                                                         -6
+                                                                         2 0
+                                                                          1
+                                                                          0 -0
+                                                                               -6
+                                                                               2 0
+                                                                                1
+                                                                                0 -1
+                                                                                     -6
+                                                                                     2 0
+                                                                                      1
+                                                                                      0 -2
+               21    20    20   20    20    20    20    20   20    20    21    21    21
+     Verian Baromètre politique Verian pour le Figaro Magazine                                                     Décembre 2026 26
+
+--- page 27 ---
+
+La  cote   d’avenir     des   personnalités       de  droite
+
+                 50
+
+                 45
+
+                 40
+
+                 35
+
+                                                                                      32
+                 30                                                                             Bruno RETAILLEAU
+                                                                                                Nicolas SARKOZY
+                                          26
+                                                                                                Xavier BERTRAND
+                 25                                                            23
+                                                                                                David LISNARD
+                                                                                      22
+                                                                                                Nicolas DUPONT-AIGNAN
+                 20                       18                                                    Dominique DE VILLEPIN
+                                                                                      16
+                                                                                                François-Xavier BELLAMY
+                                                                                      15
+                 15                                                       15          15        Laurent WAUQUIEZ
+                                                   13
+                                                                                                Valérie PECRESSE
+                     10
+                                                                                      1 111 3 1 Michel BARNIER
+                 10
+                                                                                                Gérard LARCHER
+                                                                                       9
+                                          7                                           8
+                                                                                                Christine LAGARDE
+                 5
+                 0
+                      5    6    6    6     6    6    6    6    6     6    6    6    6
+                      2    2    2    2     2    2    2    2    2     2    2    2    2
+                      -c
+                      é d
+                           -v
+                           n a j
+                                -rv
+                                é f
+                                     -s
+                                     ra m
+                                           -rv
+                                           a
+                                                -ia
+                                                m
+                                                     -n
+                                                     iu j
+                                                          -liu
+                                                          j
+                                                               -tû
+                                                               o a
+                                                                     -tp
+                                                                     e s
+                                                                          -tc
+                                                                          o
+                                                                               -v
+                                                                               o n
+                                                                                    -c
+                                                                                    é d
+     Verian Baromètre politique Verian pour le Figaro Magazine                                                     Décembre 2026 27
+
+--- page 28 ---
+
+La  cote   d’avenir     des   personnalités       d’extrême      droite
+
+                50
+                                                       47
+
+                                                                                                     Jordan BARDELLA
+                40                                                           39           4410
+
+                                                                                                     Marine LE PEN
+
+                                                                                                     Marion MARECHAL
+
+                30
+                                                            30
+                                                                                                     Eric CIOTTI
+                                                       27                                 27
+                       24                                                            24
+                                                                                                     Robert MÉNARD
+                                                                                   21
+                                                                               22         22
+                                                                                       21
+                                      20                                                  21
+                20           20               20         20                    20
+                                  19                                     19                          Sarah KNAFO
+                       18         18          18   18         1188
+                                        17         17    17              17
+                                        16
+                             15       16                                                             Eric ZEMMOUR
+                                                                                          14
+                10
+                 0
+                      5    6     6    6     6     6    6     6    6     6    6     6     6
+                      2    2     2    2     2     2    2     2    2     2    2     2     2
+                      -c
+                      é d
+                           -v
+                           n a j
+                                 -rv
+                                 é f
+                                      -s
+                                      ra m
+                                            -rv
+                                            a
+                                                  -ia
+                                                  m
+                                                       -n
+                                                       iu j
+                                                             -liu
+                                                             j
+                                                                  -tû
+                                                                  o a
+                                                                        -tp
+                                                                        e s
+                                                                             -tc
+                                                                             o
+                                                                                   -v
+                                                                                   o n
+                                                                                         -c
+                                                                                         é d
+     Verian Baromètre politique Verianpour le Figaro Magazine                                                      Décembre 2026 28
+
+--- page 29 ---
+
+Précisions           techniques            sur     les   marges         d’erreur
+
+     Les résultats de cette étude Pour cette étude sur 1000 individus, une répartition de 50 % / 50 % a une précision de ± 3,1 %. Autrement dit, il y a 95%
+     sont  soumis  aux  marges   de chances que la proportion réelle dans l’ensemble de la population soit comprise entre 50 – 3,1 % et 50 + 3,1 %, la
+     d’erreur,  comme     toute  proportion la plus probable étant 50%.
+     enquête quantitative réalisée
+                                 Pour un échantillon de 1000 individus, à 95% de confiance les intervalles de confiance selon les proportions
+     par sondage.
+                                 observées sont :
+     Les marges d’erreurs données
+     dans les sondages se basent
+     sur    l’hypothèse    d'un
+     échantillonnage aléatoire. Si
+     les marges  d’erreurs réelles                       Intervalle de confiance selon la proportion observée
+                                                                                                        96,4
+     dans  les  sondages   dont              ) 100                                                   91,9
+                                             %
+                                                                                                  87,2
+     l s ' e é l c o h n an la till m on é n t a ho g d e e e d st es co q n u s o tr t u a i s t ( e c 90 Borne inférieure de l'intervalle de 77,7 82,5 93,6
+                                             n  80          confiance                     72,8       88,1
+                                             a
+     ne   sont  pas  mesurables              if                                        68,0       82,8
+     scientifiquement, on estime en          n o 70                              58,1 63,0     77,5
+                                             c                                               72,3
+     pratique qu’elles sont proches          e  60                            53,1        67,2
+     d
+     d'
+      e
+      un
+        celles calcu
+                 é
+                 lé
+                  c
+                   e
+                   h
+                    s
+                    a
+                     d
+                     n
+                      a
+                      til
+                       n
+                        lo
+                        s
+                         n
+                          le
+                          na
+                           c
+                            g
+                             a
+                             e
+                              s
+                                             d
+                                             e lla 50                38,0 43,0
+                                                                           48,1
+                                                                                 51,9
+                                                                                    57,0
+                                                                                       62,0
+                                             v r 40               32,8        46,9
+     aléatoire.                              e                 27,7
+                                             t                             41,9
+                                             n  30          22,5        37,0
+                                             i'l
+                                                         17,2        32,0
+     La marge d’erreur dépend de             e d 20   11,9        27,2
+     la taille de la population, ainsi       e     6,4         22,3
+                                             n  10          17,5
+     que de la proportion à laquelle         r o         12,8
+                                             B   0  3,6 8,1
+     on l’applique.
+                                                    5 10 15 20 25 30 35 40 45 50 55 60 65 70 75 80 85 90 95
+                                                                         Proportion observée (%)
+     Verian                                                                                                                   29
+                                                                                                                   Décembre 2026
+
+--- page 30 ---
+
+Données                  socio-
+
+      démographiques
+
+BaromètreV eproialintique Verian pour le Figaro Magazine                                                                    Décembre 2026
+
+--- page 31 ---
+
+Données           sociodémographiques
+
+      Répartition de l'échantillon avant (brut) et après redressement, sur les variables de redressement et le vote au 1er tour de la dernière élection présidentielle (en %)
+
+                                                                                       Vote au 1er tour de l'élection présidentielle
+      Sexe ×âge               Brut  Redressé  Région                  Brut   Redressé                                 Brut  Redressé
+                                                                                       2022
+      Hommes 18-24 ans        3,3     5,3     Région parisienne       20,5    18,4
+                                                                                       Nathalie Arthaud                  0,6     0,6
+      Hommes 25-34 ans        4,3     7,1     Ouest                   23,2    23,0
+                                                                                       Philippe Poutou                   1,6     1,3
+      Hommes 35-49 ans        10,4    11,5    Nord & Est              20,3    21,8
+                                                                                       Fabien Roussel                    2,2     2,2
+      Hommes 50-64 ans        14,4    11,8    Sud-Ouest               11,7    11,8     Jean-Luc Mélenchon                10      9,9
+      Hommes 65 ans et plus   13,7    12,0    Sud-Est                 24,3    25,1     Anne Hidalgo                      2,4     2,3
+      Femmes 18-24 ans        6,0     5,0                                              Yannick Jadot                     4,4     3,9
+      Femmes 25-34 ans        6,2     7,2     Catégorie d'agglomération Brut Redressé  Emmanuel Macron                  19,3    17,9
+      Femmes 35-49 ans        11,4    12,0    Rural (moins de 2 000 habitants) 21,2 21,1 Valérie Pécresse                4,7     4,2
+      Femmes 50-64 ans        12,0    12,4    2 000 à 20 000 habitants 17,5   18,2     Jean Lassalle                      2      2,2
+                                                                                       Nicolas Dupont-Aignan             2,1     1,9
+      Femmes 65 ans et plus   18,2    15,6    20 000 à 100 000 habitants 14,4 13,9
+                                                                                       Marine Le Pen                     22     23,6
+                                              Plus de 100 000 habitants 31,5  30,5
+                                                                                       Éric Zemmour                       3       3
+      CSP de la personne de référence Brut Redressé Agglomération parisienne 15,4 16,3
+                                                                                       Abstention, blanc, nul, sans réponse 25,6 27,0
+      Agriculteur, artisan, commerçant,
+                              3,0     6,2
+      chef d'entreprise
+      Cadre, profession intellectuelle 14,8 13,5
+      Profession intermédiaire 19,9   16,2
+      Employé                 15,2    15,8
+      Ouvrier                 9,4     15,2
+      Inactif                 4,5     4,9
+      Retraité                33,2    28,2
+     Verian Baromètre politique Verian pour le Figaro Magazine                                                                31
+
+--- page 32 ---
+
+Annexe               –     Résultats                 avant
+
+      redressement
+
+BaromètreV eproialintique Verian pour le Figaro Magazine                                                                    Décembre 2026
+
+--- page 33 ---
+
+Les     cotes      de    confiance
+
+      Résultats avant redressement
+      Faites-vous tout à fait confiance, plutôt confiance, plutôt pas confiance ou pas du tout confiance à … pour résoudre les problèmes qui se posent en France
+      actuellement ?
+
+                                         Président de la République         Premier ministre
+      Résultats avant redressement (%)
+                                           (Emmanuel Macron)               (Sébastien Lecornu)
+      Tout à fait confiance                        3                              4
+
+      Plutôt confiance                             10                             16
+
+      Total confiance                              13                             20
+
+      Plutôt pas confiance                         21                             24
+
+      Pas du tout confiance                        62                             48
+
+      Total pas confiance                          83                             72
+
+      Sans opinion                                 4                              8
+
+     Verian Baromètre politique Verian pour le Figaro Magazine                                                     Décembre 2026 33
+
+--- page 34 ---
+
+Les     cotes      d’avenir
+                                                      Résultats avant redressement
+
+      Pour chacune des personnalités
+      suivantes, voulez-vous me dire si vous
+      souhaitez lui voir jouer un rôle important
+      au cours des mois et des années à venir ?
+
+                                                   Cote d'avenir                                                    Cote d'avenir
+                                                                       Raphaël GLUCKSMANN                             23
+       Elisabeth BORNE                                11               François-Xavier BELLAMY                         9
+       François BAYROU                                7                Laurent WAUQUIEZ                               11
+       Yannick JADOT                                  12               Marine LE PEN                                  41
+       Xavier BERTRAND                                16               Valérie PECRESSE                               11
+                                                                       David LISNARD                                  32
+       Bernard CAZENEUVE                              15
+                                                                       Eric CIOTTI                                    22
+       Nicolas DUPONT-AIGNAN                          13               Eric ZEMMOUR                                   14
+       Marion MARECHAL                                26               Fabien ROUSSEL                                 13
+       Gérald DARMANIN                                20               Jordan BARDELLA                                39
+       Christine LAGARDE                              22               Marine TONDELIER                               12
+                                                                       Aurore BERGÉ                                    7
+       François HOLLANDE                              19
+                                                                       Mathilde PANOT                                  7
+       Bruno RETAILLEAU                               23
+                                                                       Yaël BRAUN-PIVET                               11
+       Olivier FAURE                                  11               Manon AUBRY                                     9
+       Nicolas SARKOZY                                16               Manuel BOMPARD                                  8
+       Edouard PHILIPPE                               23               Robert MÉNARD                                  22
+       Gérard LARCHER                                 10               Sarah KNAFO                                    21
+                                                                       Dominique DE VILLEPIN                          15
+       Ségolène ROYAL                                 9
+                                                                       Teddy RINER                                    12
+       Michel BARNIER                                 12
+       Gabriel ATTAL                                  20
+       François RUFFIN                                16
+       Bruno LE MAIRE                                 11
+       Jean-Luc MELENCHON                             17
+     Verian Baromètre politique Verian pour le Figaro Magazine                                                     Décembre 2026 34
+
+--- page 35 ---
+
+Optimisme              et   pessimisme
+
+      Résultats avant redressement
+      Quand vous regardez la manière dont évoluent la France et les Français, avez-vous l'impression que les choses vont en s'améliorant ou au contraire qu'elles ont
+      tendance à aller plus mal ?
+
+                                       Les choses vont en Elles ont tendance à aller plus Il n'y a pas de
+      Résultatsavant redressement(%)                                                                 Je ne sais pas
+                                          s'améliorant             mal               changement
+      Ensemble                                2                    86                    9                3
+
+     Verian Baromètre politique Verian pour le Figaro Magazine                                                     Décembre 2026 35
+
+--- page 36 ---
+
+L'opinion           sur    les   partis
+
+      Résultats avant redressement
+      Quelle opinion avez-vous de chacune des formations suivantes ?
+
+                                                                    Plutôt                Total
+      Résultats avant redressement (%) Très bonne Plutôt bonne Total bonne  Très mauvaise         Je ne sais pas
+                                                                   mauvaise             mauvaise
+      PC                               2         13        15        30         41         71         14
+      LFI                              7         9         16        12         63         75         9
+      PS                               4         21        25        31         32         63         12
+
+      Place publique                   3         11        14        23         26         49         37
+      Verts                            3         22        25        25         37         62         13
+
+      Renaissance                      3         14        17        27         39         66         17
+      Horizons                         2         15        17        29         31         60         23
+
+      MoDem                            2         13        15        33         35         68         17
+      UDI                              2         16        18        28         25         53         29
+
+      Les Républicains                 3         24        27        30         27         57         16
+      Nouvelle Energie                 4         12        16        20         25         45         39
+
+      Debout la France                 3         11        14        23         35         58         28
+      Union des droites pour la République 3     18        21        26         26         52         27
+
+      RN                               18        20        38        12         42         54         8
+      Reconquête                       4         13        17        22         41         63         20
+
+     Verian Baromètre politique Verian pour le Figaro Magazine                                                     Décembre 2026 36
