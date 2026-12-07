@@ -13,7 +13,7 @@ with app.setup:
 
     from datetime import datetime
 
-    base = "https://www.commission-des-sondages.fr/notices/medias/dossiers/view"
+    base = "https://www.commission-des-sondages.fr/medias/dossiers/view"
 
     headers = {
         "User-Agent": "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
