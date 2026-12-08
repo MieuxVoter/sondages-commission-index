@@ -31,7 +31,7 @@ def save(href, bar=None, overwrite=False):
     r = requests.get(f"{base_url}{href}", allow_redirects=True)
 
     url = r.url
-    path = "archives/" + "/".join(url.split("/")[6:-1]) + "/"
+    path = "archives/" + url.split("/files/notices/", 1)[1].rsplit("/", 1)[0] + "/"
     filename = url.split("/")[-1]
     last_modified = r.headers["last-modified"] if "last-modified" in r.headers else None
     creation_date = None
