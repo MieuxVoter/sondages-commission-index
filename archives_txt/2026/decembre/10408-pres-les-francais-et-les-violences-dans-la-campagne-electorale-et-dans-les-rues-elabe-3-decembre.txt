@@ -1,0 +1,284 @@
+# notice commission des sondages
+# source_pdf: archives/2026/decembre/10408-pres-les-francais-et-les-violences-dans-la-campagne-electorale-et-dans-les-rues-elabe-3-decembre.pdf
+# extraction: pdfplumber (layout=True)
+
+--- page 1 ---
+
+NOTICE TECHNIQUE
+
+             Les Français et les violences dans la campagne présidentielle et dans la rue
+
+     ARTICLE 2
+
+     Organisme ayant réalisé le sondage : Elabe
+     Nom du/des commanditaire(s) : BFMTV
+
+                                   Echantillon de 1 004 personnes, représentatif des résidents
+     Nombre de personnes interrogées :
+                                   de France métropolitaine âgés de 18 ans et plus.
+     Dates de réalisation de l'enquête : Du 1 au 2 décembre 2026
+
+     Date et support de première publication : Le 3 décembre 2026 à 4h30 sur www.elabe.fr
+
+                                                                             1
+
+--- page 2 ---
+
+QUESTIONNAIRE
+     Toutes les questions sont posées à tous les répondants.
+
+     Q1. Parmi les qualificatifs suivants, quels sont ceux qui décrivent le mieux la société française
+     aujourd’hui d’après vous ?
+     En 1er ? En 2ème ? En 3ème ? Jusqu’à 3 réponses possibles à prioriser
+     Rotation aléatoire des items
+     1. Apaisée
+     2. Unie
+     3. Solidaire
+     4. Pacifique
+     5. Tolérante
+     6. Conflictuelle
+     7. Divisée
+
+     8. Individualiste
+     9. Violente
+     10. Intolérante
+
+     Q2. Diriez-vous que le climat social et le débat politique en France depuis le début de la
+     campagne présidentielle sont… ?
+     • Très apaisés
+     • Plutôt apaisés
+     • Plutôt violents
+     • Très violents
+
+     Q3. En comparaison des campagnes présidentielles précédentes, diriez-vous que le climat social
+     et le débat politique en France sont aujourd’hui... ?
+     • Beaucoup plus apaisés
+     • Un peu plus apaisés
+     • Ni plus apaisés ni plus violents
+     • Un peu plus violents
+
+     • Beaucoup plus violents
+
+     Q4. Dans chacun des espaces suivants, diriez-vous qu’il est aujourd’hui possible d’exprimer des
+     opinions différentes et d’en débattre de manière apaisée ?
+     Oui, tout à fait / Oui, plutôt / Non, pas vraiment / Non, pas du tout
+     Rotation aléatoire des items
+     1. Dans les médias
+     2. Au sein de la famille
+     3. Entre amis
+     4. Dans son quartier, avec ses voisins
+     5. Dans l'entreprise, sur le lieu de travail
+     6. Sur les réseaux sociaux
+
+                                                                             2
+
+--- page 3 ---
+
+Q5. Pour chacun des moyens d’action suivants, diriez-vous qu’il est efficace ou pas efficace pour
+     faire évoluer les décisions politiques en France ?
+     Très efficace / Plutôt efficace / Pas vraiment efficace / Pas du tout efficace
+     Rotation aléatoire des items
+     1. Voter à l'élection présidentielle
+     2. Interpeller son député ou un élu
+     3. Signer une pétition
+     4. Manifester pacifiquement
+     5. Faire grève
+     6. Bloquer des routes, des transports ou des lieux de production
+
+     7. Se mobiliser sur les réseaux sociaux
+     8. Participer à des actions violentes dans la rue
+
+     Q6. Quand vous pensez à votre situation et à la situation actuelle de la France, seriez-vous prêt à
+     aller jusqu’à vous révolter de manière violente contre la manière dont le pays est gouverné ?
+     Rotation aléatoire des items 1 et 3 (item 2 figé)
+     • Oui, je pourrais me révolter de manière violente
+     • Je pourrais me mobiliser, mais jamais de manière violente
+     • Non
+
+     Q7. De manière générale, à propos des violences qui peuvent avoir lieu pendant des
+     mobilisations sociales, de laquelle des opinions suivantes êtes-vous le plus proche ?
+     Rotation aléatoire des items
+     • Dans certaines situations, des actions violentes peuvent être compréhensibles pour faire entendre
+
+       une revendication qui n’est pas prise en compte
+     • La violence n'est jamais une manière acceptable d'exprimer une revendication, même lorsque les
+       autres moyens d'action semblent ne pas fonctionner
+
+     Q8. De manière générale, quand vous pensez à la politique à mener pour l’avenir de la France et
+     de la société française, de laquelle des opinions suivantes êtes-vous le plus proche ?
+     Rotation aléatoire des items
+     • Il faut faire évoluer la société et les lois de manière progressive, plutôt que vouloir faire des
+
+       changements radicaux
+     • Il faut faire des changements radicaux des lois et de la société, plutôt que vouloir les faire évoluer
+       progressivement
+
+                                                                             3
+
+--- page 4 ---
+
+NOTE SUR LES MARGES D’ERREUR
+
+     Comme toute enquête statistique, un sondage présente une incertitude appelée « marge d’erreur » ou « marge
+     d’incertitude ». La marge d’erreur ou d’incertitude d’un sondage dépend des effectifs utiles interrogés et du résultat
+     observé. En fonction des effectifs utiles, les marges d’erreur sont les suivantes avec un niveau de confiance de 95 % :
+
+                                   MARGES D'ERREUR
+          Pour un pourcentage de 5 ou 95% 10 ou 90% 20 ou 80% 30 ou 70% 40 ou 60% 50%
+
+            1000 répondants   1,4      1,9      2,5      2,8      3     3,1
+
+     Exemple de lecture :
+
+     Pour un résultat observé de 30% sur un effectif utile de 1000 répondants, il y a 95% de chances pour que le résultat réel soit
+     compris entre 27,2% et 32,8%.
+
+     La notice de ce sondage peut être consultée sur le site internet de la Commission des sondages : www.commission-des-sondages.fr
+
+     Toute publication ou toute reprise de ce sondage doit faire figurer la méthodologie et les marges d’erreurs :
+
+     « Echantillon de 1 004 personnes, représentatif des résidents de France métropolitaine âgés de 18 ans et plus. Interrogation par
+     Internet du 1 au 2 décembre 2026.
+     La représentativité de l’échantillon a été assurée selon la méthode des quotas appliquée aux variables suivantes : sexe, âge,
+     catégorie socio-professionnelle, région de résidence et catégorie d’agglomération.
+
+     Marge d’erreur comprise entre 1,4 et 3,1 pts de pourcentage. »
+
+                                                                             4
+
+--- page 5 ---
+
+ARTICLE 3
+
+                                   Les Français et les violences dans la campagne présidentielle
+     Objet du sondage :
+                                   et dans la rue
+                                   Echantillon de 1 004 personnes, représentatif des résidents
+                                   de France métropolitaine âgés de 18 ans et plus, constitué
+     Méthode :                     d’après la méthode des quotas (sexe, âge, profession de la
+                                   personne interrogée, catégorie d’agglomération et région
+                                   de résidence).
+     Conditions d’interrogation :  Les répondants ont été interrogés en ligne (Internet).
+
+     Nombre de sans réponse :      Voir « Résultats publiés »*
+
+                                   Oui. Gratification sous la forme de points cumulables et dont
+     Existence d’une gratification : la valeur s’élève à moins de 1€ pour un questionnaire
+                                   complété.
+
+                                   L’échantillon brut a été redressé sur les variables
+                                   sociodémographiques et professionnelles utilisées comme
+                                   quotas (données Insee issues du recensement de la
+                                   population 2022) ainsi que sur le statut d’occupation du
+     Critères de redressement :    logement (données Insee issues du recensement de la
+                                   population 2022), le vote au premier tour des élections
+                                   législatives 2024, au premier tour et au second tour de
+                                   l’élection présidentielle 2022 (données du Ministère de
+                                   l’Intérieur).
+
+     (*) Nous vous présentons dans ce document le nombre de « sans-réponse » pour chacune des questions publiées.
+     Les questions de quota étant obligatoires (de façon à s’assurer de la représentativité de l’échantillon) aucune des
+     personnes interrogées ne peut ne pas avoir répondu à l’ensemble du sondage.
+
+                                                                             5
+
+--- page 6 ---
+
+QUESTIONS PUBLIEES
+
+                 Parmi les qualificatifs suivants, quels sont ceux qui décrivent le
+                 mieux la société française aujourd’hui d’après vous ? PUBLIÉ
+                 % TOTAL DES CITATIONS
+                 Effectifs utiles                          1004
+                 Apaisée                                    2
+                 Unie                                       3
+                 Solidaire                                 10
+                 Pacifique                                  7
+                 Tolérante                                  8
+                 Conflictuelle                             58
+                 Divisée                                   69
+                 Individualiste                            46
+                 Violente                                  48
+                 Intolérante                               33
+                 Diriez-vous que le climat social et le débat politique en France
+                                                          PUBLIÉ
+                 depuis le début de la campagne présidentielle sont… ?
+                 Effectifs utiles                          1004
+                 Très apaisés                               1
+                 Plutôt apaisés                            15
+                 Plutôt violents                           58
+                 Très violents                             26
+                 Sans-réponses                              0
+                 En comparaison des campagnes présidentielles précédentes, diriez-
+                 vous que le climat social et le débat politique en France sont PUBLIÉ
+                 aujourd’hui... ?
+                 Effectifs utiles                          1004
+                 Beaucoup plus apaisés                      1
+                 Un peu plus apaisés                        5
+                 Ni plus apaisés ni plus violents          23
+                 Un peu plus violents                      37
+                 Beaucoup plus violents                    33
+                 Sans-réponses                              1
+                 Dans chacun des espaces suivants, diriez-vous qu’il est aujourd’hui
+                 possible d’exprimer des opinions différentes et d’en débattre de
+                                                          PUBLIÉ
+                 manière apaisée ?
+                 % TOTAL OUI
+                 Effectifs utiles                          1004
+                 Dans les médias                           23
+                 Au sein de la famille                     70
+                 Entre amis                                70
+                 Dans son quartier, avec ses voisins       43
+                 Dans l'entreprise, sur le lieu de travail 34
+                 Sur les réseaux sociaux                   20
+
+                                                                             6
+
+--- page 7 ---
+
+Pour chacun des moyens d’action suivants, diriez-vous qu’il est
+                 efficace ou pas efficace pour faire évoluer les décisions politiques
+                                                          PUBLIÉ
+                 en France ?
+                 % TOTAL EFFICACE
+                 Effectifs utiles                          1004
+                 Voter à l'élection présidentielle         64
+                 Interpeller son député ou un élu          35
+                 Signer une pétition                       33
+                 Manifester pacifiquement                  42
+                 Faire grève                               42
+                 Bloquer des routes, des transports ou des lieux de production 38
+                 Se mobiliser sur les réseaux sociaux      30
+                 Participer à des actions violentes dans la rue 17
+                 Quand vous pensez à votre situation et à la situation actuelle de la
+                 France, seriez-vous prêt à aller jusqu’à vous révolter de manière PUBLIÉ
+                 violente contre la manière dont le pays est gouverné ?
+                 Effectifs utiles                          1004
+                 Oui, je pourrais me révolter de manière violente 8
+                 Je pourrais me mobiliser, mais jamais de manière violente 58
+                 Non                                       33
+                 Sans-réponses                              1
+                 De manière générale, à propos des violences qui peuvent avoir lieu
+                 pendant des mobilisations sociales, de laquelle des opinions PUBLIÉ
+                 suivantes êtes-vous le plus proche ?
+                 Effectifs utiles                          1004
+                 Dans certaines situations, des actions violentes peuvent être
+                 compréhensibles pour faire entendre une revendication qui n'est pas 22
+                 prise en compte
+                 La violence n'est jamais une manière acceptable d'exprimer une
+                 revendication, même lorsque les autres moyens d'action semblent ne 77
+                 pas fonctionner
+                 Sans-réponses                              1
+                 De manière générale, quand vous pensez à la politique à mener
+                 pour l’avenir de la France et de la société française, de laquelle des PUBLIÉ
+                 opinions suivantes êtes-vous le plus proche ?
+                 Effectifs utiles                          1004
+                 Il faut faire évoluer la société et les lois de manière progressive, plutôt
+                                                           45
+                 que vouloir faire des changements radicaux
+                 Il faut faire des changements radicaux des lois et de la société, plutôt
+                                                           54
+                 que vouloir les faire évoluer progressivement
+                 Sans-réponses                              1
+
+                                                                             7

@@ -1,0 +1,151 @@
+# notice commission des sondages
+# source_pdf: archives/2026/decembre/10409-pres-les-violences-dans-la-campagne-odoxa-3-decembre.pdf
+# extraction: pdfplumber (layout=True)
+
+--- page 1 ---
+
+Notice
+
+                                 SONDAGE D’ACTUALITE
+
+                   SONDAGE RÉALISÉ PAR ODOXA POUR BACKBONE ET LE FIGARO
+
+                Première publication sur le site www.odoxa.fr, le 3 décembre 2026 à 17h
+
+          Article 2 :
+           ✓  Organisme ayant réalisé le sondage : Odoxa
+
+           ✓  Commanditaire(s) : Backbone et Le Figaro
+
+           ✓  Nombre de personnes interrogées : échantillon représentatif de 1 005 Français âgés de
+
+              18 ans et plus
+
+           ✓  Dates de réalisation : du 2 au 3 décembre 2026
+
+          Article 3 :
+
+            ✓  Le pourcentage de personnes n’ayant pas répondu à chacune des questions est indiqué
+               sur le rapport de l’enquête disponible sur le site www.odoxa.fr
+
+            ✓  Gratification : Gratification sous la forme de points cumulables et dont la valeur s’élève
+               à 0,675 € pour un questionnaire complété.
+
+            ✓  Redressement : l’échantillon brut a été redressé sur les variables
+
+               sociodémographiques et professionnelles utilisées comme quotas ainsi que sur le vote
+               au premier et au second tours de l’élection présidentielle de 2022
+
+--- page 2 ---
+
+Questions posées
+
+          Q1. Avez-vous le sentiment que la campagne présidentielle de 2027 est plus violente que les
+
+          précédentes campagnes présidentielles ?
+            •  Oui, tout à fait
+
+            •  Oui, plutôt
+            •  Non, plutôt pas
+            •  Non, pas du tout
+
+          Q2. Selon vous, parmi les partis politiques suivants, quel est celui qui entretient le plus la violence
+          dans cette campagne présidentielle ?
+
+            •  Le Parti communiste français (PCF)
+            •  La France insoumise (LFI)
+            •  Les Ecologistes
+
+            •  Le Parti socialiste (PS)
+            •  Renaissance
+            •  Horizons
+            •  Les Républicains (LR)
+            •  Nouvelle Energie
+            •  Le Rassemblement National (RN)
+
+            •  Reconquête
+            •  Aucun de ces partis / pas plus un de ces partis qu’un autre
+
+          Q3. Le second tour de l’élection présidentielle est prévu le 2 mai 2027, soit le lendemain de la Fête du
+          Travail du 1er mai. Certains responsables politiques estiment que cette proximité avec le 1er mai
+
+          pourrait favoriser les tensions, violences et débordements.
+          A ce sujet, diriez-vous que… ?
+
+            •  Vous pensez vous-même que ce calendrier accentue les risques de tensions et violences
+            •  Vous estimez que les dates de scrutin devraient être modifiées
+               - Oui
+               - Non
+
+          Q4. Certains meetings politiques ont récemment été perturbés par des actions de contestation.
+
+          A ce sujet, de laquelle des opinions suivantes vous sentez-vous le/la plus proche ?
+
+            •  Il est normal de pouvoir exprimer son opposition à un parti ou un candidat, y compris lors d’un
+               évènement de campagne
+            •  Les meetings politiques devraient pouvoir se dérouler sans être perturbés par des actions de
+               contestation
+
+--- page 3 ---
+
+Q5. En cas de victoire de Marine Le Pen, certains envisagent de manifester pour exprimer leur
+          opposition.
+          A ce sujet, diriez-vous que… ?
+
+            •  Vous estimez qu’il est légitime de manifester son opposition à la victoire d’un candidat élu
+               démocratiquement
+            •  Vous craignez que certains opposants n’acceptent pas cette victoire et s’y opposent par des
+               actions violentes
+
+               - Oui
+               - Non
+
+--- page 4 ---
+
+Tout sondage est affecté de marges d’erreurs
+
+          Avec ces effectifs, la marge d’erreur des résultats s'établit selon le score visé, entre plus ou
+          moins 1,4 et 3,1 points
+
+--- page 5 ---
+
+Structure
+
+                                         Base non % non Coefficient Base % pondéré
+                                         pondérée pondéré Pondératio pondérée
+                                                     n
+                 Total                    1 005 100,0%    1 005 100,0%
+                 Sexe
+                 Un homme                  480 47,8% 1,00  478 47,6%
+                 Une femme                 525 52,2% 1,00  527 52,4%
+                 Age
+                 18-24 ans                 100 10,0% 1,03  103 10,3%
+                 25-34 ans                 139 13,8% 1,06  148 14,7%
+                 35-49 ans                 237 23,6% 1,03  244 24,3%
+                 50-64 ans                 269 26,8% 0,91  245 24,4%
+                 65 ans et +               260 25,9% 1,02  265 26,3%
+                 CSP/Profession de l'interviewé
+                 Agriculteur, indépendant, chef d'entreprise 49 4,9% 0,92 45 4,5%
+                 Cadre et profession intellectuelle supérieure 113 11,2% 0,86 97 9,7%
+                 Profession intermédiaire  145 14,4% 1,02  148 14,7%
+                 Employé                   192 19,1% 0,88  170 16,9%
+                 Ouvrier                    99  9,9% 1,29  128 12,7%
+                 Retraité                  264 26,3% 1,07  282 28,1%
+                 Elève / étudiant           57  5,7% 0,92  52  5,2%
+                 Autre inactif              86  8,6% 0,96  82  8,2%
+                 Catégorie d'agglomération
+                 Rural                     237 23,6% 0,88  209 20,8%
+                 Moins de 20 000 hab       166 16,5% 1,08  180 17,9%
+                 De 20 000 à 99 999 hab    134 13,3% 1,07  143 14,2%
+                 100 000 hab et plus       314 31,2% 0,99  311 30,9%
+                 Agglomération parisienne  154 15,3% 1,06  163 16,2%
+                 Région UDA9
+                 Région Parisienne         178 17,7% 1,04  186 18,5%
+                 Nord                       64  6,4% 0,95  61  6,1%
+                 Est                        89  8,9% 0,95  84  8,4%
+                 Bassin Parisien Est        81  8,1% 0,93  75  7,5%
+                 Bassin Parisien Ouest      84  8,4% 1,08  91  9,0%
+                 Ouest                     125 12,4% 1,11  139 13,8%
+                 Sud Ouest                 125 12,4% 0,92  115 11,5%
+                 Sud Est                   124 12,3% 1,00  124 12,3%
+                 Méditerranée              135 13,4% 0,97  130 13,0%

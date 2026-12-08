@@ -1,0 +1,1174 @@
+# notice commission des sondages
+# source_pdf: archives/2026/decembre/10412-pres-barometre-politique-yougov-le-huffpost-3-decembre.pdf
+# extraction: pdfplumber (layout=True)
+
+--- page 1 ---
+
+Baromètre                  politique
+
+            pour        Le      HuffPost
+
+            Réalisé       par    YouGov
+
+            Terrain  du  30  novembre    au  03  décembre
+            2026
+
+            Notice   technique   à  la Commission     des
+
+            Sondages
+
+            Adam.chauchefoin@yougov.com
+            Eva.pierrey@yougov.com
+
+--- page 2 ---
+
+Informations                                    générales                             &
+
+            Méthodologie
+
+--- page 3 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 3
+
+      Informations      générales     sur  le  sondage
+
+       Organisme   ayant réalisé le sondage            YouGov
+
+       Commanditaires    du sondage                    Le HuffPost
+
+                                                       Gratification sous forme de points cumulables, dont le montant
+       Existence  d’une gratification
+                                                       correspondant environ à 0,4 € pour questionnaire complété.
+
+--- page 4 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 4
+
+      Méthodologie
+
+                   Echantillon
+                   •  1029  personnes  représentatives de la population française (18+)
+
+                   Méthodologie
+                   •  Le sondage  a été effectué en ligne, sur le panel propriétaire de YouGov
+
+                   •  Les  données  sont pondérées pour être représentatives des adultes français (quotas sur le genre,
+                      l’âge, la région, la CSP et les votes aux élections présidentielles de 2022)
+
+                   Terrain
+                   •  En  France
+
+                   •  Terrain réalisé du 30 novembre  au 03 décembre  2026
+
+         En raison des arrondis, la somme des pourcentages n’est pas égale à 100% dans certains cas.
+
+--- page 5 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 5
+
+      Méthodologie
+
+                Pour un échantillon de 1000 personnes  interrogées, les marges d’erreur sont les suivantes, avec un
+                niveau de confiance de 95%  :
+
+                    Pour un pourcentage de : 5% 10%    20%     30%    40%    50%     60%    70%    80%     90%    95%
+
+          Echantillon
+           de 1000  La marge d'erreur est de : 1,40 1,90 2,50  2,80   3,00   3,10    3,00   2,80   2,50    1,90   1,40
+          personnes
+
+                   Le résultat réel se situe dans 8,1 et 17,5 et 27,2 et 37,0 et 46,9 et 57,0 et 67,2 et 77,5 et 88,1 et 93,6 et
+                                       3,6 et 6,4
+                      une fourchette de :       11,9   22,5    32,8   43,0   53,1    63,0   72,8   82,5    91,9   96,4
+
+                 Exemple de lecture du tableau : pour un échantillon de 1 000 personnes, si le pourcentage mesuré est de 10%, la
+                 marge d’erreur est égale à 1,9. Le vrai pourcentage est donc compris entre 8,1% et 11,9%.
+
+--- page 6 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 6
+
+      Structure     de  l’échantillon
+
+                                      Brut (%)  Redressé (%)                                    Brut (%)  Redressé (%)
+
+                              Genre
+                                                                                  Taille d'agglomération
+      Un homme                         46.45       48
+                                                                Moins de 20 000 habitants        41.98       38.7
+      Une femme                        53.55       52
+                                                                Entre 20 000 et 100 000 habitants 14.29      14.3
+                              Age
+                                                                Plus de 100 000 habitants        43.73        47
+      18-24                             7.09       10.2
+      25-34                            11.18       14.6                   Vote au présidentielle de 2022 - premier tour
+      35-44                            15.45       15.7         Emmanuel Macron                  23.03       20.5
+      45-54                            17.10       15.8
+                                                                Marine Le Pen                    21.09       17.1
+      55-64                            21.57       15.8
+                                                                Jean-Luc Mélenchon               12.63       16.2
+      65+                              27.60       27.9
+                                                                Eric Zemmour                      5.54       5.2
+                             Région
+                                                                Yannick Jadot                     3.40       3.4
+      Nord-Est                         21.87       21.4
+      Nord-Ouest                       21.57       22.9         Valérie Pécresse                  3.21       3.5
+      Region Parisienne                17.88       18.5         Autres                            8.07       7.8
+      Sud-Est                          27.41       25.6
+                                                                Vote blanc / N'a pas voté / Ne sait pas 23.03 26.3
+      Sud-Ouest                        11.27       11.6
+                                                                          Vote au présidentielle de 2022 - second tour
+                              CSP
+                                                                Macron                           38.78       42.2
+      CSP+                             23.71       31
+                                                                Le Pen                           28.28       29.8
+      CSP-                             30.81       28
+                                                                Non votant (vote blanc, ne sais pas, n'ai
+      Inactifs                         45.48       41                                            32.94        28
+                                                                pas vote)
+                                                           * En raison des arrondis, les totaux sont susceptibles d’être supérieurs ou inférieurs à 100 de 0,1 point.
+
+--- page 7 ---
+
+Questionnaire
+
+--- page 8 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 8
+
+      Questionnaire
+
+       [A tous] Politiquement, vous situez-vous… ?
+
+       Très a gauche
+       A gauche
+       Au centre
+
+       A droite
+       Très a droite
+       Ni a gauche, ni a droite
+
+       Je ne sais pas
+
+       [A tous] Indépendamment  des élections, de quel parti politique vous sentez-vous le plus proche ? Si vous ne vous sentez
+       proche d'aucun parti, vous pouvez sélectionner 'aucun'
+
+       Lutte Ouvrière (LO)                        L'Union des Démocrates et Indépendants (UDI)
+
+       Nouveau Parti Anticapitaliste (NPA)        Les Républicains (LR)
+       Le Parti Communiste Français (PCF)         Une formation souverainiste (UPR de François
+       La France insoumise (LFI)                  Asselineau, Debout la France de Nicolas Dupont-
+
+       Le Parti Socialiste (PS)                   Aignan…)
+       Europe Ecologie / Les Verts (EELV)         Le Rassemblement National (RN)
+       Renaissance (anciennement : La République En Un autre parti politique
+
+       Marche !)                                  Je ne me reconnais dans aucun parti politique
+       Le Mouvement démocrate (MoDem)             Je ne sais pas
+
+--- page 9 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 9
+
+      Questionnaire
+
+       [A tous] Avez-vous une opinion favorable ou défavorable des personnalités politiques suivantes ?
+
+       François Bayrou                   Marine Tondelier                          •  Très favorable
+
+       Jean-Luc Mélenchon                Michel Barnier                            •  Plutôt favorable
+       Eric Zemmour                      Eric Ciotti                               •  Plutôt défavorable
+       Manuel Valls                      Marion Maréchal                           •  Très défavorable
+       Rachida Dati                      Marine Le Pen                             •  Je ne sais pas
+
+       Anne Hidalgo                      Olivier Faure
+       Elisabeth Borne                   Dominique de Villepin
+       Valérie Pécresse                  Bruno Retailleau
+
+       Nicolas Sarkozy                   Yaël Braun-Pivet
+       François Hollande                 Bernard Cazeneuve
+       Laurent Wauquiez                  Yannick Jadot
+
+       Mathilde Panot                    Raphaël Glucksmann
+       Gabriel Attal                     Jordan Bardella
+       Sandrine Rousseau                 Fabien Roussel
+       Gérard Larcher                    François Ruffin
+
+       Edouard Philippe                  David Lisnard
+       Gérald Darmanin                   Sarah Knafo
+       Manuel Bompard                    Benoît Payan
+
+       Xavier Bertrand                   Bally Bagayoko
+
+--- page 10 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 10
+
+      Questionnaire
+
+       [A tous] Quel jugement portez-vous sur l'action d'Emmanuel Macron comme Président de la République ?
+
+       Très favorable
+       Plutôt favorable
+       Plutôt défavorable
+
+       Très défavorable
+       Je ne sais pas
+
+       [A tous] Quel jugement portez-vous sur l'action de Sébastien Lecornu comme Premier ministre ?
+
+       Très favorable
+       Plutôt favorable
+
+       Plutôt défavorable
+       Très défavorable
+       Je ne sais pas
+
+       [A tous] Quel jugement portez-vous sur l'action du Gouvernement ?
+
+       Très favorable
+       Plutôt favorable
+       Plutôt défavorable
+       Très défavorable
+
+       Je ne sais pas
+
+--- page 11 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 11
+
+      Questionnaire
+
+       [A tous] Diriez-vous que le gouvernement a une bonne ou une mauvaise gestion de l'économie ?
+
+       Une très bonne gestion de l'économie
+       Une assez bonne gestion de l'économie
+       Une assez mauvaise gestion de l'économie
+
+       Une très mauvaise gestion de l'économie
+       Je ne sais pas
+
+       [A tous] En politique, quel est votre principal sujet de préoccupation ?
+
+       Le pouvoir d'achat                         Les impôts
+       L'immigration                              Le risque terroriste
+
+       L'insécurité                               Les affaires étrangères et européennes
+       La protection sociale (retraites, sécurité sociale...) Le logement
+       L'environnement                            L'intelligence artificielle et les nouvelles
+       La situation sanitaire                     technologies
+
+       Le chômage, l'emploi                       Je ne sais pas
+       La dette et les finances publiques
+       L'éducation
+
+--- page 12 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 12
+
+      Questionnaire
+
+       [A tous] Comment décririez-vous l'état de l'économie française en ce moment ?
+
+       Très bon état
+       Assez bon état
+       Ni en bon, ni en mauvais état
+
+       Assez mauvais état
+       Très mauvais état
+       Je ne sais pas
+
+       [A tous] Dans quelle mesure êtes-vous d'accord ou pas d'accord avec les affirmations suivantes ?
+
+       Le gouvernement protège les intérêts des personnes comme moi
+
+       La société que prône le gouvernement est globalement celle dans laquelle je souhaite vivre    •  Tout à fait d'accord
+       Le gouvernement est composé de personnes compétentes                                          •  Plutôt d'accord
+       Le gouvernement est prêt à prendre des décisions impopulaires si elles sont bonnes pour le pays • Plutôt pas d'accord
+
+       Le gouvernement a une ligne claire, dont il ne bouge pas                                      •  Pas d'accord du tout
+       Le gouvernement a de bonnes intentions, même si je ne suis pas toujours d'accord avec ses positions • Je ne sais pas
+       Le gouvernement s'adresse à toute la population, pas seulement à ses électeurs
+
+       Le gouvernement va de l'avant, et propose des mesures modernes
+
+--- page 13 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 13
+
+      Questionnaire
+
+       [A tous] Si demain avaient lieu des élections, préfèreriez-vous voir élu un gouvernement de Gauche, du Centre, ou de Droite ?
+
+       Un gouvernement d'Extrême Gauche
+       Un gouvernement de Gauche
+       Un gouvernement du Centre
+
+       Un gouvernement de Droite
+       Un gouvernement d'Extrême Droite
+       Je ne sais pas
+
+       [A tous] En général, diriez-vous avoir confiance, ou non, en les responsables politiques et la qualité de la démocratie en France ?
+
+       Tout à fait confiance
+
+       Plutôt confiance
+       Plutôt pas confiance
+       Pas confiance du tout
+
+       Je ne sais pas
+
+--- page 14 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 14
+
+      Questionnaire
+
+       [A tous] Selon vous, les partis politiques suivants sont-ils plutôt unis ou divisés ?
+
+       Le Parti Socialiste (PS)                     •  Uni
+       Renaissance (RE, ex-LREM)                    •  Uni, même s'il existe des divergences sur certaines questions
+       Les Républicains (LR)                        •  Divisé
+
+       La France Insoumise (LFI)                    •  Je ne sais pas
+       Le Rassemblement National (RN)
+       Europe Ecologie Les Verts (EELV)
+
+       [A tous] Selon vous, lequel des partis suivants représente la meilleure opposition au gouvernement actuel ?
+
+       Le Parti Communiste (PC)
+
+       La France Insoumise (LFI)
+       Europe Ecologie Les Verts (EELV)
+       Le Parti Socialiste (PS)
+
+       Les Républicains (LR)
+       Le Rassemblement National (RN)
+       Aucun de ces partis
+
+       Je ne sais pas
+
+--- page 15 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 15
+
+      Questionnaire
+
+       [A tous] Certains candidats à la présidentielle de 2027 proposent d'abaisser l'âge du droit de vote de 18 à 16 ans en France.
+
+       Êtes-vous favorable ou opposé(e) à cette mesure ?
+
+       Tout à fait favorable
+       Plutôt favorable
+
+       Plutôt opposé(e)
+       Tout à fait opposé(e)
+       Je ne sais pas
+
+       [A tous] Parmi les sources d'information suivantes, lesquelles utilisez-vous le plus souvent pour suivre l'actualité politique ?
+
+       La télévision
+       Internet (sites, applications, réseaux sociaux...)
+       En discutant avec mon entourage (famille, amis, collègues...)
+
+       La radio
+       La presse écrite papier (quotidiens, magazines...)
+       Je ne suis pas l'actualité politique
+
+--- page 16 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 16
+
+      Questionnaire
+
+       [Aux répondants suivant l'actualité politique sur Internet] Et sur Internet, parmi les sources d'informations suivantes, lesquelles
+
+       utilisez-vous le plus souvent pour suivre l'actualité politique ?
+
+       Les comptes de réseaux sociaux des médias traditionnels (leurs comptes Instagram, TikTok, X, YouTube...)
+       Les sites ou applications des médias traditionnels (Le Monde, Le Figaro, franceinfo, BFMTV...)
+
+       Les sites, applications ou comptes des médias nés sur Internet (Brut, Le HuffPost, HugoDécrypte...)
+       Les comptes de journalistes indépendants
+       Les comptes de créateurs de contenu qui abordent régulièrement la politique (youtubeurs, influenceurs, streamers...)
+
+       Les comptes de responsables politiques ou de partis politiques
+       Les assistants d'intelligence artificielle (ChatGPT, Le Chat, Gemini, Copilot...)
+       Autre, veuillez préciser
+
+--- page 17 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 17
+
+      Questionnaire
+
+       [A tous] Faites-vous confiance aux journalistes des médias traditionnels (presse, télévision, radio) pour vous informer sur
+
+       l'actualité politique ?
+
+       Tout à fait confiance
+       Plutôt confiance
+
+       Plutôt pas confiance
+       Pas du tout confiance
+       Je ne sais pas
+
+       [A tous] Faites-vous confiance aux créateurs de contenus qui traitent de l'actualité politique (youtubeurs, influenceurs,
+       streamers) pour vous informer sur l'actualité politique ?
+
+       Tout à fait confiance
+       Plutôt confiance
+
+       Plutôt pas confiance
+       Pas du tout confiance
+       Je ne sais pas
+
+--- page 18 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 18
+
+      Questionnaire
+
+       [A tous] Selon vous, les créateurs de contenu qui traitent de l'actualité politique devraient-ils faire preuve de neutralité politique ?
+
+       Par neutralité politique, nous entendons le fait de présenter les faits de façon objective, donner une place équilibrée aux
+       différents points de vue et ne pas chercher à orienter les opinions politiques de leur public.
+
+       Oui, ils devraient y être obligés
+
+       Oui, mais sans obligation : cela devrait rester leur choix
+       Ils peuvent prendre parti, mais devraient être transparents sur leurs opinions politiques
+       Non, ils devraient être totalement libres d'exprimer leurs opinions politiques
+
+       Je ne sais pas
+
+--- page 19 ---
+
+Résultats
+
+--- page 20 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 20
+
+      Résultats
+
+       [A tous] Politiquement, vous situez-vous… ?
+
+                                   Echantillon Brut   Redressé
+                                         N=   1029      1029
+
+                                  Très à gauche 5%      5%
+                                     A gauche 20%       23%
+
+                                     Au centre 12%      12%
+                                      A droite 20%      20%
+
+                                   Très à droite 17%    15%
+                            Ni à gauche, ni à droite 18% 17%
+
+                                  Je ne sais pas 9%     8%
+
+--- page 21 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 21
+
+      Résultats
+
+       [A tous] Indépendamment  des élections, de quel parti politique vous sentez-vous le plus proche ? Si vous ne vous sentez
+
+       proche d'aucun parti, vous pouvez sélectionner 'aucun'
+
+                                       Echantillon Brut    Redressé
+
+                                            N=    1029      1029
+                                  Lutte Ouvrière (LO) 1%     1%
+                        Nouveau Parti Anticapitaliste (NPA) 1% 1%
+
+                       Le Parti Communiste Français (PCF) 1% 1%
+                              La France insoumise (LFI) 10% 12%
+
+                                Le Parti Socialiste (PS) 8%  9%
+                         Europe Ecologie Les Verts (EELV) 3% 3%
+
+          Renaissance (anciennement : La République En Marche !) 6% 6%
+                        Le Mouvement démocrate (Modem) 1%    2%
+
+                 L'Union des Démocrates et Indépendants (UDI) 1% 0%
+                                Les Républicains (LR) 6%     6%
+          Une formation souverainiste (UPR de François Asselineau,
+                                                  2%         2%
+                 Debout la France de Nicolas Dupont-Aignan…)
+                         Le Rassemblement National (RN) 23% 21%
+                                Un autre parti politique 4%  4%
+                  Je ne me reconnais dans aucun parti politique 28% 27%
+
+                                     Je ne sais pas 5%       5%
+
+--- page 22 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 22
+
+      Résultats
+
+       [A tous] Avez-vous une opinion favorable ou défavorable des personnalités politiques suivantes ?
+
+                                                                                              Valérie Pécresse
+      Jean-Luc Mélenchon                          Xavier Bertrand
+                                                                                                       Echantillon Brut Redressé
+               Echantillon Brut Redressé                   Echantillon Brut Redressé
+                                                                                                            N=  1029     1029
+                    N=  1029     1029                           N=  1029     1029
+                                                                                                     Très favorable 2%   2%
+              Très favorable 11% 12%                      Très favorable 2%  2%
+                                                                                                     Plutôt favorable 12% 12%
+             Plutôt favorable 11% 13%                    Plutôt favorable 14% 14%
+                                                                                                    Favorable (NET) 14%  13%
+            Favorable (NET) 22%  25%                    Favorable (NET) 17%  16%
+                                                                                                   Plutôt défavorable 24% 25%
+           Plutôt défavorable 9% 10%                    Plutôt défavorable 23% 24%
+                                                                                                    Très défavorable 48% 48%
+            Très défavorable 63% 60%                    Très défavorable 39% 38%
+                                                                                                   Défavorable (NET) 71% 73%
+           Défavorable (NET) 72% 70%                   Défavorable (NET) 61% 62%
+                                                                                                     Je ne sais pas 15%  14%
+              Je ne sais pas 6%  6%                       Je ne sais pas 22% 22%
+                                                                                              Eric Zemmour
+      Yannick Jadot                               Bruno Retailleau
+                                                                                                       Echantillon Brut Redressé
+               Echantillon Brut Redressé                   Echantillon Brut Redressé
+                                                                                                            N=  1029     1029
+                    N=  1029     1029                           N=  1029     1029
+                                                                                                     Très favorable 7%   7%
+              Très favorable 3%  3%                       Très favorable 4%  4%
+                                                                                                     Plutôt favorable 13% 12%
+             Plutôt favorable 14% 14%                    Plutôt favorable 20% 20%
+                                                                                                    Favorable (NET) 20%  19%
+            Favorable (NET) 17%  17%                    Favorable (NET) 25%  24%
+                                                                                                   Plutôt défavorable 14% 14%
+           Plutôt défavorable 22% 23%                   Plutôt défavorable 20% 20%
+                                                                                                    Très défavorable 60% 61%
+            Très défavorable 33% 32%                    Très défavorable 41% 41%
+                                                                                                   Défavorable (NET) 74% 75%
+           Défavorable (NET) 55% 55%                   Défavorable (NET) 60% 61%
+                                                                                                     Je ne sais pas 6%   6%
+              Je ne sais pas 28% 28%                      Je ne sais pas 15% 15%
+                                                                                              Edouard Philippe
+      Anne Hidalgo                                Marine Le Pen
+                                                                                                       Echantillon Brut Redressé
+               Echantillon Brut Redressé                   Echantillon Brut Redressé
+                                                                                                            N=  1029     1029
+                    N=  1029     1029                           N=  1029     1029
+                                                                                                     Très favorable 2%   2%
+              Très favorable 2%  3%                       Très favorable 21% 20%
+                                                                                                     Plutôt favorable 18% 18%
+             Plutôt favorable 12% 12%                    Plutôt favorable 19% 18%
+                                                                                                    Favorable (NET) 21%  21%
+            Favorable (NET) 14%  15%                    Favorable (NET) 40%  37%
+                                                                                                   Plutôt défavorable 23% 23%
+           Plutôt défavorable 23% 24%                   Plutôt défavorable 11% 11%
+                                                                                                    Très défavorable 45% 45%
+            Très défavorable 51% 49%                    Très défavorable 42% 45%
+                                                                                                   Défavorable (NET) 68% 68%
+           Défavorable (NET) 74% 73%                   Défavorable (NET) 52% 56%
+                                                                                                     Je ne sais pas 11%  12%
+              Je ne sais pas 12% 12%                      Je ne sais pas 8%  7%
+
+--- page 23 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 23
+
+      Résultats
+
+       [A tous] Avez-vous une opinion favorable ou défavorable des personnalités politiques suivantes ?
+
+                                                                                              Mathilde Panot
+      François Hollande                           Olivier Faure
+                                                                                                       Echantillon Brut Redressé
+               Echantillon Brut Redressé                   Echantillon Brut Redressé
+                                                                                                            N=  1029     1029
+                    N=  1029     1029                           N=  1029     1029
+                                                                                                     Très favorable 6%   6%
+              Très favorable 3%  3%                       Très favorable 2%  3%
+                                                                                                     Plutôt favorable 9% 10%
+             Plutôt favorable 20% 20%                    Plutôt favorable 13% 14%
+                                                                                                    Favorable (NET) 15%  16%
+            Favorable (NET) 23%  23%                    Favorable (NET) 16%  17%
+                                                                                                   Plutôt défavorable 12% 13%
+           Plutôt défavorable 27% 28%                   Plutôt défavorable 19% 19%
+                                                                                                    Très défavorable 56% 53%
+            Très défavorable 41% 39%                    Très défavorable 38% 36%
+                                                                                                   Défavorable (NET) 68% 66%
+           Défavorable (NET) 68% 68%                   Défavorable (NET) 57% 56%
+                                                                                                     Je ne sais pas 18%  18%
+              Je ne sais pas 9%  9%                       Je ne sais pas 27% 28%
+                                                                                              Gabriel Attal
+      Nicolas Sarkozy                             Sandrine Rousseau
+                                                                                                       Echantillon Brut Redressé
+               Echantillon Brut Redressé                   Echantillon Brut Redressé
+                                                                                                            N=  1029     1029
+                    N=  1029     1029                           N=  1029     1029
+                                                                                                     Très favorable 3%   3%
+              Très favorable 5%  5%                       Très favorable 3%  4%
+                                                                                                     Plutôt favorable 16% 16%
+             Plutôt favorable 17% 16%                    Plutôt favorable 10% 11%
+                                                                                                    Favorable (NET) 19%  19%
+            Favorable (NET) 22%  21%                    Favorable (NET) 13%  14%
+                                                                                                   Plutôt défavorable 25% 26%
+           Plutôt défavorable 20% 21%                   Plutôt défavorable 16% 16%
+                                                                                                    Très défavorable 46% 45%
+            Très défavorable 49% 49%                    Très défavorable 46% 44%
+                                                                                                   Défavorable (NET) 70% 71%
+           Défavorable (NET) 69% 70%                   Défavorable (NET) 62% 61%
+                                                                                                     Je ne sais pas 10%  10%
+              Je ne sais pas 10% 9%                       Je ne sais pas 26% 25%
+                                                                                              François Bayrou
+      Fabien Roussel                              François Ruffin
+                                                                                                       Echantillon Brut Redressé
+               Echantillon Brut Redressé                   Echantillon Brut Redressé
+                                                                                                            N=  1029     1029
+                    N=  1029     1029                           N=  1029     1029
+                                                                                                     Très favorable 1%   1%
+              Très favorable 2%  3%                       Très favorable 5%  5%
+                                                                                                     Plutôt favorable 11% 11%
+             Plutôt favorable 17% 18%                    Plutôt favorable 17% 18%
+                                                                                                    Favorable (NET) 12%  12%
+            Favorable (NET) 20%  21%                    Favorable (NET) 22%  23%
+                                                                                                   Plutôt défavorable 25% 26%
+           Plutôt défavorable 21% 21%                   Plutôt défavorable 20% 20%
+                                                                                                    Très défavorable 51% 50%
+            Très défavorable 34% 33%                    Très défavorable 32% 31%
+                                                                                                   Défavorable (NET) 77% 76%
+           Défavorable (NET) 55% 54%                   Défavorable (NET) 52% 51%
+                                                                                                     Je ne sais pas 12%  12%
+              Je ne sais pas 25% 25%                      Je ne sais pas 26% 26%
+
+--- page 24 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 24
+
+      Résultats
+
+       [A tous] Avez-vous une opinion favorable ou défavorable des personnalités politiques suivantes ?
+
+                                                                                              Jordan Bardella
+      Gérald Darmanin                             Gérard Larcher
+                                                                                                       Echantillon Brut Redressé
+               Echantillon Brut Redressé                   Echantillon Brut Redressé
+                                                                                                            N=  1029     1029
+                    N=  1029     1029                           N=  1029     1029
+                                                                                                     Très favorable 21%  19%
+              Très favorable 3%  3%                       Très favorable 1%  1%
+                                                                                                     Plutôt favorable 16% 16%
+             Plutôt favorable 19% 18%                    Plutôt favorable 10% 10%
+                                                                                                    Favorable (NET) 38%  35%
+            Favorable (NET) 22%  21%                    Favorable (NET) 11%  11%
+                                                                                                   Plutôt défavorable 11% 12%
+           Plutôt défavorable 22% 22%                   Plutôt défavorable 21% 21%
+                                                                                                    Très défavorable 43% 45%
+            Très défavorable 43% 44%                    Très défavorable 47% 46%
+                                                                                                   Défavorable (NET) 54% 57%
+           Défavorable (NET) 66% 66%                   Défavorable (NET) 68% 67%
+                                                                                                     Je ne sais pas 9%   8%
+              Je ne sais pas 13% 13%                      Je ne sais pas 21% 22%
+                                                                                              Marion Maréchal
+      Yaël Braun-Pivet                            Eric Ciotti
+                                                                                                       Echantillon Brut Redressé
+               Echantillon Brut Redressé                   Echantillon Brut Redressé
+                                                                                                            N=  1029     1029
+                    N=  1029     1029                           N=  1029     1029
+                                                                                                     Très favorable 12%  12%
+              Très favorable 2%  2%                       Très favorable 8%  7%
+                                                                                                     Plutôt favorable 19% 18%
+             Plutôt favorable 11% 11%                    Plutôt favorable 20% 20%
+                                                                                                    Favorable (NET) 31%  30%
+            Favorable (NET) 13%  13%                    Favorable (NET) 28%  27%
+                                                                                                   Plutôt défavorable 13% 14%
+           Plutôt défavorable 18% 19%                   Plutôt défavorable 13% 14%
+                                                                                                    Très défavorable 43% 45%
+            Très défavorable 38% 37%                    Très défavorable 44% 44%
+                                                                                                   Défavorable (NET) 57% 59%
+           Défavorable (NET) 56% 56%                   Défavorable (NET) 57% 58%
+                                                                                                     Je ne sais pas 12%  11%
+              Je ne sais pas 31% 32%                      Je ne sais pas 15% 15%
+                                                                                              Manuel Bompard
+      Laurent Wauquiez                            Rachida Dati
+                                                                                                       Echantillon Brut Redressé
+               Echantillon Brut Redressé                   Echantillon Brut Redressé
+                                                                                                            N=  1029     1029
+                    N=  1029     1029                           N=  1029     1029
+                                                                                                     Très favorable 6%   6%
+              Très favorable 1%  1%                       Très favorable 1%  1%
+                                                                                                     Plutôt favorable 10% 11%
+             Plutôt favorable 12% 12%                    Plutôt favorable 10% 9%
+                                                                                                    Favorable (NET) 16%  18%
+            Favorable (NET) 12%  13%                    Favorable (NET) 11%  11%
+                                                                                                   Plutôt défavorable 14% 14%
+           Plutôt défavorable 25% 25%                   Plutôt défavorable 24% 25%
+                                                                                                    Très défavorable 47% 45%
+            Très défavorable 42% 42%                    Très défavorable 53% 52%
+                                                                                                   Défavorable (NET) 61% 59%
+           Défavorable (NET) 68% 67%                   Défavorable (NET) 77% 77%
+                                                                                                     Je ne sais pas 23%  23%
+              Je ne sais pas 20% 20%                      Je ne sais pas 12% 12%
+
+--- page 25 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 25
+
+      Résultats
+
+       [A tous] Avez-vous une opinion favorable ou défavorable des personnalités politiques suivantes ?
+
+       Benoît Payan                  Marine Tondelier               Elisabeth Borne               Sarah Knafo
+              Echantillon Brut Redressé     Echantillon Brut Redressé      Echantillon Brut Redressé     Echantillon Brut Redressé
+                   N=  1029    1029               N=  1029   1029               N=  1029    1029              N=  1029    1029
+             Très favorable 2% 2%          Très favorable 4%  5%          Très favorable 1% 2%          Très favorable 13% 13%
+            Plutôt favorable 8% 8%         Plutôt favorable 11% 12%      Plutôt favorable 13% 13%      Plutôt favorable 13% 13%
+            Favorable (NET) 10% 10%       Favorable (NET) 15% 17%       Favorable (NET) 15% 15%        Favorable (NET) 26% 25%
+           Plutôt défavorable 16% 15%    Plutôt défavorable 16% 16%     Plutôt défavorable 22% 22%    Plutôt défavorable 12% 12%
+           Très défavorable 31% 31%       Très défavorable 48% 46%      Très défavorable 51% 50%       Très défavorable 37% 38%
+          Défavorable (NET) 47% 46%      Défavorable (NET) 64% 63%     Défavorable (NET) 73% 72%      Défavorable (NET) 49% 50%
+             Je ne sais pas 43% 44%        Je ne sais pas 21% 20%         Je ne sais pas 13% 13%        Je ne sais pas 26% 25%
+       Bernard Cazeneuve             Raphaël Glucksmann             Dominique de Villepin         Bally Bagayoko
+              Echantillon Brut Redressé     Echantillon Brut Redressé      Echantillon Brut Redressé     Echantillon Brut Redressé
+                   N=  1029    1029               N=  1029   1029               N=  1029    1029              N=  1029    1029
+             Très favorable 3% 3%          Très favorable 5%  5%          Très favorable 3% 3%          Très favorable 8% 9%
+            Plutôt favorable 16% 16%       Plutôt favorable 17% 17%      Plutôt favorable 18% 19%      Plutôt favorable 11% 11%
+            Favorable (NET) 19% 19%       Favorable (NET) 22% 22%       Favorable (NET) 21% 22%        Favorable (NET) 18% 20%
+           Plutôt défavorable 23% 24%    Plutôt défavorable 24% 24%     Plutôt défavorable 23% 23%    Plutôt défavorable 11% 12%
+           Très défavorable 33% 33%       Très défavorable 35% 34%      Très défavorable 40% 38%       Très défavorable 49% 47%
+          Défavorable (NET) 56% 56%      Défavorable (NET) 59% 58%     Défavorable (NET) 62% 62%      Défavorable (NET) 61% 58%
+             Je ne sais pas 25% 25%        Je ne sais pas 20% 20%         Je ne sais pas 16% 16%        Je ne sais pas 21% 21%
+       David Lisnard                 Manuel Valls                   Michel Barnier
+              Echantillon Brut Redressé     Echantillon Brut Redressé      Echantillon Brut Redressé
+                   N=  1029    1029               N=  1029   1029               N=  1029    1029
+             Très favorable 9% 10%         Très favorable 2%  2%          Très favorable 1% 1%
+            Plutôt favorable 19% 19%       Plutôt favorable 10% 9%       Plutôt favorable 15% 15%
+            Favorable (NET) 29% 28%       Favorable (NET) 12% 12%       Favorable (NET) 17% 16%
+           Plutôt défavorable 16% 17%    Plutôt défavorable 24% 26%     Plutôt défavorable 24% 25%
+           Très défavorable 28% 28%       Très défavorable 51% 50%      Très défavorable 36% 35%
+          Défavorable (NET) 44% 45%      Défavorable (NET) 75% 76%     Défavorable (NET) 59% 60%
+             Je ne sais pas 27% 27%        Je ne sais pas 13% 13%         Je ne sais pas 24% 24%
+
+--- page 26 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 26
+
+      Résultats
+
+       [A tous] Quel jugement portez-vous sur l'action d'Emmanuel Macron comme Président de la République ?
+
+                                  Echantillon Brut  Redressé
+                                       N=    1029     1029
+
+                                Très favorable 4%     4%
+                                Plutôt favorable 9%   8%
+                               Favorable (NET) 12%    12%
+                              Plutôt défavorable 23%  23%
+                               Très défavorable 61%   61%
+
+                              Défavorable (NET) 84%   84%
+                                Je ne sais pas 4%     4%
+
+       [A tous] Quel jugement portez-vous sur l'action de Sébastien Lecornu comme Premier ministre ?
+
+                                  Echantillon Brut  Redressé
+                                       N=    1029     1029
+                                Très favorable 2%     2%
+                                Plutôt favorable 17%  17%
+                               Favorable (NET) 19%    19%
+                              Plutôt défavorable 27%  27%
+
+                               Très défavorable 42%   42%
+                              Défavorable (NET) 69%   69%
+                                Je ne sais pas 12%    11%
+
+--- page 27 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 27
+
+      Résultats
+
+       [A tous] Quel jugement portez-vous sur l'action du Gouvernement ?
+
+                                      Echantillon Brut   Redressé
+
+                                           N=    1029      1029
+                                    Très favorable 1%      1%
+
+                                    Plutôt favorable 10%   10%
+                                   Favorable (NET) 11%     11%
+                                  Plutôt défavorable 27%   28%
+
+                                   Très défavorable 57%    57%
+                                  Défavorable (NET) 84%    84%
+                                    Je ne sais pas 5%      5%
+
+        [A tous] Diriez-vous que le gouvernement a une bonne ou une mauvaise gestion de l'économie ?
+
+                                      Echantillon Brut   Redressé
+                                           N=    1029      1029
+                      Une très bonne gestion de l'économie 1% 1%
+                     Une assez bonne gestion de l'économie 6% 6%
+
+                                     Bonne (NET) 7%        8%
+                   Une assez mauvaise gestion de l'économie 25% 26%
+                    Une très mauvaise gestion de l'économie 64% 63%
+                                   Mauvaise (NET) 89%      88%
+                                    Je ne sais pas 4%      4%
+
+--- page 28 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 28
+
+      Résultats
+
+       [A tous] En politique, quel est votre principal sujet de préoccupation ?
+
+                                         Echantillon Brut     Redressé
+                                              N=    1029       1029
+
+                                    Le pouvoir d'achat 29%     28%
+                          La dette et les finances publiques 18% 19%
+                                       L'immigration 12%       11%
+                La protection sociale (retraites, sécurité sociale...) 10% 9%
+
+                                         L'insécurité 9%        8%
+                                     L'environnement 4%         4%
+                                         L'éducation 4%         4%
+                                  Le chômage, l'emploi 3%       4%
+
+                                    Le risque terroriste 2%     2%
+                                         Les impôts  2%         2%
+              L'intelligence artificielle et les nouvelles technologies 1% 2%
+                       Les affaires étrangères et européennes 1% 1%
+                                        Le logement  1%         1%
+
+                                   La situation sanitaire 1%    1%
+                                       Je ne sais pas 3%        3%
+
+--- page 29 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 29
+
+      Résultats
+
+       [A tous] Comment décririez-vous l'état de l'économie française en ce moment ?
+
+                                      Echantillon Brut    Redressé
+                                            N=   1029       1029
+                                     Très bon état 1%       1%
+
+                                    Assez bon état 3%       3%
+                                    Bon état (NET) 4%       4%
+                            Ni en bon, ni en mauvais état 6% 6%
+                                 Assez mauvais état 23%     23%
+                                  Très mauvais état 66%     65%
+                                 Mauvais état (NET) 89%     88%
+                                     Je ne sais pas 1%      1%
+
+--- page 30 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 30
+
+      Résultats
+
+       [A tous] Dans quelle mesure êtes-vous d'accord ou pas d'accord avec les affirmations suivantes ?
+
+      Le gouvernement protège les intérêts des personnes          Le gouvernement est composé de personnes
+      comme moi                                                   compétentes
+                                  Echantillon Brut   Redressé                              Echantillon Brut Redressé
+                                        N=   1029      1029                                      N=   1029    1029
+                              Tout à fait d'accord 2%  2%                              Tout à fait d'accord 1% 1%
+                                 Plutôt d'accord 8%    9%                                 Plutôt d'accord 13% 13%
+                                D’accord (NET) 10%     11%                               D’accord (NET) 14%   14%
+                              Plutôt pas d'accord 23%  23%                             Plutôt pas d'accord 25% 26%
+                             Pas d'accord du tout 63%  63%                            Pas d'accord du tout 55% 55%
+                              Pas d’accord (NET) 86%   86%                             Pas d’accord (NET) 80% 80%
+                                 Je ne sais pas 4%     4%
+                                                                                          Je ne sais pas 6%    5%
+      La société que prône le gouvernement est                    Le gouvernement est prêt à prendre des
+      globalement celle dans laquelle je souhaite vivre           décisions impopulaires si elles sont bonnes pour
+                                                                  le pays
+                                  Echantillon Brut   Redressé                              Echantillon Brut Redressé
+                                        N=   1029      1029                                      N=   1029    1029
+                              Tout à fait d'accord 1%  2%
+                                                                                       Tout à fait d'accord 5% 5%
+                                 Plutôt d'accord 11%   11%
+                                                                                          Plutôt d'accord 20% 20%
+                                D’accord (NET) 12%     12%
+                                                                                         D’accord (NET) 24%   25%
+                              Plutôt pas d'accord 21%  21%
+                                                                                       Plutôt pas d'accord 23% 24%
+                             Pas d'accord du tout 61%  61%
+                                                                                      Pas d'accord du tout 42% 41%
+                              Pas d’accord (NET) 82%   81%
+                                                                                       Pas d’accord (NET) 65% 65%
+                                 Je ne sais pas 6%     6%
+                                                                                          Je ne sais pas 11%  10%
+
+--- page 31 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 31
+
+      Résultats
+
+       [A tous] Dans quelle mesure êtes-vous d'accord ou pas d'accord avec les affirmations suivantes ?
+
+      Le gouvernement a une ligne claire, dont il ne bouge        Le gouvernement s'adresse à toute la
+      pas                                                         population, pas seulement à ses électeurs
+                                  Echantillon Brut   Redressé                              Echantillon Brut Redressé
+                                        N=   1029      1029                                      N=   1029    1029
+                              Tout à fait d'accord 5%  4%                              Tout à fait d'accord 3% 3%
+                                 Plutôt d'accord 18%   18%                                Plutôt d'accord 17% 17%
+                                D’accord (NET) 23%     22%                               D’accord (NET) 20%   20%
+                              Plutôt pas d'accord 22%  23%                             Plutôt pas d'accord 22% 22%
+                             Pas d'accord du tout 48%  48%                            Pas d'accord du tout 52% 52%
+                              Pas d’accord (NET) 69%   70%                             Pas d’accord (NET) 75% 75%
+                                 Je ne sais pas 8%     7%
+                                                                                          Je ne sais pas 6%    6%
+      Le gouvernement a de bonnes intentions, même si je          Le gouvernement va de l'avant, et propose des
+      ne suis pas toujours d'accord avec ses positions            mesures modernes
+                                  Echantillon Brut   Redressé                              Echantillon Brut Redressé
+                                        N=   1029      1029                                      N=   1029    1029
+                              Tout à fait d'accord 2%  3%                              Tout à fait d'accord 1% 2%
+                                 Plutôt d'accord 16%   16%
+                                                                                          Plutôt d'accord 9%   9%
+                                D’accord (NET) 19%     19%
+                                                                                         D’accord (NET) 10%   11%
+                              Plutôt pas d'accord 27%  28%
+                                                                                       Plutôt pas d'accord 25% 25%
+                             Pas d'accord du tout 49%  49%
+                                                                                      Pas d'accord du tout 60% 59%
+                              Pas d’accord (NET) 76%   76%
+                                                                                       Pas d’accord (NET) 85% 84%
+                                 Je ne sais pas 5%     5%
+                                                                                          Je ne sais pas 5%    5%
+
+--- page 32 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 32
+
+      Résultats
+
+       [A tous] Si demain avaient lieu des élections, préfèreriez-vous voir élu un gouvernement de Gauche, du Centre, ou de Droite ?
+
+                                  Echantillon Brut   Redressé
+                                        N=   1029     1029
+                   Un gouvernement d'Extrême Gauche 5% 5%
+                        Un gouvernement de Gauche 21%  23%
+                         Un gouvernement du Centre 14% 14%
+                         Un gouvernement de Droite 20% 20%
+                    Un gouvernement d'Extrême Droite 21% 19%
+                                 Je ne sais pas 20%    19%
+
+       [A tous] En général, diriez-vous avoir confiance, ou non, en les responsables politiques et la qualité de la démocratie en France ?
+
+                                  Echantillon Brut   Redressé
+                                        N=   1029     1029
+                             Tout à fait confiance 2%  2%
+                                Plutôt confiance 15%   15%
+                                Confiance (NET) 17%    17%
+                             Plutôt pas confiance 34%  35%
+                             Pas confiance du tout 44% 42%
+                             Pas confiance (NET) 77%   77%
+                                 Je ne sais pas 6%     5%
+
+--- page 33 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 33
+
+      Résultats
+
+       [A tous] Selon vous, les partis politiques suivants sont-ils plutôt unis ou divisés ?
+
+       Le Parti Socialiste (PS)                                    La France Insoumise (LFI)
+                                                                                                  Echantillon Brut    Redressé
+                                      Echantillon Brut   Redressé
+                                           N=    1029      1029                                         N=    1029      1029
+                                           Uni   4%        5%                                           Uni   29%       31%
+        Uni, même s'il existe des divergences sur certaines questions 17% 18% Uni, même s'il existe des divergences sur certaines questions 26% 25%
+                                       Uni (NET) 22%       23%                                      Uni (NET) 54%       56%
+                                         Divisé  59%       58%                                        Divisé  27%       25%
+                                    Je ne sais pas 19%     19%                                   Je ne sais pas 19%     18%
+       Renaissance (RE, ex-LREM)                                   Le Rassemblement National (RN)
+                                      Echantillon Brut   Redressé                                 Echantillon Brut    Redressé
+                                           N=    1029      1029                                         N=    1029      1029
+                                           Uni   5%        5%                                           Uni   41%       40%
+        Uni, même s'il existe des divergences sur certaines questions 19% 20% Uni, même s'il existe des divergences sur certaines questions 27% 28%
+
+                                       Uni (NET) 24%       25%                                      Uni (NET) 68%       67%
+                                         Divisé  51%       50%                                        Divisé  16%       16%
+                                    Je ne sais pas 26%     25%                                   Je ne sais pas 17%     16%
+       Les Républicains (LR)                                       Europe Ecologie Les Verts (EELV)
+                                      Echantillon Brut   Redressé                                 Echantillon Brut    Redressé
+                                           N=    1029      1029                                         N=    1029      1029
+                                           Uni   5%        5%                                           Uni   10%       11%
+        Uni, même s'il existe des divergences sur certaines questions 17% 18% Uni, même s'il existe des divergences sur certaines questions 21% 22%
+
+                                       Uni (NET) 22%       23%                                      Uni (NET) 30%       33%
+                                         Divisé  55%       54%                                        Divisé  46%       44%
+                                    Je ne sais pas 23%     23%                                   Je ne sais pas 24%     23%
+
+--- page 34 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 34
+
+      Résultats
+
+       [A tous] Selon vous, lequel des partis suivants représente la meilleure opposition au gouvernement actuel ?
+
+                               Echantillon Brut Redressé
+                                    N=   1029     1029
+                      Le Parti Communiste (PC) 1% 1%
+                      La France Insoumise (LFI) 17% 19%
+                 Europe Ecologie Les Verts (EELV) 1% 1%
+
+                        Le Parti Socialiste (PS) 6% 7%
+                         Les Républicains (LR) 5% 6%
+                  Le Rassemblement National (RN) 36% 34%
+                          Aucun de ces partis 18% 18%
+                             Je ne sais pas 14%   14%
+
+--- page 35 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 35
+
+      Résultats
+
+      [A tous] Certains candidats à la présidentielle de 2027 proposent d'abaisser l'âge du droit de vote de 18 à 16 ans en France.
+
+      Êtes-vous favorable ou opposé(e) à cette mesure ?
+
+                                        Echantillon Brut    Redressé
+                                             N=    1029       1029
+                                    Tout à fait favorable 7%  8%
+                                      Plutôt favorable 14%    15%
+                                      Favorable (NET) 20%     23%
+                                      Plutôt opposé(e) 23%    23%
+
+                                    Tout à fait opposé(e) 50% 47%
+                                     Opposé(e) (NET) 73%      70%
+                                       Je ne sais pas 7%      7%
+
+      [A tous] Parmi les sources d'information suivantes, lesquelles utilisez-vous le plus souvent pour suivre l'actualité politique ?
+
+                                        Echantillon Brut    Redressé
+                                             N=    1029       1029
+                                        La télévision 66%     64%
+                     Internet (sites, applications, réseaux sociaux...) 49% 52%
+             En discutant avec mon entourage (famille, amis, collègues...) 32% 34%
+                                          La radio 28%        29%
+                    La presse écrite papier (quotidiens, magazines...) 20% 21%
+
+                             Je ne suis pas l'actualité politique 8% 7%
+
+--- page 36 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 36
+
+      Résultats
+
+       [Aux répondants suivant l'actualité politique sur Internet] Et sur Internet, parmi les sources d'informations suivantes, lesquelles
+       utilisez-vous le plus souvent pour suivre l'actualité politique ?
+
+                                        Echantillon Brut    Redressé
+
+                                             N=    502        533
+        Les comptes de réseaux sociaux des médias traditionnels (leurs
+                                                   48%       49%
+                     comptes Instagram, TikTok, X, YouTube...)
+          Les sites ou applications des médias traditionnels (Le Monde,
+                                                   48%       47%
+                            Le Figaro, franceinfo, BFMTV...)
+         Les sites, applications ou comptes des médias nés sur Internet
+                                                   36%       39%
+                         (Brut, Le HuffPost, HugoDécrypte...)
+                      Les comptes de journalistes indépendants 27% 30%
+                Les comptes de créateurs de contenu qui abordent
+                régulièrement la politique (youtubeurs, influenceurs, 21% 24%
+                                       streamers...)
+         Les comptes de responsables politiques ou de partis politiques 19% 21%
+            Les assistants d'intelligence artificielle (ChatGPT, Le Chat,
+                                                   14%       14%
+                                    Gemini, Copilot...)
+                                 Autre, veuillez préciser 4%  4%
+
+--- page 37 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 37
+
+      Résultats
+
+       [A tous] Faites-vous confiance aux journalistes des médias traditionnels (presse, télévision, radio) pour vous informer sur
+
+       l'actualité politique ?
+
+                                      Echantillon Brut    Redressé
+                                            N=   1029       1029
+                                  Tout à fait confiance 4%  4%
+                                     Plutôt confiance 38%   37%
+                                   Confiance (NET) 42%      42%
+
+                                  Plutôt pas confiance 28%  29%
+                                  Pas du tout confiance 23% 23%
+                                 Pas confiance (NET) 51%    52%
+                                      Je ne sais pas 7%     7%
+
+       [A tous] Faites-vous confiance aux créateurs de contenus qui traitent de l'actualité politique (youtubeurs, influenceurs,
+       streamers) pour vous informer sur l'actualité politique ?
+
+                                      Echantillon Brut    Redressé
+                                            N=   1029       1029
+                                  Tout à fait confiance 2%  3%
+
+                                     Plutôt confiance 18%   21%
+                                    Confiance (NET) 21%     24%
+                                  Plutôt pas confiance 29%  29%
+                                  Pas du tout confiance 43% 41%
+                                  Pas confiance (NET) 72%   70%
+                                      Je ne sais pas 7%     7%
+
+--- page 38 ---
+
+Notice YouGov pour Le HuffPost -Baromètre 12.2026 38
+
+      Résultats
+
+       [A tous] Selon vous, les créateurs de contenu qui traitent de l'actualité politique devraient-ils faire preuve de neutralité politique ?
+       Par neutralité politique, nous entendons le fait de présenter les faits de façon objective, donner une place équilibrée aux
+       différents points de vue et ne pas chercher à orienter les opinions politiques de leur public.
+
+                                        Echantillon Brut    Redressé
+
+                                             N=    1029      1029
+                            Oui, ils devraient y être obligés 40% 37%
+              Oui, mais sans obligation : cela devrait rester leur choix 17% 19%
+          Ils peuvent prendre parti, mais devraient être transparents sur
+                                                   20%       20%
+                                 leurs opinions politiques
+             Non, ils devraient être totalement libres d'exprimer leurs
+                                                   11%       12%
+                                    opinions politiques
+                                      Je ne sais pas 11%     11%
+
+--- page 39 ---
+
+Contacts
+
+          Eva Pierrey
+          Research Executive
+          eva.pierrey@yougov.com
+
+          Adam Chauchefoin
+          Senior Research Executive
+          Adam.chauchefoin@yougov.com
+
+                                                         YouGov, 2026, all rights reserved. All materials contained herein are protected by copyright laws.
+                                                         Any storage, reproduction or distribution of such materials, in whole or in part, in any form without the prior written permission of YouGov is prohibited.
+                                                         This information (including any enclosures and attachments) is propriety and confidential and has been prepared for the exclusive use and benefit of the
+                                                         addressee(s) and solely for the purpose for which it is provided.
+                                                         We make no representations, warranties or guarantees, whether express or implied, that the information is accurate, complete or up to date. We exclude all
+                                                         implied conditions, warranties, representations or other terms that may apply and we will not be liable to you for any loss or damage, whether in contract, tort
+                                                         (including negligence), breach of statutory duty, or otherwise, even if foreseeable, arising under or in connection with use of or reliance on the information. We do
+                                                         not exclude or limit in any way our liability to you where it would be unlawful to do so.

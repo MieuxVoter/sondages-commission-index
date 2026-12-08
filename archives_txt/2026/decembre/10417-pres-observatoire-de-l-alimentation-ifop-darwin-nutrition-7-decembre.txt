@@ -1,0 +1,594 @@
+# notice commission des sondages
+# source_pdf: archives/2026/decembre/10417-pres-observatoire-de-l-alimentation-ifop-darwin-nutrition-7-decembre.pdf
+# extraction: pdfplumber (layout=True)
+
+--- page 1 ---
+
+Observatoire     de  l’alimentation     des  Français
+
+        Notice   technique
+
+                                                                  FK N° 122767
+                                                                CONTACTS IFOP :
+                                                                  François Kraus
+                                                              Département Opinion
+                                                            et Stratégies d'Entreprise
+                                                             prénom.nom@ifop.com
+                                                                DECEMBRE 2026
+
+--- page 2 ---
+
+1
+
+                                                  La  méthodologie
+
+        Ifop pour Darwin Nutrition                                        1
+
+        Observatoire de l’alimentation des Français – Rapport I – Régimes, habitudes de consommation et vote 
+        Novembre 2026
+
+--- page 3 ---
+
+Méthodologie
+
+        Ce document présente les résultats d’une étude réalisée par l’Ifop. Elle respecte fidèlement
+
+        les principes scientifiques et déontologiques de l’enquête par sondage. Les enseignements
+        qu’elle indique reflètent un état de l’opinion à l’instant de sa réalisation et non pas une
+        prédiction.
+
+        Aucune publication totale ou partielle ne peut être faite sans l’accord exprès de l’Ifop.
+
+         Etude réalisée par Ifop pour Darwin  Nutrition
+
+         Echantillon
+                            L’enquête a été menée auprès d’un échantillon de 10 207 personnes
+                            représentatif de la population française âgée de 18 ans et plus.
+
+                            La représentativité de l’échantillon a été assurée par la méthode des
+         Méthodologie
+                            quotas au regard de critères :
+                            - sociodémographiques (sexe, âge de l’individu) ;
+
+                            - socioprofessionnels (profession de l’individu) ;
+
+                            - géographiques (région, taille d’unité urbaine).
+
+            Mode de recueil
+
+                            Les interviews ont été réalisées par questionnaire auto-administré
+                            en ligne du 1er octobre au 9 octobre 2026.
+
+        Nota bene : à la demande du commanditaire du projet, nous n’avons pas proposé d’item « Ne se
+        prononce pas »
+        Nota Bene : Conditions d’interrogation : Les questions ont été placées à la suite des questions permettant
+        d’établir les quotas.
+
+        Tout interviewé ayant complété un questionnaire a obtenu des points cumulables pour une valeur inférieure
+        à 1 euro.
+          •  L’enquête a fait l’objet d’un redressement sociodémographique (données INSEE 2022) et d’un
+             redressement politique sur la base du rapport de force électoral au moment du terrain (étude Ifop-
+             Fiducial pour LCI, Le Figaro et Sud Radio du 17 au 19 octobre 2026)
+
+               La présente notice est consultable sur le site de la commission des sondages
+
+        Ifop pour Darwin Nutrition                                       2
+
+        Observatoire de l’alimentation des Français – Rapport I – Régimes, habitudes de consommation et vote 
+        Novembre 2026
+
+--- page 4 ---
+
+Précision  relative  aux marges   d’erreur
+
+        La théorie statistique permet de mesurer l’incertitude à attacher à chaque résultat
+        d’une enquête. Cette incertitude s’exprime par un intervalle de confiance situé de
+        part et d’autre de la valeur observée et dans lequel la vraie valeur a une probabilité
+
+        déterminée de se trouver. Cette incertitude, communément appelée « marge
+        d’erreur », varie en fonction de la taille de l’échantillon et du pourcentage observé
+        comme le montre le tableau ci-dessous :
+
+                    INTERVALLE DE CONFIANCE   A 95% DE CHANCE
+                  Si le pourcentage trouvé est…
+
+          Taille de 5 ou 95% 10 ou 90% 20 ou 80% 30 ou 70% 40 ou 60% 50%
+         l’échantillon
+            100      4,4       6,0      8,0      9,2       9,8      10,0
+            200      3,1       4,2      5,7      6,5       6,9      7,1
+            300      2,5       3,5      4,6      5,3       5,7      5,8
+            400      2,2       3,0      4,0      4,6       4,9      5,0
+            500      1,9       2,7      3,6      4,1       4,4      4,5
+            600      1,8       2,4      3,3      3,7       4,0      4,1
+            700      1,6       2,3      3,0      3,5       3,7      3,8
+
+            800      1,5       2,1      2,8      3,2       3,5      3,5
+            900      1,4       2,0      2,6      3,0       3,2      3,3
+           1 000     1,4       1,8      2,5      2,8       3,0      3,1
+           1 100     1,3       1,8      2,4      2,7       2,9      3,0
+           1 200     1,2       1,7      2,3      2,6       2,8      2,8
+           1 300     1,2       1,6      2,2      2,5       2,7      2,7
+           1 400     1,1       1,6      2,1      2,4       2,6      2,6
+           1 500     1,1       1,5      2,0      2,3       2,4      2,5
+           2 000     1,0       1,3      1,8      2,0       2,2      2,2
+           3 000     0,8       1,1      1,4      1,6       1,8      1,8
+           10 000    0,4       0,6      0,8      0,9       0,9      1,0
+
+        Exemple de lecture du tableau : dans le cas d’un échantillon de 2 000 personnes, si le pourcentage mesuré
+        est de 10%, la marge d’erreur est égale à 1,3. Le vrai pourcentage est donc compris entre 8,7% et 11,3%.
+        Exemple de lecture du tableau : dans le cas d’un échantillon de 10 000 personnes, si le pourcentage
+        mesuré est de 10%, la marge d’erreur est égale à 0,6. Le vrai pourcentage est donc compris entre 9,4% et
+        11,3%.
+
+        Ifop pour Darwin Nutrition                                       3
+
+        Observatoire de l’alimentation des Français – Rapport I – Régimes, habitudes de consommation et vote 
+        Novembre 2026
+
+--- page 5 ---
+
+Structure  de l’échantillon
+
+                                                 Brut   Redressé
+                                                  %        %
+        SEXE
+           Un homme                              44,6     47,7
+           Une femme                             55,4     52,3
+        AGE
+           De18a24ans                            11,3     10,3
+           De25a34ans                            12,1     14,8
+           De35a49ans                            26,1     24,0
+           De50a64ans                            27,9     24,4
+          ..A 65 ans et plus                     22,6     26,5
+        REGION
+
+           GrandEst                               9,4     8,5
+           NouvelleAquitaine                      9,0     9,5
+           AuvergneRhoneAlpes1                   10,5     12,3
+           BourgogneFrancheComte1                 4,8     4,3
+           Bretagne2                              6,0     5,2
+           CentreValDeLoire1                      4,2     3,9
+           IleDeFrance2                          16,8     18,4
+           Occitanie                              9,4     9,4
+           HautsdeFrance                         11,1     8,9
+           Normandie1                             5,6     5,1
+           PaysDeLaLoire2                         5,9     5,8
+           PACACorse                              7,4     8,5
+        AGGLO
+           Commune rurale                        21,2     21,1
+
+           Unité urbaine de 2 000 à 19 999 hab.  17,2     18,2
+           Unité urbaine de 20 000 à 99 999 hab. 15,2     13,9
+           Unité urbaine de 100 000 à 199 999 hab. 31,9   30,6
+           Agglomération parisienne              14,5     16,3
+        PROFESSION
+           Agriculteurs1                          0,3     0,7
+           Artisans1                              3,1     3,8
+           Cadres1                               12,1     11,2
+           Intermediaires1                       12,8     15,0
+           Employes1                             19,3     15,8
+           Ouvriers1                             11,6     12,1
+           Inactifs                              40,8     41,3
+        DIPLOME
+           ENCOURSDETUDES                        11,9     6,8
+
+           Total SANSDIPLOME, CEP, BEPC           7,1     23,0
+           CAPBEP                                16,0     22,3
+           BACBP                                 25,2     16,5
+           Total SUPCOURT, SUPLONG               39,8     31,4
+
+         * En raison des arrondis, les totaux sont susceptibles d’être supérieurs ou inférieurs à 100 de 0,1 point.
+
+        Ifop pour Darwin Nutrition                                       4
+
+        Observatoire de l’alimentation des Français – Rapport I – Régimes, habitudes de consommation et vote 
+        Novembre 2026
+
+--- page 6 ---
+
+Le régime  alimentaire
+
+        Question : Laquelle des situations suivantes correspond le mieux à votre situation
+                   actuelle ?
+
+                   Effectifs : 10207 personnes
+
+                                                  Brut     Redressé
+               Vous mangez de la viande sans chercher à en
+                                                  34,0       34,6
+               limiter votre consommation
+               Vous mangez de la viande mais vous faites
+                                                  54,9       53,8
+               attention à ne pas trop en manger
+               Vous mangez de la volaille mais pas de viande
+                                                   7,3       7,8
+               rouge (bœuf, porc…)
+               Vous ne mangez ni viande rouge ni volaille, mais
+                                                   1,8       1,5
+               du poisson
+               Vous ne mangez ni viande rouge, ni volaille, ni
+                                                   1,3       1,4
+               poisson, mais des œufs ou des produits laitiers
+               Vous ne mangez aucun produit d'origine animale
+                                                   0,7       0,9
+               : ni viande, ni poisson, ni œufs, ni produits laitiers
+               Total                              100,0     100,0
+
+        Ifop pour Darwin Nutrition                                       5
+        Observatoire de l’alimentation des Français – Rapport I – Régimes, habitudes de consommation et vote 
+        Novembre 2026
+
+--- page 7 ---
+
+La  fréquence   de consommation      de  produits  de base
+
+        Question : En temps normal, à quelle fréquence mangez-vous… ?
+
+                   Effectifs : 10207 personnes
+
+                                                  Brut     Redressé
+
+               Des fruits et légumes
+               Tous les jours ou presque          60,9       59,3
+               Pas tous les jours mais plusieurs fois par semaine 25,2 25,5
+               Pas tous les jours mais au moins 1 fois par
+                                                   9,5       9,6
+               semaine
+               Pas chaque semaine mais au moins 1 fois par
+                                                   2,7       3,3
+               mois
+               Moins d’une fois par mois           1,0       1,1
+               Jamais ou presque                   0,8       1,2
+               De la viande (ex : bœuf, porc, veau, volaille,
+               charcuterie…)
+               Tous les jours ou presque          23,5       23,6
+               Pas tous les jours mais plusieurs fois par semaine 42,8 43,1
+               Pas tous les jours mais au moins 1 fois par
+                                                  23,5       23,1
+               semaine
+               Pas chaque semaine mais au moins 1 fois par
+                                                   5,6       5,5
+               mois
+               Moins d’une fois par mois           1,5       1,7
+               Jamais ou presque                   2,9       3,0
+               Des produits de la mer (ex : poisson, fruits de
+               mer…)
+               Tous les jours ou presque           4,8       4,3
+               Pas tous les jours mais plusieurs fois par semaine 17,6 16,4
+               Pas tous les jours mais au moins 1 fois par
+                                                  39,2       39,6
+               semaine
+               Pas chaque semaine mais au moins 1 fois par
+                                                  20,7       20,3
+               mois
+               Moins d’une fois par mois          10,4       11,5
+               Jamais ou presque                   7,3       8,0
+
+        Ifop pour Darwin Nutrition                                       6
+        Observatoire de l’alimentation des Français – Rapport I – Régimes, habitudes de consommation et vote 
+        Novembre 2026
+
+--- page 8 ---
+
+L’importance    de différents  critères dans  les choix
+
+                                  alimentaires
+
+        Question : Au quotidien, chacun de ces critères joue-t-il un rôle déterminant,
+                   important mais pas déterminant ou secondaire dans vos achats de
+                   produits alimentaires ?
+
+                   Effectifs : 10207 personnes
+
+                                                  Brut     Redressé
+               Le goût
+               Déterminant                        79,2       78,5
+               Important mais pas déterminant     18,6       19,2
+               Secondaire                          2,2       2,3
+               Le prix
+               Déterminant                        61,1       62,2
+               Important mais pas déterminant     34,8       34,2
+               Secondaire                          4,1       3,6
+               Son impact sur votre santé
+               Déterminant                        55,5       54,3
+               Important mais pas déterminant     39,0       39,9
+               Secondaire                          5,5       5,7
+               L'absence de produits chimiques, pesticides ou
+               additifs
+               Déterminant                        54,2       53,1
+               Important mais pas déterminant     38,2       38,7
+               Secondaire                          7,6       8,2
+               La qualité nutritionnelle
+               Déterminant                        45,0       43,2
+               Important mais pas déterminant     46,0       47,1
+               Secondaire                          9,0       9,7
+               L'origine française ou locale
+               Déterminant                        43,1       42,2
+               Important mais pas déterminant     45,7       46,0
+
+               Secondaire                         11,2       11,8
+               La praticité et la rapidité de préparation
+               Déterminant                        26,9       26,8
+               Important mais pas déterminant     53,0       53,7
+               Secondaire                         20,1       19,5
+               Son impact sur l’environnement et le climat
+               Déterminant                        27,3       25,9
+               Important mais pas déterminant     54,1       54,7
+               Secondaire                         18,7       19,4
+
+        Ifop pour Darwin Nutrition                                       7
+        Observatoire de l’alimentation des Français – Rapport I – Régimes, habitudes de consommation et vote 
+        Novembre 2026
+
+--- page 9 ---
+
+Brut     Redressé
+               La conformité à vos convictions religieuses
+               Déterminant                        15,7       15,1
+               Important mais pas déterminant     19,2       20,1
+               Secondaire                         65,1       64,9
+
+        Ifop pour Darwin Nutrition                                       8
+        Observatoire de l’alimentation des Français – Rapport I – Régimes, habitudes de consommation et vote 
+        Novembre 2026
+
+--- page 10 ---
+
+La consommation      de  viande  faisant l’objet d’une
+
+                            certification  religieuse
+
+        Question : Personnellement, à l’heure actuelle, est-ce que vous mangez de la
+                   viande faisant l’objet d’une certification par des autorités religieuses
+                   (ex : halal, casher…) ?
+
+                   Effectifs : 10207 personnes
+
+                                                  Brut     Redressé
+
+               Oui                                14,7       13,7
+               Non                                85,3       86,3
+
+        Ifop pour Darwin Nutrition                                       9
+        Observatoire de l’alimentation des Français – Rapport I – Régimes, habitudes de consommation et vote 
+        Novembre 2026
+
+--- page 11 ---
+
+L’adhésion   à différentes  mesures   en  matière
+
+                                 d’alimentation
+
+        Question : Personnellement, approuvez-vous ou pas chacune des propositions
+                   suivantes ?
+
+                   Effectifs : 1920 personnes
+
+                                                  Brut     Redressé
+               Signaler les aliments ultra-transformés par un
+               logo spécifique, distinct du Nutri-Score
+               Oui, tout à fait                   54,5       53,6
+
+               Oui, plutôt                        34,6       34,4
+               Non, plutôt pas                     8,3       8,7
+               Non, pas du tout                    2,6       3,3
+               Rendre obligatoire l'affichage du Nutri-Score sur
+               tous les emballages alimentaires
+               Oui, tout à fait                   46,6       45,3
+               Oui, plutôt                        38,5       38,7
+               Non, plutôt pas                    10,9       11,3
+               Non, pas du tout                    4,1       4,6
+               Imposer à la grande distribution de vendre à prix
+               coûtant (sans marge) 100 aliments bons pour la
+               santé
+               Oui, tout à fait                   43,3       42,0
+               Oui, plutôt                        41,0       41,3
+               Non, plutôt pas                    12,1       12,7
+               Non, pas du tout                    3,6       4,0
+               Favoriser le soutien de l’État et de l’UE à
+               l’agriculture biologique par rapport à
+               l’agriculture traditionnelle
+               Oui, tout à fait                   31,2       29,8
+               Oui, plutôt                        44,3       45,3
+               Non, plutôt pas                    18,8       18,4
+               Non, pas du tout                    5,8       6,5
+               Créer une « sécurité sociale de l'alimentation »
+               dans laquelle chacun cotise selon ses revenus et
+               reçoit un budget utilisable chez des producteurs
+               conventionnés
+               Oui, tout à fait                   18,9       18,8
+               Oui, plutôt                        39,2       38,1
+               Non, plutôt pas                    26,1       26,8
+
+               Non, pas du tout                   15,8       16,2
+
+        Ifop pour Darwin Nutrition                                       10
+        Observatoire de l’alimentation des Français – Rapport I – Régimes, habitudes de consommation et vote 
+        Novembre 2026
+
+--- page 12 ---
+
+Brut     Redressé
+               Augmenter la taxe sur les boissons sucrées («
+               taxe soda »)
+               Oui, tout à fait                   26,1       24,6
+               Oui, plutôt                        32,6       31,8
+               Non, plutôt pas                    26,3       26,5
+               Non, pas du tout                   15,0       17,1
+               Exempter les produits du terroir sous AOP ou
+               IGP d’afficher leur Nutri-Score
+               Oui, tout à fait                   19,4       18,3
+               Oui, plutôt                        34,6       35,3
+               Non, plutôt pas                    33,3       32,3
+               Non, pas du tout                   12,7       14,1
+
+        Ifop pour Darwin Nutrition                                       11
+        Observatoire de l’alimentation des Français – Rapport I – Régimes, habitudes de consommation et vote 
+        Novembre 2026
+
+--- page 13 ---
+
+Le candidat   le plus crédible  en matière   d’alimentation
+
+        Question : Lequel ou laquelle des candidat(e)s suivant(e)s vous paraît le ou la plus
+                   crédible pour mener une bonne politique publique en matière
+
+                   d’alimentation ?
+
+                   Effectifs : 1920 personnes
+
+                                              Brut     Redressé
+                   Nathalie Arthaud            7,1       6,0
+                   Jean-Luc Mélenchon         11,4       11,2
+                   Fabien Roussel              3,9       3,8
+                   Marine Tondelier            9,4       9,3
+                   Raphaël Glucksmann          8,0       7,3
+                   Gabriel Attal               7,5       7,3
+                   Édouard Philippe           11,1       10,6
+                   Bruno Retailleau            5,3       4,9
+                   Nicolas Dupont-Aignan       2,9       3,2
+                   Marine Le Pen              31,6       34,1
+                   Éric Zemmour                1,9       2,2
+                   Total                      100,0     100,0
+
+        Ifop pour Darwin Nutrition                                       12
+        Observatoire de l’alimentation des Français – Rapport I – Régimes, habitudes de consommation et vote 
+        Novembre 2026
+
+--- page 14 ---
+
+L’adhésion   à différentes  déclarations   de personnalités
+
+                politiques  sur d’autres  sujets d’alimentation
+
+        Question : Personnellement, êtes-vous d’accord ou pas d’accord avec chacune
+                   des affirmations suivantes émanant de différentes personnalités
+                   politiques ?
+
+                   Effectifs : 1920 personnes
+
+                                                  Brut     Redressé
+               Il faut obliger « les cantines à utiliser 80 % de
+               produits agricoles français à l'horizon 2027 »
+               Tout à fait d’accord               47,3       48,4
+               Plutôt d’accord                    43,0       41,8
+               Plutôt pas d’accord                 6,9       6,8
+               Pas du tout d’accord                2,8       2,9
+               « Un bon vin, une bonne viande, un bon
+               fromage, […] c’est la gastronomie française »
+               Tout à fait d’accord               50,5       51,1
+               Plutôt d’accord                    35,9       35,1
+               Plutôt pas d’accord                 8,8       8,7
+               Pas du tout d’accord                4,7       5,2
+               « Il faut manger au total moins de viande mais
+               de meilleure qualité »
+               Tout à fait d’accord               43,3       43,7
+               Plutôt d’accord                    44,5       42,4
+               Plutôt pas d’accord                 9,1       10,2
+               Pas du tout d’accord                3,1       3,7
+               Il faut « changer de mentalité pour que manger
+               une entrecôte cuite sur un barbecue ne soit plus
+               un symbole de virilité »
+               Tout à fait d’accord               34,8       35,4
+               Plutôt d’accord                    42,5       41,6
+               Plutôt pas d’accord                15,2       15,5
+
+               Pas du tout d’accord                7,5       7,6
+
+        Ifop pour Darwin Nutrition                                       13
+        Observatoire de l’alimentation des Français – Rapport I – Régimes, habitudes de consommation et vote 
+        Novembre 2026
+
+--- page 15 ---
+
+L’adhésion   à l’octroi au maire   du pouvoir   d’interdire
+
+               l’ouverture  d’un  fast-food  dans  leur commune
+
+        Question : Personnellement, approuvez-vous ou pas chacune des propositions
+                   suivantes ?
+
+                   Effectifs : 1920 personnes
+
+                                                  Brut     Redressé
+               Donner aux maires le pouvoir d’interdire
+               l'ouverture d'un fast-food dans leur commune
+               Oui, tout à fait                   28,2       27,9
+
+               Oui, plutôt                        37,1       36,0
+               Non, plutôt pas                    26,2       26,6
+               Non, pas du tout                    8,5       9,5
+
+        Ifop pour Darwin Nutrition                                       14
+        Observatoire de l’alimentation des Français – Rapport I – Régimes, habitudes de consommation et vote 
+        Novembre 2026
+
+--- page 16 ---
+
+L’adhésion   à différentes  déclarations   de personnalités
+
+                         politiques  sur les fast-foods
+
+        Question : Personnellement, êtes-vous d’accord ou pas d’accord avec chacune
+                   des affirmations suivantes émanant de différentes personnalités
+                   politiques ?
+
+                   Effectifs : 1920 personnes
+
+                                                  Brut     Redressé
+               « Je ne veux pas que [ma ville] devienne la
+               capitale du kebab »
+               Tout à fait d’accord               45,2       45,3
+               Plutôt d’accord                    32,3       30,8
+               Plutôt pas d’accord                14,0       14,2
+               Pas du tout d’accord                8,5       9,7
+               « L'ADN des classes populaires, ce n'est pas de
+               manger du Master Poulet »
+               Tout à fait d’accord               27,1       25,8
+               Plutôt d’accord                    44,3       43,8
+               Plutôt pas d’accord                20,2       21,0
+               Pas du tout d’accord                8,4       9,4
+
+        Ifop pour Darwin Nutrition                                       15
+        Observatoire de l’alimentation des Français – Rapport I – Régimes, habitudes de consommation et vote 
+        Novembre 2026
+
+--- page 17 ---
+
+La fréquentation    de  fast-food  de type  Master   Poulet  ou
+
+                                     kebabs
+
+        Question : Personnellement, avez-vous mangé dans un des établissements
+                   suivants, que ce soit sur place, à emporter ou en livraison ?
+
+                   Effectifs : 10207 personnes
+
+                                                  Brut     Redressé
+               Un restaurant de kebabs (ex : sandwich grec,
+               kebab-frites…)
+               Au cours des 7 derniers jours       9,6       9,4
+
+               Pas ces 7 derniers jours mais au cours du dernier
+                                                  16,8       16,6
+               mois
+               Pas ce dernier mois mais au cours des 12 derniers
+                                                  24,6       23,8
+               mois
+               Vous en avez déjà pris mais il y a plus d'un an 25,4 24,6
+               Vous n'y avez jamais mangé de votre vie 23,6  25,5
+               Un restaurant de poulet grillé en rôtisserie (ex :
+               Master Poulet, PB Poulet Braisé…)
+               Au cours des 7 derniers jours       6,6       6,0
+               Pas ces 7 derniers jours mais au cours du dernier
+                                                  11,2       10,7
+               mois
+               Pas ce dernier mois mais au cours des 12 derniers
+                                                  16,8       17,2
+               mois
+               Vous en avez déjà pris mais il y a plus d'un an 18,3 18,4
+               Vous n'y avez jamais mangé de votre vie 47,2  47,7
+
+        Ifop pour Darwin Nutrition                                       16
+        Observatoire de l’alimentation des Français – Rapport I – Régimes, habitudes de consommation et vote 
+        Novembre 2026

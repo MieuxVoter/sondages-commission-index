@@ -1,0 +1,225 @@
+# notice commission des sondages
+# source_pdf: archives/2026/decembre/10411-pres-observatoire-politique-elabe-3-decembre.pdf
+# extraction: pdfplumber (layout=True)
+
+--- page 1 ---
+
+NOTICE TECHNIQUE
+
+                         L’observatoire politique – Décembre 2026
+
+     ARTICLE 2
+
+     Organisme ayant réalisé le sondage : Elabe
+     Nom du/des commanditaire(s) : Les Echos
+
+                                   Echantillon de 1 004 personnes, représentatif des résidents
+     Nombre de personnes interrogées :
+                                   de France métropolitaine âgés de 18 ans et plus.
+     Dates de réalisation de l'enquête : Du 1er au 2 décembre 2026
+
+     Date et support de première publication : Le 3 décembre 2026 à 16h00 sur www.elabe.fr
+
+                                                                             1
+
+--- page 2 ---
+
+QUESTIONNAIRE
+
+     Toutes les questions sont posées à tous les répondants.
+
+     Question obligatoire
+     Q1. Faites-vous confiance ou pas confiance au Président de la République, Emmanuel MACRON, pour
+     affronter efficacement les principaux problèmes qui se posent au pays ?
+       •  Tout à fait confiance
+       •  Plutôt confiance
+       •  Pas vraiment confiance
+       •  Pas confiance du tout
+       •  Sans opinion
+     Question obligatoire
+     Q2. Faites-vous confiance ou pas confiance au Premier ministre, Sébastien LECORNU, pour affronter
+     efficacement les principaux problèmes qui se posent au pays ?
+       •  Tout à fait confiance
+       •  Plutôt confiance
+       •  Pas vraiment confiance
+       •  Pas confiance du tout
+       •  Sans opinion
+
+                                                                             2
+
+--- page 3 ---
+
+Question obligatoire
+     Q3. Pour chacune des personnalités suivantes, indiquez si vous en avez une image positive ou une image
+     négative ?
+     Une image très positive / Une image plutôt positive / Une image plutôt négative / Une image très négative / Sans
+     opinion
+     Rotation aléatoire des personnalités
+       1. Fabien Roussel
+       2. François Hollande
+       3. Jean-Luc Mélenchon
+       4. François Ruffin
+       5. Raphaël Glucksmann
+       6. Olivier Faure
+       7. Marine Tondelier
+       8. Gabriel Attal
+       9. Edouard Philippe
+       10. Gérald Darmanin
+       11. François Bayrou
+       12. Laurent Nunez
+       13. Jean-Pierre Farandou
+       14. Bruno Le Maire
+       15. Laurent Wauquiez
+       16. Xavier Bertrand
+       17. Gérard Larcher
+       18. Bruno Retailleau
+       19. Dominique de Villepin
+       20. David Lisnard
+       21. Jean-Louis Borloo
+       22. Christine Lagarde
+       23. Eric Ciotti
+       24. Eric Zemmour
+       25. Jordan Bardella
+       26. Marine Le Pen
+       27. Marion Maréchal
+       28. Sarah Knafo
+       29. Nicolas Dupont-Aignan
+       30. Natacha Polony
+       31. Teddy Riner
+
+                                                                             3
+
+--- page 4 ---
+
+NOTE SUR LES MARGES D’ERREUR
+
+     Comme toute enquête statistique, un sondage présente une incertitude appelée « marge d’erreur » ou « marge
+     d’incertitude ». La marge d’erreur ou d’incertitude d’un sondage dépend des effectifs utiles interrogés et du résultat
+     observé. En fonction des effectifs utiles, les marges d’erreur sont les suivantes avec un niveau de confiance de 95 % :
+
+                                   MARGES D'ERREUR
+        Pour un pourcentage de 5 ou 95% 10 ou 90% 20 ou 80% 30 ou 70% 40 ou 60% 50%
+
+          1000 répondants 1,4      1,9      2,5     2,8      3        3,1
+
+     Exemple de lecture :
+
+     Pour un résultat observé de 30% sur un effectif utile de 1000 répondants, il y a 95% de chances pour que le résultat réel soit
+     compris entre 27,2% et 32,8%.
+
+     La notice de ce sondage peut être consultée sur le site internet de la Commission des sondages : www.commission-des-sondages.fr
+
+     Toute publication ou toute reprise de ce sondage doit faire figurer la méthodologie et les marges d’erreurs :
+
+     « Echantillon de 1 004 personnes, représentatif des résidents de France métropolitaine âgés de 18 ans et plus. Interrogation par
+     Internet du 1er au 2 décembre 2026.
+     La représentativité de l’échantillon a été assurée selon la méthode des quotas appliquée aux variables suivantes : sexe, âge,
+     catégorie socio-professionnelle, région de résidence et catégorie d’agglomération.
+
+     Marge d’erreur comprise entre 1,4 et 3,1 pts de pourcentage. »
+
+                                                                             4
+
+--- page 5 ---
+
+ARTICLE 3
+
+     Objet du sondage :            L’Observatoire politique – Décembre 2026
+
+                                   Echantillon de 1 004 personnes, représentatif des résidents
+                                   de France métropolitaine âgés de 18 ans et plus, constitué
+     Méthode :                     d'après la méthode des quotas (sexe, âge, profession de la
+                                   personne interrogée, catégorie d’agglomération et région
+                                   de résidence).
+
+     Conditions d’interrogation :  Les répondants ont été interrogés en ligne (Internet).
+     Nombre de sans réponse :      Voir « Résultats publiés »*
+
+                                   Oui. Gratification sous la forme de points cumulables et dont
+     Existence d’une gratification : la valeur s’élève à moins de 1€ pour un questionnaire
+                                   complété.
+
+                                   L’échantillon brut a été redressé sur les variables
+                                   sociodémographiques et professionnelles utilisées comme
+                                   quotas (données Insee issues du recensement de la
+                                   population 2022) ainsi que sur le statut d’occupation du
+     Critères de redressement :    logement (données Insee issues du recensement de la
+                                   population 2022), le vote au premier tour des élections
+                                   législatives 2024, au premier tour et au second tour de
+                                   l’élection présidentielle 2022 (données du Ministère de
+                                   l’Intérieur).
+
+     (*) Nous vous présentons dans ce document le nombre de « sans-réponse » pour chacune des questions publiées.
+     Les questions de quota étant obligatoires (de façon à s’assurer de la représentativité de l’échantillon) aucune des
+     personnes interrogées ne peut ne pas avoir répondu à l’ensemble du sondage.
+
+                                                                             5
+
+--- page 6 ---
+
+QUESTIONS PUBLIEES
+
+                 Faites-vous confiance ou pas confiance au Président de la
+                 République, Emmanuel MACRON, pour affronter efficacement les PUBLIÉ
+                 principaux problèmes qui se posent au pays ?
+                 Effectifs utiles                          1004
+                 Tout à fait confiance                      3
+                 Plutôt confiance                          10
+                 Pas vraiment confiance                    23
+                 Pas confiance du tout                     56
+                 Sans opinion                               8
+                 Sans-réponses                              0
+
+                 Faites-vous confiance ou pas confiance au Premier ministre,
+                 Sébastien LECORNU, pour affronter efficacement les principaux PUBLIÉ
+                 problèmes qui se posent au pays ?
+                 Effectifs utiles                          1004
+                 Tout à fait confiance                      2
+                 Plutôt confiance                          15
+                 Pas vraiment confiance                    26
+                 Pas confiance du tout                     44
+                 Sans opinion                              13
+                 Sans-réponses                              0
+
+                                                                             6
+
+--- page 7 ---
+
+Pour chacune des personnalités suivantes, indiquez si vous en avez
+                 une image positive ou une image négative ?
+                                                          PUBLIÉ
+                 % TOTAL IMAGE POSITIVE
+                 Effectifs utiles                          1004
+                 Fabien Roussel                            20
+                 François Hollande                         22
+                 Jean-Luc Mélenchon                        19
+                 François Ruffin                           20
+                 Raphaël Glucksmann                        22
+                 Olivier Faure                             12
+                 Marine Tondelier                          15
+                 Gabriel Attal                             21
+                 Edouard Philippe                          23
+                 Gérald Darmanin                           18
+                 François Bayrou                            8
+                 Laurent Nunez                             12
+                 Jean-Pierre Farandou                       6
+                 Bruno Le Maire                            11
+                 Laurent Wauquiez                          11
+                 Xavier Bertrand                           15
+                 Gérard Larcher                            11
+                 Bruno Retailleau                          21
+                 Dominique de Villepin                     19
+                 David Lisnard                             27
+                 Jean-Louis Borloo                         24
+                 Christine Lagarde                         23
+                 Eric Ciotti                               22
+                 Eric Zemmour                              16
+                 Jordan Bardella                           34
+                 Marine Le Pen                             34
+                 Marion Maréchal                           24
+                 Sarah Knafo                               21
+                 Nicolas Dupont-Aignan                     16
+                 Natacha Polony                            17
+                 Teddy Riner                               23
+
+                                                                             7
