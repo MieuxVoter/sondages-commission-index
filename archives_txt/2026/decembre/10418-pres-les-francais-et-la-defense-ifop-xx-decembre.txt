@@ -1,0 +1,760 @@
+# notice commission des sondages
+# source_pdf: archives/2026/decembre/10418-pres-les-francais-et-la-defense-ifop-xx-decembre.pdf
+# extraction: pdfplumber (layout=True)
+
+--- page 1 ---
+
+Les  Français    et la  défense
+
+                                                  Notice    technique
+
+           FD N°122931
+           Contact Ifop :
+
+           Frédéric Dabi
+           Département Opinion et Stratégies d'Entreprise
+           TEL : 01 45 84 14 44
+           prenom.nom@ifop.com
+           DECEMBRE 2026
+
+--- page 2 ---
+
+Méthodologie
+
+        Ce document présente les résultats d’une étude réalisée par l’Ifop. Elle respecte fidèlement
+
+        les principes scientifiques et déontologiques de l’enquête par sondage. Les enseignements
+        qu’elle indique reflètent un état de l’opinion à l’instant de sa réalisation et non pas une
+        prédiction.
+
+        Aucune publication totale ou partielle ne peut être faite sans l’accord exprès de l’Ifop.
+
+         Etude réalisée par Ifop pour Vae  Solis en partenariat avec Le
+         Figaro
+
+             Echantillon    L’enquête a été menée auprès d’un échantillon de 1 694 personnes
+
+                            inscrites sur les listes électorales, extrait d’un échantillon de
+                            1 820 personnes, représentatif de la population française âgée de
+
+                            18 ans et plus.
+
+            Méthodologie
+                            La représentativité de l’échantillon a été assurée par la méthode
+                            des quotas (sexe, âge, profession de la personne interrogée) après
+
+                            stratification par région et catégorie d'agglomération.
+
+            Mode de recueil
+                            Les interviews ont été réalisées par questionnaire auto-administré
+
+                            en ligne du 27 novembre au 30 novembre 2026.
+
+        Nota Bene : Conditions d’interrogation : Les questions ont été placées à la suite des questions permettant
+        d’établir les quotas.
+
+        Tout interviewé ayant complété un questionnaire a obtenu des points cumulables pour une valeur inférieure
+        à 1 euro.
+          •  L’enquête a fait l’objet d’un redressement sociodémographique (données INSEE 2022) et d’un
+             redressement politique sur la base de la reconstitution des votes suivants : présidentielle 2022 1er tour
+             et législatives 2024 1er tour
+          •  Nota bene : à la demande du commanditaire du projet, nous n’avons pas proposé d’item « Ne se
+             prononce pas », lorsqu’il n’apparait pas dans la présente notice.
+
+               La présente notice est consultable sur le site de la commission des sondages
+        NOTICE TECHNIQUE                                                  2
+
+        Les Français et la défense  Décembre 2026
+
+--- page 3 ---
+
+Précision  relative  aux marges   d’erreur
+
+        La théorie statistique permet de mesurer l’incertitude à attacher à chaque résultat
+        d’une enquête. Cette incertitude s’exprime par un intervalle de confiance situé de
+        part et d’autre de la valeur observée et dans lequel la vraie valeur a une probabilité
+
+        déterminée de se trouver. Cette incertitude, communément appelée « marge
+        d’erreur », varie en fonction de la taille de l’échantillon et du pourcentage observé
+        comme le montre le tableau ci-dessous :
+
+                   INTERVALLE  DE CONFIANCE  A 95% DE CHANCE
+
+                  Si le pourcentage trouvé est…
+          Taille de 5 ou 95% 10 ou 90% 20 ou 80% 30 ou 70% 40 ou 60% 50%
+         l’échantillon
+
+           100       4,4      6,0       8,0      9,2       9,8      10,0
+           200       3,1      4,2       5,7      6,5       6,9      7,1
+           300       2,5      3,5       4,6      5,3       5,7      5,8
+           400       2,2      3,0       4,0      4,6       4,9      5,0
+           500       1,9      2,7       3,6      4,1       4,4      4,5
+           600       1,8      2,4       3,3      3,7       4,0      4,1
+           700       1,6      2,3       3,0      3,5       3,7      3,8
+           800       1,5      2,1       2,8      3,2       3,5      3,5
+           900       1,4      2,0       2,6      3,0       3,2      3,3
+
+           1 000     1,4      1,8       2,5      2,8       3,0      3,1
+           1 100     1,3      1,8       2,4      2,7       2,9      3,0
+           1 200     1,2      1,7       2,3      2,6       2,8      2,8
+           1 300     1,2      1,6       2,2      2,5       2,7      2,7
+           1 400     1,1      1,6       2,1      2,4       2,6      2,6
+           1 500     1,1      1,5       2,0      2,3       2,4      2,5
+           2 000     1,0      1,3       1,8      2,0       2,2      2,2
+           3 000     0,8      1,1       1,4      1,6       1,8      1,8
+        Exemple de lecture du tableau : dans le cas d'un échantillon de 1 500 personnes, si le pourcentage mesuré est de 10 %,
+        la marge d'erreur est égale à 1,5. Le vrai pourcentage est donc compris entre 8,5 % et 11,5 %.
+
+        Exemple de lecture du tableau : dans le cas d'un échantillon de 2 000 personnes, si le pourcentage mesuré est de 10 %,
+        la marge d'erreur est égale à 1,3. Le vrai pourcentage est donc compris entre 8,7 % et 11,3 %.
+
+        NOTICE TECHNIQUE                                                  3
+
+        Les Français et la défense  Décembre 2026
+
+--- page 4 ---
+
+Structure  de l’échantillon
+
+                                                         Brut     Redressé
+                                                          %         %
+        SEXE
+           Un homme                                      48,6       47,7
+
+           Une femme                                     51,4       52,3
+        AGE
+           De18a24ans                                    10,8       10,3
+           De25a34ans                                    14,5       14,8
+           De35a49ans                                    23,9       24,0
+           De50a64ans                                    22,9       24,4
+           De65a74ans                                    14,4       14,0
+
+           A75ansetplus                                  13,5       12,5
+        REGION
+           GrandEst                                       9,1       8,5
+           NouvelleAquitaine                              8,6       9,5
+           AuvergneRhoneAlpes1                           13,0       12,3
+           BourgogneFrancheComte1                         3,5       4,3
+
+           Bretagne2                                      4,6       5,2
+           CentreValDeLoire1                              3,8       3,9
+           IleDeFrance2                                  18,8       18,4
+           Occitanie                                      9,3       9,4
+           HautsdeFrance                                  9,8       8,9
+           Normandie1                                     4,7       5,1
+           PaysDeLaLoire2                                 6,3       5,8
+
+           PACACorse                                      8,4       8,5
+        AGGLO
+           Commune rurale                                23,2       21,1
+           Unité urbaine de 2 000 à 19 999 hab.          16,3       18,2
+           Unité urbaine de 20 000 à 99 999 hab.         14,9       13,9
+           Unité urbaine de 100 000 à 199 999 hab.       31,4       30,6
+
+           Agglomération parisienne                      14,2       16,3
+        PROFESSION
+           Agriculteurs1                                  0,7       0,7
+           Artisans1                                      2,9       3,8
+           Cadres1                                        9,8       11,2
+           Intermediaires1                               14,2       15,0
+           Employes1                                     17,9       15,8
+
+           Ouvriers1                                     13,5       12,1
+           Inactifs                                      41,0       41,3
+        DIPLOME
+           ENCOURSDETUDES                                12,1       6,8
+           Total SANSDIPLOME, CEP, BEPC                   7,1       23,0
+           CAPBEP                                        16,6       22,3
+
+           BACBP                                         22,6       16,5
+           Total SUPCOURT, SUPLONG                       41,6       31,4
+         * En raison des arrondis, les totaux sont susceptibles d’être supérieurs ou inférieurs à 100 de 0,1 point.
+        NOTICE TECHNIQUE                                                  4
+
+        Les Français et la défense  Décembre 2026
+
+--- page 5 ---
+
+Reconstitution   du  1er tour de l’élection  présidentielle
+
+                                      2022
+
+                                                      Brut       Redressé
+
+                                                       (%)        (%)
+         • Nathalie Arthaud ......................................................................... 1,9 0,6
+
+         • Philippe Poutou ........................................................................... 1,3 0,8
+
+         • Fabien Roussel ............................................................................. 2,9 2,3
+         • Jean-Luc Mélenchon .................................................................... 12,3 21,5
+
+         • Anne Hidalgo................................................................................ 2,3 1,7
+         • Yannick Jadot ............................................................................... 5,9 4,6
+
+         • Emmanuel Macron ...................................................................... 26,4 27,8
+
+         • Valérie Pécresse ........................................................................... 6,2 4,8
+         • Nicolas Dupont-Aignan ................................................................ 2,4 2,1
+
+         • Marine Le Pen .............................................................................. 31,6 23,5
+         • Éric Zemmour............................................................................... 3,7 7,1
+
+         • Jean Lassalle ................................................................................. 3,0 3,2
+
+           TOTAL .......................................................................................... 100 100
+
+            - Ne se prononcent pas ......................................................... 23,2
+
+         * En raison des arrondis, les totaux sont susceptibles d’être supérieurs ou inférieurs à 100 de 0,1 point.
+
+        NOTICE TECHNIQUE                                                  5
+
+        Les Français et la défense  Décembre 2026
+
+--- page 6 ---
+
+Reconstitution   du  1er tour des  élections législatives  2024
+
+                                                      Brut       Redressé
+
+                                                       (%)         (%)
+           Extrême gauche                              2,0         1,2
+
+           NFP                                        25,0        28,7
+
+           Divers gauche                               0,8         1,0
+           ENS Ensemble !                             20,5        22,4
+
+           Divers centre                               1,0         0,8
+           LR & DVD                                   10,9         9,5
+
+           RN & alliés                                37,1        34,0
+
+           Droite souverainiste, divers EXD - Reconquête 1,4       1,1
+           DIVERS                                      1,3         1,3
+
+         TOTAL                                        100,0       100,0
+          Ne se prononcent pas                        32,5
+
+         * En raison des arrondis, les totaux sont susceptibles d’être supérieurs ou inférieurs à 100 de 0,1 point.
+
+        NOTICE TECHNIQUE                                                  6
+
+        Les Français et la défense  Décembre 2026
+
+--- page 7 ---
+
+Les sentiments    suscités par  les tensions  internationales   et
+
+                      la situation  géopolitique   actuelle
+
+        Question    : De  manière générale, quand vous pensez à la situation
+                    internationale actuelle, diriez-vous que… ?
+
+         Base : ensemble (N=1
+                          Oui, tout à fait Oui, plutôt Non, plutôt pas Non, pas du tout
+         820)
+                          Brut Redressé Brut Redressé Brut Redressé Brut Redressé
+
+                          (%)   (%)   (%)    (%)   (%)   (%)   (%)   (%)
+
+         • Cela vous inquiète 42,3 40,7 46,5 47,2  8,9   9,0   2,3   3,2
+
+         • Cela peut avoir un
+          impact sur votre vie 30,5 28,0 48,6 49,0 17,0 19,0   3,8   4,1
+          quotidienne
+
+         • Cela vous donne le
+          sentiment de ne pas
+          maîtriser ou   21,6   21,1  47,1  48,0  23,7  23,6   7,5   7,2
+          comprendre ces
+          questions
+
+        NOTICE TECHNIQUE                                                  7
+
+        Les Français et la défense  Décembre 2026
+
+--- page 8 ---
+
+L’arbitrage  entre  contexte   international  et contraintes
+
+                                  budgétaires
+
+        Question    : De laquelle des deux opinions suivantes êtes-vous le plus proche ?
+
+         Base : ensemble (N=1 820)
+                                                      Brut       Redressé
+                                                       (%)        (%)
+
+         • Compte tenu de l’instabilité de la situation internationale, le budget
+          de la Défense de la France ne doit pas diminuer dans les prochaines 66,5 65,8
+          années
+         • Compte tenu de la situation des finances publiques, le budget de la
+                                                      33,5        34,2
+          Défense de la France doit diminuer dans les prochaines années
+                                              TOTAL    100        100
+
+        NOTICE TECHNIQUE                                                  8
+
+        Les Français et la défense  Décembre 2026
+
+--- page 9 ---
+
+La puissance   militaire de la France  et sa préparation    à un
+
+                               conflit en  Europe
+
+        Question    : Selon vous, au regard du contexte géopolitique et des rapports de
+                    force internationaux, diriez-vous qu’aujourd’hui la France… ?
+
+         Base : ensemble (N=1
+                          Oui, tout à fait Oui, plutôt Non, plutôt pas Non, pas du tout
+         820)
+                          Brut Redressé Brut Redressé Brut Redressé Brut Redressé
+
+                          (%)   (%)   (%)    (%)   (%)   (%)   (%)   (%)
+
+         • Peut compter sur ses
+                         20,2   19,8  54,9  53,9  19,7  19,9   5,2   6,4
+          forces armées
+         • Est une puissance
+          militaire de premier 11,5 10,2 42,9 43,8 35,6 34,8   10,0  11,2
+          rang
+         • Est suffisamment
+          préparée pour faire
+          face à un conflit
+                          9,7   9,1   32,8  34,0  43,3  42,1   14,2  14,9
+          militaire majeur en
+          Europe dans lequel
+          elle serait impliquée
+
+        NOTICE TECHNIQUE                                                  9
+
+        Les Français et la défense  Décembre 2026
+
+--- page 10 ---
+
+Les  conditions  d’exportation   des  armes   et équipements
+
+                               militaires français
+
+        Question    : Selon vous, la France devrait-elle pouvoir exporter des armes et
+                    des équipements militaires vers tous les pays, ou uniquement vers
+                    certains d’entre eux ?
+
+         Base : ensemble (N=1 820)
+                                                      Brut       Redressé
+
+                                                       (%)        (%)
+
+         • Vers tous les pays, sans restriction particulière 7,6   8,0
+
+         • Uniquement vers les pays alliés ou partenaires stratégiques de la
+                                                      46,3        43,1
+          France
+         • Uniquement vers les pays respectant les droits humains et le droit
+                                                      23,0        23,8
+          international
+         • La France ne devrait exporter d’armes vers aucun pays 23,1 25,1
+
+                                              TOTAL    100        100
+
+        NOTICE TECHNIQUE                                                  10
+
+        Les Français et la défense  Décembre 2026
+
+--- page 11 ---
+
+L’adhésion   à un  service  militaire volontaire
+
+        Question    : Vous personnellement, êtes-vous favorable ou pas favorable à
+                    l’instauration d’un service militaire VOLONTAIRE en France pour les
+
+                    jeunes âgés de 18 à 25 ans ?
+
+         Base : ensemble (N=1 820)
+                                                      Brut       Redressé
+
+                                                       (%)        (%)
+
+         • Tout à fait favorable                      40,3        38,8
+
+         • Plutôt favorable                           40,9        40,2
+
+         • Plutôt pas favorable                       11,0        11,4
+
+         • Pas du tout favorable                       7,8         9,5
+
+                                              TOTAL    100        100
+
+        NOTICE TECHNIQUE                                                  11
+
+        Les Français et la défense  Décembre 2026
+
+--- page 12 ---
+
+L’adhésion   à un  service militaire  obligatoire
+
+        Question    : Vous personnellement, êtes-vous favorable ou pas favorable à
+                    l’instauration d’un service militaire OBLIGATOIRE en France pour les
+
+                    jeunes âgés de 18 à 25 ans ?
+
+         Base : ensemble (N=1 820)
+                                                      Brut       Redressé
+
+                                                       (%)        (%)
+
+         • Tout à fait favorable                      35,7        35,0
+
+         • Plutôt favorable                           32,1        30,9
+
+         • Plutôt pas favorable                       17,4        16,8
+
+         • Pas du tout favorable                      14,8        17,3
+
+                                              TOTAL    100        100
+
+        NOTICE TECHNIQUE                                                  12
+
+        Les Français et la défense  Décembre 2026
+
+--- page 13 ---
+
+La  perception   des menaces    militaires potentielles   pour  la
+
+                                     France
+
+        Question    : Dans les années à venir, pensez-vous que chacun des pays suivants
+                    peut constituer une menace militaire pour votre pays ?
+
+         Base : ensemble (N=1
+                          Oui, tout à fait Oui, plutôt Non, plutôt pas Non, pas du tout
+         820)
+                          Brut Redressé Brut Redressé Brut Redressé Brut Redressé
+
+                          (%)   (%)   (%)    (%)   (%)   (%)   (%)   (%)
+
+         • La Russie     44,6   43,8  36,5  36,2  12,1  12,9   6,8   7,0
+
+         • L’Iran        30,1   29,0  43,2  42,7  19,2  20,3   7,5   8,0
+
+         • La Corée du Nord 27,6 26,7 36,2  35,3  26,3  27,9   9,9   10,0
+
+         • L’Afghanistan 20,2   19,9  35,0  34,2  32,1  33,4   12,8  12,5
+
+         • La Chine      19,9   19,6  35,1  33,1  35,6  37,6   9,3   9,6
+
+         • L’Algérie     17,3   16,1  29,7  30,3  39,1  40,3   13,9  13,3
+
+         • Les États-Unis 15,7  15,4  27,8  28,4  41,1  40,7   15,4  15,5
+
+         • La Turquie    10,8   10,7  26,0  23,8  49,1  51,5   14,0  14,1
+
+         • Le Qatar       9,9   9,5   19,6  20,3  49,2  49,0   21,3  21,2
+
+        NOTICE TECHNIQUE                                                  13
+
+        Les Français et la défense  Décembre 2026
+
+--- page 14 ---
+
+La stratégie  privilégiée  par les Français  face aux  grandes
+
+                             puissances   mondiales
+
+        Question    : Le 19 novembre dernier, Donald Trump, Vladimir Poutine et Xi
+                    Jinping se sont réunis à Shenzhen, en Chine, à l’occasion d’une
+                    rencontre tripartite consacrée aux grands enjeux internationaux.
+
+                    Dans un contexte marqué par les tensions géopolitiques et les
+                    interrogations sur la place des pays européens face aux grandes
+                    puissances mondiales, de laquelle des deux opinions suivantes vous
+
+                    sentez-vous le plus proche ?
+
+         Base : ensemble (N=1 820)
+                                                      Brut       Redressé
+
+                                                       (%)        (%)
+
+         • La France doit avant tout renforcer l’intégration européenne, afin de
+          faire de l’Europe une puissance capable de rivaliser avec les États- 50,7 49,7
+          Unis, la Russie et la Chine
+         • La France doit avant tout renforcer sa souveraineté nationale, afin de
+                                                      49,3        50,3
+          préserver son indépendance stratégique et sa liberté d’action
+                                              TOTAL    100        100
+
+        NOTICE TECHNIQUE                                                  14
+
+        Les Français et la défense  Décembre 2026
+
+--- page 15 ---
+
+Le soutien  à la création  d’une  armée   européenne
+
+        Question    : Êtes-vous tout à fait favorable, plutôt favorable, plutôt opposé ou
+                    tout à fait opposé à la création d’une armée européenne ?
+
+         Base : ensemble (N=1 820)
+                                                      Brut       Redressé
+                                                       (%)        (%)
+
+         • Tout à fait favorable                      20,5        18,9
+
+         • Plutôt favorable                           48,4        48,3
+
+         • Plutôt opposé                              20,1        20,2
+
+         • Tout à fait opposé                         11,0        12,6
+
+                                              TOTAL    100        100
+
+        NOTICE TECHNIQUE                                                  15
+
+        Les Français et la défense  Décembre 2026
+
+--- page 16 ---
+
+Le soutien   à la fourniture  d’armes   à l’Ukraine
+
+        Question    : Les pays européens ont décidé de fournir des armes de guerre à
+                    l’Ukraine pour l’aider à se défendre contre l’invasion russe. Vous
+
+                    personnellement, approuvez-vous ou désapprouvez-vous la fourniture
+                    d’armes de guerre à l’Ukraine par les pays européens ?
+
+         Base : ensemble (N=1 820)
+                                                      Brut       Redressé
+                                                       (%)        (%)
+
+         • Approuve tout à fait                       23,3        22,2
+
+         • Approuve plutôt                            31,0        30,9
+
+         • Désapprouve plutôt                         16,1        16,3
+
+         • Désapprouve tout à fait                    17,2        17,5
+
+         • Ne se prononce pas                         12,4        13,1
+
+                                              TOTAL    100        100
+
+        NOTICE TECHNIQUE                                                  16
+
+        Les Français et la défense  Décembre 2026
+
+--- page 17 ---
+
+L’envoi  de  soldats français  en  Ukraine  après  un  cessez-le-
+
+                                       feu
+
+        Question    : Et si un accord de cessez-le-feu entre l’Ukraine et la Russie venait
+                    à être trouvé, approuveriez-vous l’envoi de soldats français sur le sol
+                    ukrainien pour apporter des garanties de sécurité aux Ukrainiens ?
+
+         Base : ensemble (N=1 820)
+                                                      Brut       Redressé
+
+                                                       (%)        (%)
+
+         • Oui, tout à fait                           14,5        12,2
+
+         • Oui, plutôt                                30,7        30,4
+
+         • Non, plutôt pas                            22,5        21,9
+
+         • Non, pas du tout                           19,9        20,9
+
+         • Vous ne savez pas                          12,4        14,6
+
+                                              TOTAL    100        100
+
+        NOTICE TECHNIQUE                                                  17
+
+        Les Français et la défense  Décembre 2026
+
+--- page 18 ---
+
+Le jugement   sur  l’évolution  de la doctrine  nucléaire
+
+                                    française
+
+        Question    : Le 2 mars 2026, Emmanuel Macron a annoncé une évolution de la
+                    doctrine nucléaire française, baptisée « dissuasion avancée ». Celle-ci
+                    prévoit de renforcer la coopération nucléaire avec plusieurs pays
+
+                    européens, notamment par des exercices communs et de possibles
+                    déploiements de forces nucléaires françaises sur leur territoire. La
+                    décision d’utiliser l’arme nucléaire resterait exclusivement française.
+
+                    Personnellement, êtes-vous favorable ou opposé à cette évolution de
+                    la doctrine nucléaire française ?
+
+         Base : ensemble (N=1 820)
+                                                      Brut       Redressé
+                                                       (%)        (%)
+
+         • Tout à fait favorable                      17,3        16,6
+
+         • Plutôt favorable                           42,5        40,0
+
+         • Plutôt pas favorable                       25,7        28,2
+
+         • Pas du tout favorable                      14,5        15,2
+
+                                              TOTAL    100        100
+
+        NOTICE TECHNIQUE                                                  18
+
+        Les Français et la défense  Décembre 2026
+
+--- page 19 ---
+
+Les  priorités de  défense  attendues   du  prochain   président
+
+        Question    : Parmi les orientations suivantes en matière de défense, quelles
+                    devraient être selon vous les deux priorités du prochain président de
+
+                    la République ? Deux réponses maximum.
+
+         Base : ensemble (N=1 820)
+                                                      Brut       Redressé
+
+                                                       (%)        (%)
+
+         • Renforcer la défense commune européenne pour assurer la sécurité
+                                                      38,2        37,7
+          de la France avec les autres pays européens
+         • Privilégier les initiatives diplomatiques et la prévention des conflits 32,5 33,6
+
+         • Préserver une défense nationale indépendante pour permettre à la
+                                                      34,2        32,9
+          France d’assurer sa sécurité par ses propres moyens
+         • Augmenter les moyens humains et matériels des armées françaises 26,0 26,3
+
+         • Renforcer les capacités de dissuasion nucléaire de la France 18,3 18,8
+
+         • Développer le recrutement et la formation des jeunes pour la
+                                                      18,1        16,5
+          défense nationale
+         • Renforcer le soutien militaire à l’Ukraine  8,9         8,4
+
+        (*) Total supérieur à 100, les interviewés ayant pu donner plusieurs réponses.
+
+        NOTICE TECHNIQUE                                                  19
+
+        Les Français et la défense  Décembre 2026
+
+--- page 20 ---
+
+La défense   européenne     et le soutien à l’Ukraine  comme
+
+                         critère  du vote  présidentiel
+
+        Question    : Lors de l’élection présidentielle de 2027, cela vous gênerait-il de
+                    voter pour un(e) candidat(e) qui… ?
+
+         Base : Personnes
+         inscrites sur les listes Oui, tout à fait Oui, plutôt Non, plutôt pas Non, pas du tout
+         électorales (N=1 694)
+
+                          Brut Redressé Brut Redressé Brut Redressé Brut Redressé
+
+                          (%)   (%)   (%)    (%)   (%)   (%)   (%)   (%)
+
+         • Remettrait en cause
+          l’engagement de la
+          France en faveur 23,6 23,6  35,6  34,7  29,0  29,4   11,8  12,2
+          d’une défense
+          européenne commune
+         • Remettrait en cause le
+          soutien apporté par la 24,9 23,1 31,5 32,5 27,3 27,8 16,4  16,6
+          France à l’Ukraine
+
+        NOTICE TECHNIQUE                                                  20
+
+        Les Français et la défense  Décembre 2026
+
+--- page 21 ---
+
+L’importance    des propositions   sur  la défense  dans  le
+
+                                 choix  de  vote
+
+        Question    : Diriez-vous que les propositions des candidats à l’élection
+                    présidentielle de 2027 concernant la défense nationale et la sécurité
+                    de la France seront importantes ou pas importantes dans votre choix
+
+                    de vote ?
+
+         Base : ensemble (N=1 820)
+                                                      Brut       Redressé
+
+                                                       (%)        (%)
+
+         • Tout à fait importantes                    22,5        20,7
+
+         • Plutôt importantes                         55,8        55,7
+
+         • Plutôt pas importantes                     18,2        18,7
+
+         • Pas du tout importantes                     3,5         4,8
+
+                                              TOTAL    100        100
+
+        NOTICE TECHNIQUE                                                  21
+
+        Les Français et la défense  Décembre 2026
+
+--- page 22 ---
+
+La confiance   accordée   aux  personnalités   sur les enjeux  de
+
+                                     défense
+
+        Question    : Pour chacune des personnalités politiques suivantes, diriez-vous
+                    que vous lui faites confiance ou pas confiance pour assurer la défense
+                    et la sécurité de la France si elle était élue présidente ou président de
+
+                    la République en 2027 ?
+
+         Base : Personnes
+                                                                Pas du tout
+         inscrites sur les listes Tout à fait confiance Plutôt confiance Plutôt pas confiance
+                                                                confiance
+         électorales (N=1 694)
+                          Brut Redressé Brut Redressé Brut Redressé Brut Redressé
+                          (%)   (%)   (%)    (%)   (%)   (%)   (%)   (%)
+         • Marine Le Pen 22,8   21,4  22,3  21,6  17,0  16,5   37,8  40,5
+
+         • David Lisnard 10,2   9,1   29,5  28,9  25,3  24,5   35,0  37,4
+
+         • Édouard Philippe 6,6 6,7   31,1  31,0  25,6  24,6   36,7  37,8
+         • Bruno Retailleau 6,7 5,8   30,4  30,9  28,3  27,1   34,6  36,2
+
+         • François Hollande 5,7 5,3  26,9  28,1  27,0  26,8   40,4  39,8
+
+         • Dominique de Villepin 5,5 4,8 24,7 25,4 29,6 29,7   40,2  40,1
+         • Gabriel Attal  4,4   4,5   25,7  24,4  29,6  30,6   40,2  40,5
+
+         • Raphaël Glucksmann 4,5 3,9 22,1  21,4  32,2  32,9   41,3  41,7
+
+         • Éric Zemmour   5,5   5,9   16,4  16,2  19,9  18,7   58,1  59,2
+         • Nicolas Dupont-
+                          3,6   2,9   18,1  17,5  29,8  29,7   48,6  49,9
+          Aignan
+         • Jean-Luc Mélenchon 5,4 6,7 10,6  11,5  15,8  15,2   68,2  66,6
+         • Fabien Roussel 1,8   1,7   14,1  13,7  35,5  36,2   48,6  48,4
+
+         • Natacha Polony 2,5   2,0   12,2  12,6  32,8  32,9   52,5  52,5
+
+         • Teddy Riner    1,8   1,8   12,9  12,3  27,0  27,4   58,3  58,5
+         • Marine Tondelier 2,0 1,9   10,2  9,7   28,1  29,2   59,7  59,2
+
+        NOTICE TECHNIQUE                                                  22
+
+        Les Français et la défense  Décembre 2026
