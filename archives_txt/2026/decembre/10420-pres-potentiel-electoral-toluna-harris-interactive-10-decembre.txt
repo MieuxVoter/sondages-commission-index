@@ -1,0 +1,830 @@
+# notice commission des sondages
+# source_pdf: archives/2026/decembre/10420-pres-potentiel-electoral-toluna-harris-interactive-10-decembre.pdf
+# extraction: pdfplumber (layout=True)
+
+--- page 1 ---
+
+L’Opinion       des    Français      à  l’égard      de   la  Présidentielle
+
+     Suivi du  potentiel  électoral   de  différentes  personnalités
+
+     Etude  réalisée pour CommStrat    & L’Opinion
+
+     Vague   11 – Décembre    2026
+
+     Notice technique à la Commission des sondages
+
+     Département Politique & Opinion
+
+--- page 2 ---
+
+Méthodologie                     d’enquête
+
+                                                                                                                                 2
+
+--- page 3 ---
+
+Méthodologie          d’enquête
+
+                      Terrain                               Echantillon                                Quotas
+
+       Enquête réalisée en ligne du 25 au 26
+                                                 Échantillon de 1 030 personnes         Méthode  des quotas et redressement
+       novembre  2026.
+                                                 représentatif de la population         appliqués aux variables suivantes : sexe,
+                                                 Française âgée de 18 ans et plus,      âge, catégorie socioprofessionnelle et
+                                                 dont 959 personnes inscrites sur les   région de l’interviewé(e).
+                                                 listes électorales françaises.
+
+                   Aide à la lecture des résultats détaillés :
+
+                    Les chiffres présentés sont exprimés en pourcentage.
+                    Pour rappel, tout sondage est affecté de marges d’erreur. La marge d’erreur des résultats d’ensemble s’établit, selon le score visé,
+                   entre plus ou moins 1,4 et 3,1 points. Aucune reprise de ce sondage ne peut être faite sans que soit reprise également la mention
+                   relative aux marges d’erreur.
+                    Une notice pour cette étude est consultable sur le site de la Commission des sondages : https://www.commission-des-sondages.fr/
+                    Lors des reprises de ce sondage, merci de mentionner le nom de l’institut et du commanditaire « Toluna Harris Interactive pour
+                   CommStrat et L’Opinion »
+                    Les évolutions présentées proviennent des résultats de la précédente vague du baromètre : Etude L’Opinion des Français à l’égard
+                   de la Présidentielle, novembre 2026. Les évolutions supérieures ou inférieures à 5 points sont indiquées de la manière suivante :
+
+                                                                                                                                 3
+
+--- page 4 ---
+
+Méthodologie          d’enquête
+
+    Les répondants à cette étude sont issus du panel propriétaire Toluna Harris Interactive.
+
+    Les panélistes Toluna ayant complété le questionnaire obtiennent des points cumulables pour une valeur inférieure à 1 euro.
+
+                                                                                                                                 4
+
+--- page 5 ---
+
+Intervalle    de   confiance
+
+     L’intervalle de confiance (parfois appelé «marge d’erreur »)permet de déterminer la confiance qui peut être attribuée à une valeur,en prenant en compte la valeur observée et la
+     taille de l’échantillon. Si le calcul de l’intervalle de confiance concerne les sondages réalisés avec la méthode aléatoire, il est communément admis qu’il est proche pour les
+     sondages réalisésaveclaméthodedesquotas.
+
+      Taille de l’échantillon   5% ou 95%        10% ou 90%      20% ou 80%       30% ou 70%      40% ou 60%         50%
+      100 interviews               4,4              6,0             8,0              9,2             9,8              10
+
+      200 interviews               3,1              4,3             5,7              6,5             6,9              7,1
+
+      300 interviews               2,5              3,5             4,6              5,3             5,7              5,8
+
+      400 interviews               2,2              3,0             4,0              4,6             4,9              5,0
+
+      500 interviews               2,0              2,7             3,6              4,1             4,4              4,5
+
+      600 interviews               1,8              2,4             3,3              3,8             4,0              4,1
+
+      800 interviews               1,5              2,1             2,8              3,2             3,4              3,5
+
+      1 000 interviews             1,4              1,8             2,5              2,9             3,0              3,1
+
+      2 000 interviews             1,0              1,3             1,8              2,1             2,2              2,3
+
+      3 000 interviews             0,8              1,1             1,5              1,7             1,8              1,8
+      4 000 interviews             0,7              0,9             1,3              1,5             1,6              1,6
+
+      6 000 interviews             0,6              0,8             1,1              1,3             1,4              1,4
+
+     Note de lecture : dans le cas d’un échantillon de 1 000 personnes, si le pourcentage mesuré est de 10%, la marge d’erreur est égale à 1,8. Il y a donc 95% de chances
+     quelepourcentageréelsoitcomprisentre8,2%et11,8%(plusou moins 1,8 point).
+
+                                                                                                                                 5
+
+--- page 6 ---
+
+Données       socio-démographiques
+
+                                               SEXE                        Brut          Redressé
+
+                                                           Un homme         48              48
+
+                                                          Une femme         52              52
+                                               ÂGE
+
+                                                            18 - 24 ans     11              10
+                                                            25 - 34 ans     15              15
+
+                                                            35 - 49 ans     25              24
+                                                            50 - 64 ans     25              25
+
+                                                          65 ans et plus    24              26
+
+                                         PCS DE L’INTERVIEWÉ(E)
+
+                                                                PCS+        26              29
+                                                                PCS-        32              29
+
+                                                              Inactifs      42              42
+                                              REGION
+
+                                                      Région Parisienne     16              19
+
+                                                              Nord-Est      26              22
+                                                           Nord-Ouest       26              23
+
+                                                               Sud-Est      21              25
+                                                            Sud-Ouest       11              11
+
+                                                                                                                                 6
+
+--- page 7 ---
+
+Proportion      de   répondants        ne   se  prononçant        pas   sur  chaque      question
+
+     Êtes-vous inscrit(e) sur les listes électorales françaises ?
+       ▪ NSP = 0%
+
+     Aux personnes inscrites sur les listes électorales
+       Si la prochaine élection présidentielleen France avait lieu dimanche prochain, pourriez-vous voter pour chacune des personnalités suivantes ?
+       ▪ NSP = 0%
+
+                                                                                                                                 7
+
+--- page 8 ---
+
+Questionnaire
+
+                                                                                                                                 8
+
+--- page 9 ---
+
+Questionnaire
+
+     Êtes-vous inscrit(e) sur les listes électorales françaises ?
+
+     1.  Oui
+     2.  Non
+
+     Aux personnes inscrites sur les listes électorales
+     Si la prochaine élection présidentielle en France avait lieu dimanche prochain, pourriez-vous voter pour chacune des personnalités suivantes ?
+     Présentation en ordre aléatoire
+
+     1.  Nathalie Arthaud             16. Raphaël Glucksmann           31. Florian Philippot
+     2.  François Asselineau          17. François Hollande            32. Natacha  Polony
+
+     3.  Gabriel Attal                18. Anasse Kazib                 33. Bruno Retailleau
+     4.  Delphine Batho               19. Sarah Knafo                  34. Teddy Riner
+     5.  Olivier Becht                20. Selma Labib                  35. Fabien Roussel
+     6.  Aurore Bergé                 21. Christine Lagarde            36. Marine Tondelier
+
+     7.  Xavier Bertrand              22. Francis Lalanne              37. Laurent Wauquiez
+     8.  Jean-Louis Borloo            23. Sébastien Lecornu            38. Éric Zemmour
+     9.  Elisabeth Borne              24. Marine Le Pen
+
+     10. Juan Branco                  25. Vincent Lindon
+     11. Thierry Breton               26. David Lisnard
+     12. Jean Castex                  27. Jean-Luc Mélenchon
+     13. Dominique  de Villepin       28. Xavier Niel
+                                                                                                        1.   Oui,certainement
+     14. Philippe de Villiers         29. Matthieu Pigasse
+                                                                                                        2.   Oui,probablement
+     15. Nicolas Dupont-Aignan        30. Édouard Philippe
+                                                                                                        3.   Non,probablementpas
+                                                                                                        4.   Non,certainementpas
+                                                                                                        5.   Ne connaît pas / Ne se
+                                                                                                             prononcepas
+
+                                                                                                                                 9
+
+--- page 10 ---
+
+Résultats                     de
+
+                                                                                                 l’enquête
+
+--- page 11 ---
+
+Suivi       du      potentiel              électoral
+
+                                                                                                                                 11
+
+--- page 12 ---
+
+Le  potentiel  électoral   de  différentes  personnalités   publiques    françaises
+
+     Le potentiel électoral ne constitue nullement une intention de vote. Il reflète avant tout la possibilité de voter pour une personnalité mais ne donne pas
+     d’indicationsurlatransformationeffectiveenvoteàl’issuedelacampagne.Lemoment duvoteconstitueunchoixdanslecadred’uneoffredéfinieet
+     concurrentielle.Ici,lespersonnesinterrogéesétaientinvitéesàrépondrefavorablementoudéfavorablementàchacundesnomsleurétantproposés.
+
+             Marine Le Pen          40    -6               Éric Zemmour     16                     Vincent Lindon   10
+
+              David Lisnard      29    +5              Sébastien Lecornu    16                    Nathalie Arthaud  9
+
+       Raphaël Glucksmann        25                       Fabien Roussel    16
+                                                                                                       Xavier Niel  8
+           Édouard Philippe      25                     Philippe de Villiers 15
+                                                                                                     Aurore Bergé   8
+            Bruno Retailleau    23                        Elisabeth Borne  15
+                                                                                                   Delphine Batho   8
+               Gabriel Attal    22                  Dominique De Villepin  14
+                                                                                                François Asselineau 7
+           Jean-Louis Borloo    21                     Laurent Wauquiez    14
+                                                                                                   Francis Lalanne 6
+           François Hollande    21                 Nicolas Dupont-Aignan   13
+
+                                                                                                  Matthieu Pigasse 6
+           Christine Lagarde    21  +5                     Thierry Breton  13
+                                                                                                     Juan Branco   6
+               Sarah Knafo     19                        Natacha Polony    13
+                                                                                                     Selma Labib   6
+        Jean-Luc Mélenchon     19   +5                   Marine Tondelier  13
+
+            Xavier Bertrand    17                            Teddy Riner   13                        Anasse Kazib  5
+
+               Jean Castex     17                        Florian Philippot 11                        Olivier Becht 5
+
+     Note de lecture : 40% des Français indiquent qu’ils pourraient voter pour Marine Le Pen si la prochaine élection présidentielle avait lieu dimanche prochain.
+
+     Si la prochaine élection présidentielle en France avait lieu dimanche prochain, pourriez-vous voter pour chacune des personnalités suivantes ?
+     Base : Aux inscrits sur les listes électorales, en % de Oui
+                                                                                                                                 12
+
+--- page 13 ---
+
+Le  potentiel  électoral   de  différentes  personnalités   publiques    françaises,  auprès   des
+     sympathisants     de  différentes  formations   politiques
+
+                     Sympathisants                          Sympathisants                             Sympathisants
+
+        Jean-Luc Mélenchon               83      Raphaël Glucksmann            65         Raphaël Glucksmann          56
+
+           Marine Tondelier     37                  François Hollande         63             Marine Tondelier       45
+
+            Fabien Roussel    25                      Fabien Roussel    31                  François Hollande     39
+
+           Nathalie Arthaud  24                  Jean-Luc Mélenchon    26                      Fabien Roussel     36
+            Vincent Lindon   22                     Jean-Louis Borloo  24                Dominique De Villepin  26
+
+       Dominique De Villepin 22                      Marine Tondelier  21                 Jean-Luc Mélenchon    26
+
+           Edouard Philippe  19                         Jean Castex   19                    Sébastien Lecornu   25
+
+          François Hollande 17                      Edouard Philippe  18                         Teddy Riner    24
+           Jean-Louis Borloo 17                         Teddy Riner   17                     Christine Lagarde 23
+
+              Teddy Riner   17                      Christine Lagarde 17                        Gabriel Attal  22
+
+     Note de lecture : 83% des Français inscrits sur les listes électorales et se déclarant proches politiquement de la France Insoumise indiquent qu’ils pourraient voter pour Jean-Luc Mélenchon
+     si la prochaine élection présidentielle avait lieu dimanche prochain.
+
+     Si la prochaine élection présidentielle en France avait lieu dimanche prochain, pourriez-vous voter pour chacune des personnalités suivantes ?
+     Base : Aux inscrits sur les listes électorales, en % de Oui
+                                                                                                                                 13
+
+--- page 14 ---
+
+Le  potentiel  électoral   de  différentes  personnalités   publiques    françaises,  auprès   des
+     sympathisants     de  différentes  formations   politiques
+
+                     Sympathisants                          Sympathisants                             Sympathisants
+
+           Gabriel Attal               78          Bruno Retailleau            70              Marine Le Pen               94
+
+        Edouard Philippe             68              David Lisnard           62                Eric Zemmour     31
+
+       Sébastien Lecornu           59               Marine Le Pen        43                     Sarah Knafo     31
+
+         Elisabeth Borne          51                 Sarah Knafo        38                     David Lisnard   24
+        Christine Lagarde        48               Edouard Philippe      36                  Philippe de Villiers 20
+
+           Jean Castex           48               Philippe de Villiers 35               Nicolas Dupont-Aignan 18
+
+        Jean-Louis Borloo      41                Laurent Wauquiez      34                     Florian Philippot 16
+
+           Thierry Breton      40                 Jean-Louis Borloo    31                    Bruno Retailleau 16
+         Xavier Bertrand      37                  Christine Lagarde    31                    Édouard Philippe 11
+
+           David Lisnard      35                   Xavier Bertrand    29                    Christine Lagarde 11
+
+     Note de lecture : 94% des Français inscrits sur les listes électorales et se déclarant proches politiquement du Rassemblement National indiquentqu’ils pourraient voter pour Marine Le Pen si
+     la prochaine élection présidentielle avait lieu dimanche prochain.
+
+     Si la prochaine élection présidentielle en France avait lieu dimanche prochain, pourriez-vous voter pour chacune des personnalités suivantes ?
+     Base : Aux inscrits sur les listes électorales, en % de Oui
+                                                                                                                                 14
+
+--- page 15 ---
+
+L’évolution   du  potentiel  électoral   de  différentes  personnalités    publiques   françaises
+
+                                                                                                        46
+                                                      43                       43
+                                     38                       39       40              41       40              40
+                             36               36
+          Marine Le Pen
+                                                                                                                29
+                                                                                                        24
+                             14      12       13      15      13       13      16      16       15
+          David Lisnard
+                                                                                                        26      25
+                             24                       24               24      24
+                                     22       22                                                22
+    Raphaël Glucksmann                                                                 21
+                                                              19
+                             35
+                                     33
+       Édouard Philippe                       29      30               31
+                                                                               27      27
+                                                              24                                25      25      25
+                             30      32       31
+        Bruno Retailleau                              26      24       24      26      24               25      23
+                                                                                                20
+                             29      28               28               27
+                                              25              22               25      23       24      21      22
+           Gabriel Attal
+                                                                                                                19
+                                                      17
+                                     16                                        16
+                                                                                                15
+                             14                               14       14              14               14
+    Jean-Luc Mélenchon                        11
+                            Avril    Juin    Août  Novembre  Janvier  Avril   Juin    Août   Octobre Novembre Décembre
+                            2025    2025     2025    2025     2026    2026    2026     2026    2026    2026     2026
+     Si la prochaine élection présidentielle en France avait lieu dimanche prochain, pourriez-vous voter pour chacune des personnalités suivantes ?
+     Base : Aux inscrits sur les listes électorales, en % de Oui
+                                                                                                                                 15
+
+--- page 16 ---
+
+L’œil       de     Toluna          Harris       Interactive
+
+                                                                                                                                 16
+
+--- page 17 ---
+
+Le  profil comparé       des  potentiels    électeurs    de  Jean-Luc     Mélenchon        et Marine
+
+     Tondelier
+
+                                                                              Moins de 35 ans : 46
+                                                                              Supérieur à Bac+2 : 29
+              Pourrait voter, lors de l’élection présidentielle, pour Jean-Luc
+                                                                  25          Revenus mensuels net du foyer < 1500€ : 38
+                        Mélenchon ou Marine Tondelier
+                                                                              Symp. LFI : 89
+                                                                              Symp. Ecologistes : 53
+                                                                              Symp. PS : 37
+                                                                    Moins de 35 ans : 22
+              Dont : pourrait voter uniquement pour Jean-Luc Mélenchon 12
+                                                                    Revenus mensuels net du foyer < 1500€ : 19
+                                                                    Symp. LFI : 52
+
+                                                                 Moins de 35 ans : 10
+                  Dont : pourrait voter uniquement pour Marine Tondelier 6
+                                                                 Symp. Ecologistes : 27
+
+                                                                                                            50 ans et plus : 85
+                                                                                                            Symp. Renaissance : 87
+        Ne pourrait voter, lors de l’élection présidentielle, pour aucun de ces
+                                                                                  75                        Symp. LR : 92
+                             candidats
+                                                                                                            Symp. RN : 89
+                                                                                                            Sans préférences partisane : 88
+
+     Note de lecture : 25% des Français inscrits sur les listes électorales déclarent qu’ils pourraient voter, lors de l’élection présidentielle, pour Jean-Luc Mélenchon ou Marine Tondelier.
+
+     Si la prochaine élection présidentielle en France avait lieu dimanche prochain, pourriez-vous voter pour chacune des personnalités suivantes ?
+     Base : Aux inscrits sur les listes électorales, en %
+                                                                                                                                 17
+
+--- page 18 ---
+
+Le  profil comparé       des  potentiels    électeurs    de  Jean-Luc     Mélenchon        et Marine
+
+     Tondelier
+
+                                           Jean-Luc Mélenchon                   Marine Tondelier
+
+                                                        43
+
+                                                                       32
+
+                                                                             25
+          24
+                                                             23
+                                                                                      19
+                                                                                                     15
+                14       14
+                                                                                            12
+                               11
+                                                                                                           10
+                                                                                                                    9
+                                                                                                                          6
+           Hommes         Femmes                        18-24 ans      25-34 ans      35-49 ans      50-64 ans    65 ans et plus
+     Note de lecture : 24% des hommes indiquent qu’ils pourraient voter pour Jean-Luc Mélenchon si la prochaine élection présidentielle avait lieu dimanche prochain.
+
+     Si la prochaine élection présidentielle en France avait lieu dimanche prochain, pourriez-vous voter pour chacune des personnalités suivantes ?
+     Base : Aux inscrits sur les listes électorales, en % de Oui
+                                                                                                                                 18
+
+--- page 19 ---
+
+Le  profil comparé       des  potentiels    électeurs    de  Jean-Luc     Mélenchon        et Marine
+
+     Tondelier
+
+                                                   Jean-Luc Mélenchon   Marine Tondelier
+
+                                                                       30
+                          26
+           22
+                 16             15                                           19       16             18             17
+                                         13                                                 11             11             12
+                                               9
+
+             CSP+           CSP-          Inactifs                   Inférieur à 1500 Entre 1500 et 2999 Entre 3000 et 4999 5000 euros et plus
+                                                                         euros          euros          euros
+
+                                                                                       Revenu mensuel net du foyer
+     Note de lecture : 22% des CSP+ indiquent qu’ils pourraient voter pour Jean-Luc Mélenchon si la prochaine élection présidentielle avait lieu dimanche prochain.
+
+     Si la prochaine élection présidentielle en France avait lieu dimanche prochain, pourriez-vous voter pour chacune des personnalités suivantes ?
+     Base : Aux inscrits sur les listes électorales, en % de Oui
+                                                                                                                                 19
+
+--- page 20 ---
+
+Le  profil comparé       des  potentiels    électeurs    de  Jean-Luc     Mélenchon        et Marine
+
+     Tondelier
+
+                                                   Jean-Luc Mélenchon   Marine Tondelier
+
+            83
+
+                                                     45
+
+                   37
+
+                             26               26
+                                    21
+
+                                                                10                                                  9
+                                                                       7         6      5         7      5                5
+
+        La France Insoumise Parti socialiste Les Ecologistes   Renaissance    Les Républicains  Rassemblement    Sans préférence
+                                                                                                   National         politique
+
+     Note de lecture : 83% des Français inscrits sur les listes électorales et se déclarant proches politiquement de la France Insoumise indiquent qu’ils pourraient voter pour Jean-Luc Mélenchon
+     si la prochaine élection présidentielle avait lieu dimanche prochain.
+
+     Si la prochaine élection présidentielle en France avait lieu dimanche prochain, pourriez-vous voter pour chacune des personnalités suivantes ?
+     Base : Aux inscrits sur les listes électorales, en % de Oui
+                                                                                                                                 20
+
+--- page 21 ---
+
+Le  potentiel  électoral   de  Jean-Luc   Mélenchon      et Marine   Tondelier,  auprès   des
+     sympathisants     de  La France   insoumise
+
+                     Sympathisants
+                                                                       89
+                                                85                                                    84              85      83
+                                                                                                              81
+                                                                               77
+                                                        74                             75      73
+                                                                67
+
+        Jean-Luc Mélenchon               83
+                                                                       49
+
+                                                39
+                                                                                                                              37
+                                                                                                                      31
+                                                        28                     27              27     28
+                                                                                                              20
+                                                                                       16
+           Marine Tondelier     37                              10
+
+                                                Avril  Juin    Août Novembre Janvier  Avril   Juin    Août  Octobre NovembreDécembre
+                                               2025    2025    2025    2025   2026    2026    2026    2026   2026    2026    2026
+
+                                                                       Jean-Luc Mélenchon     Marine Tondelier
+
+     Note de lecture : 83% des Français inscrits sur les listes électorales et se déclarant proches politiquement de la France Insoumise indiquent qu’ils pourraient voter pour Jean-Luc Mélenchon
+     si la prochaine élection présidentielle avait lieu dimanche prochain.
+
+     Si la prochaine élection présidentielle en France avait lieu dimanche prochain, pourriez-vous voter pour chacune des personnalités suivantes ?
+     Base : Aux inscrits sur les listes électorales, en % de Oui
+                                                                                                                                 21
+
+--- page 22 ---
+
+Le  potentiel  électoral   de  Jean-Luc   Mélenchon      et Marine   Tondelier,  auprès   des
+     sympathisants     du  Parti socialiste
+
+                    Sympathisants
+
+        Jean-Luc Mélenchon    26
+                                                                37
+
+                                                30                     33                      32     31              30
+                                                                               26                                             26
+                                                        21                             20                     22
+                                                                                                      26
+                                                                       23
+                                                                                               21                     21      21
+                                                        19
+                                                15                                     15                     16
+           Marine Tondelier  21                                 11             12
+                                                Avril  Juin    Août Novembre Janvier  Avril   Juin    Août  Octobre NovembreDécembre
+                                               2025    2025    2025    2025   2026    2026    2026    2026   2026    2026    2026
+                                                                       Jean-Luc Mélenchon     Marine Tondelier
+
+     Note de lecture : 26% des Français inscrits sur les listes électorales et se déclarant proches politiquement du Parti socialiste indiquent qu’ils pourraient voter pour Jean-Luc Mélenchon si la
+     prochaine élection présidentielle avait lieu dimanche prochain.
+
+     Si la prochaine élection présidentielle en France avait lieu dimanche prochain, pourriez-vous voter pour chacune des personnalités suivantes ?
+     Base : Aux inscrits sur les listes électorales, en % de Oui
+                                                                                                                                 22
+
+--- page 23 ---
+
+Le  potentiel  électoral   de  Jean-Luc   Mélenchon      et Marine   Tondelier,  auprès   des
+     sympathisants     des  Ecologistes
+
+                     Sympathisants
+
+                                                                                       76
+
+                                                                                               57     58
+
+                                                                                                              50      51
+                                                                       48
+           Marine Tondelier       45                                           44                                             45
+                                                                38
+                                                        29
+                                                27
+
+                                                                                               28     27              27      26
+                                                20      20             19                                     18
+                                                                               14      14
+        Jean-Luc Mélenchon    26                                11
+
+                                                Avril  Juin    Août Novembre Janvier  Avril   Juin    Août  Octobre NovembreDécembre
+                                               2025    2025    2025    2025   2026    2026    2026    2026   2026    2026    2026
+
+                                                                       Jean-Luc Mélenchon     Marine Tondelier
+
+     Note de lecture : 45% des Français inscrits sur les listes électorales et se déclarant proches politiquement des Ecologistes indiquent qu’ils pourraient voter pour Marine Tondelier si la
+     prochaine élection présidentielle avait lieu dimanche prochain.
+
+     Si la prochaine élection présidentielle en France avait lieu dimanche prochain, pourriez-vous voter pour chacune des personnalités suivantes ?
+     Base : Aux inscrits sur les listes électorales, en % de Oui
+                                                                                                                                 23
+
+--- page 24 ---
+
+Le  profil comparé       des  potentiels    électeurs    de  Gabriel    Attal,  Édouard     Philippe,
+
+     Bruno    Retailleau    et David    Lisnard
+
+                                                                                            CSP+ : 56
+         Pourrait voter, lors de l’élection présidentielle, pour Gabriel Attal ou           Revenus mensuels net du foyer entre 3 000 et 5 000€ : 55
+                                                                          50
+              Édouard Philippe ou Bruno Retailleau ou David Lisnard                         Revenus mensuels net du foyer > 5000€ : 66
+                                                                                            Symp. Renaissance : 91
+                                                                                            Symp. LR : 91
+                         Dont : Pourrait voter pour ces 4 personnalités 5
+
+                    Dont : pourrait voter uniquement pour Gabriel Attal 4
+
+                 Dont : pourrait voter uniquement pour Édouard Philippe 5
+
+                  Dont : pourrait voter uniquement pour Bruno Retailleau 3
+
+                    Dont : pourrait voter uniquement pour David Lisnard 8
+                                                                                             CSP-: 56
+                                                                                             Revenus mensuels net du foyer < 1500€ : 62
+          Ne pourrait voter, lors de l’élection présidentielle, pour aucun des               Symp. LFI : 70
+                                                                          50
+                              candidats                                                      Symp. PS : 68
+                                                                                             Symp. RN : 62
+     Note de lecture : 50% des Français inscrits sur les listes électorales déclarent qu’ils pourraient voter, lors de l’élection présidentielle, pour Gabriel Attal, David Lisnard, Édouard Philippe ou
+     Bruno Retailleau.
+
+     Si la prochaine élection présidentielle en France avait lieu dimanche prochain, pourriez-vous voter pour chacune des personnalités suivantes ?
+     Base : Aux inscrits sur les listes électorales, en %
+                                                                                                                                 24
+
+--- page 25 ---
+
+Le  profil comparé       des  potentiels    électeurs    de  Gabriel    Attal,  Édouard     Philippe,
+
+     Bruno    Retailleau    et David    Lisnard
+
+                               Gabriel Attal      Édouard Philippe       Bruno Retailleau     David Lisnard
+
+                                                               34
+                  33                                  33                                                                    33
+                                                                                                                        31
+                                                         30                                                          30
+                                                                               29
+            28
+                                                                                                             27
+                                                                                                                  26
+                                 25
+               24                                           24                                24      24
+        23                    23                                           23
+                           22                                                          22                22
+                       20
+                                                                     18 18                         18
+                                                                                    17
+                                                                                          16
+           Hommes         Femmes                        18-24 ans      25-34 ans      35-49 ans      50-64 ans    65 ans et plus
+     Note de lecture : 33% des hommes indiquent qu’ils pourraient voter pour David Lisnard si la prochaine élection présidentielle avait lieu dimanche prochain.
+     Si la prochaine élection présidentielle en France avait lieu dimanche prochain, pourriez-vous voter pour chacune des personnalités suivantes ?
+     Base : Aux inscrits sur les listes électorales, en % de Oui
+                                                                                                                                 25
+
+--- page 26 ---
+
+Le  profil comparé       des  potentiels    électeurs    de  Gabriel    Attal,  Édouard     Philippe,
+
+     Bruno    Retailleau    et David    Lisnard
+
+                                      Gabriel Attal Édouard Philippe  Bruno Retailleau David Lisnard
+
+                                                                                                                            43
+                                                                                                                         36
+                                                                                                             33
+            28     30             25      27  28 31                                           26       26 29          30
+         23    21              19      23                               21     22   23  24 20      22             23
+
+                        17 18                                        16     17
+
+             CSP+           CSP-          Inactifs                   Inférieur à 1500 Entre 1500 et 2999 Entre 3000 et 4999 5000 euros et plus
+                                                                         euros          euros          euros
+
+                                                                                       Revenu mensuel net du foyer
+     Note de lecture : 30% des CSP+ indiquent qu’ils pourraient voter pour David Lisnard si la prochaine élection présidentielle avait lieu dimanche prochain.
+
+     Si la prochaine élection présidentielle en France avait lieu dimanche prochain, pourriez-vous voter pour chacune des personnalités suivantes ?
+     Base : Aux inscrits sur les listes électorales, en % de Oui
+                                                                                                                                 26
+
+--- page 27 ---
+
+Le  profil comparé       des  potentiels    électeurs    de  Gabriel    Attal,  Édouard     Philippe,
+
+     Bruno    Retailleau    et David    Lisnard
+
+                                      Gabriel Attal Édouard Philippe  Bruno Retailleau David Lisnard
+
+                                                             78
+
+                                                                                      70
+                                                                 68
+                                                                                          62
+
+                                                                         35       36
+                                                                     33                                                     32
+                                                                              26
+                                                                                                           24
+                                            22                                                                       23 21
+             19      17        18     17        19                                                     16        19
+                           15
+                 13
+          12                       9                8   7                                       10 11
+
+        La France Insoumise Parti socialiste Les Ecologistes   Renaissance    Les Républicains  Rassemblement    Sans préférence
+                                                                                                   National         politique
+
+     Note de lecture : 78% des Français inscrits sur les listes électorales et se déclarant proches politiquement de Renaissance indiquent qu’ils pourraient voter pour Gabriel Attal si la prochaine
+     élection présidentielle avait lieu dimanche prochain.
+
+     Si la prochaine élection présidentielle en France avait lieu dimanche prochain, pourriez-vous voter pour chacune des personnalités suivantes ?
+     Base : Aux inscrits sur les listes électorales, en % de Oui
+                                                                                                                                 27
+
+--- page 28 ---
+
+Le  potentiel  électoral   du G.  Attal, É. Philippe,  B. Retailleau  et D.  Lisnard, auprès   des
+     sympathisants     de  Renaissance
+
+                     Sympathisants
+
+                                                        78      80     81              77                     79      79      78
+                                                                                               75
+                                                                               73                   7474
+                                                68                                                                            68
+                                                        75      77     74              76
+                                                                                                              72
+                                                                                                                      69
+           Gabriel Attal               78       66                                             67
+                                                                              58
+                                                        42
+                                                                40
+                                                36                                                                            35
+        Édouard Philippe             68                                32              32             31      31
+                                                                               28              29
+                                                                                                                      26
+                                                                                                                              33
+                                                                                                                      26
+          David Lisnard       35
+                                                                       17              17             17      16
+                                                14                             14              13
+                                                        11      10
+        Bruno Retailleau     33                 Avril  Juin    Août Novembre Janvier  Avril   Juin    Août  Octobre NovembreDécembre
+                                               2025    2025    2025    2025   2026    2026    2026    2026   2026    2026    2026
+                                                         Gabriel Attal   Édouard Philippe   Bruno Retailleau   David Lisnard
+     Note de lecture : 78% des Français inscrits sur les listes électorales et se déclarant proches politiquement de Renaissance indiquent qu’ils pourraient voter pour Gabriel Attal si la prochaine
+     élection présidentielle avait lieu dimanche prochain.
+
+     Si la prochaine élection présidentielle en France avait lieu dimanche prochain, pourriez-vous voter pour chacune des personnalités suivantes ?
+     Base : Aux inscrits sur les listes électorales, en % de Oui
+                                                                                                                                 28
+
+--- page 29 ---
+
+Le  potentiel  électoral   du G.  Attal, É. Philippe,  B. Retailleau  et D.  Lisnard, auprès   des
+     sympathisants     des  Républicains
+
+                    Sympathisants
+
+                                                                                                                      79
+                                                                                               77
+                                                                75
+                                                                               69                                             70
+                                                65      67                                            66
+                                                                                       62
+                                                                                                              58
+                                                                       56
+        Bruno Retailleau             70                 64
+                                                                                                                              62
+                                                58                                     57
+                                                                54             43              44     4432
+                                                                       50                      39                     51
+                                                                                                              36      36      36
+          David Lisnard             62          33              31             34
+                                                        41             29
+                                                                                               38
+                                                                               31
+                                                                                       34             35      3323    36
+                                                29
+                                                        25      27                                                            26
+        Édouard Philippe      36                                       21
+                                                                                       19
+           Gabriel Attal    26                  Avril  Juin    Août Novembre Janvier  Avril   Juin    Août  Octobre NovembreDécembre
+                                               2025    2025    2025    2025   2026    2026    2026    2026   2026    2026    2026
+                                                         Gabriel Attal   Édouard Philippe   Bruno Retailleau   David Lisnard
+     Note de lecture : 70% des Français inscrits sur les listes électorales et se déclarant proches politiquement des Républicains indiquent qu’ils pourraient voter pour Bruno Retailleau si la
+     prochaine élection présidentielle avait lieu dimanche prochain.
+     Si la prochaine élection présidentielle en France avait lieu dimanche prochain, pourriez-vous voter pour chacune des personnalités suivantes ?
+     Base : Aux inscrits sur les listes électorales, en % de Oui
+                                                                                                                                 29
+
+--- page 30 ---
+
+Le  potentiel  électoral   du G.  Attal, É. Philippe,  B. Retailleau  et D.  Lisnard, auprès   des
+     sympathisants     du  Rassemblement       National
+
+                     Sympathisants
+
+          David Lisnard    24
+
+                                                        35      35
+        Bruno Retailleau 16                     31
+                                                                               28                                     29
+                                                                       25              23                             23      24
+                                                                                                      21
+                                                16              13   14 14   1414    1414      1 1 3 7 15     1176            16
+        Édouard Philippe 11                           1111                                                            10      11
+                                                                                                      13       9
+                                                1 1 4 2 10    1212     13      10      11      12      9       8              10
+                                                                                               6                      6
+           Gabriel Attal 10                     Avril  Juin    Août Novembre Janvier  Avril   Juin    Août  Octobre NovembreDécembre
+                                               2025    2025    2025    2025   2026    2026    2026    2026   2026    2026    2026
+                                                         Gabriel Attal   Édouard Philippe   Bruno Retailleau   David Lisnard
+
+     Note de lecture : 24% des Français inscrits sur les listes électorales et se déclarant proches politiquement du Rassemblement National indiquentqu’ils pourraient voter pour David Lisnard si
+     la prochaine élection présidentielle avait lieu dimanche prochain.
+
+     Si la prochaine élection présidentielle en France avait lieu dimanche prochain, pourriez-vous voter pour chacune des personnalités suivantes ?
+     Base : Aux inscrits sur les listes électorales, en % de Oui
+                                                                                                                                 30
+
+--- page 31 ---
+
+Contacts  Toluna  – Harris Interactive en France :                    Merci  de  noter que   toute diffusion de ces
+
+                                                                             résultats doit être accompagnée  des éléments
+                                                                             techniques suivants : le nom de l’institut, le nom
+       Jean-Daniel Lévy
+                                                                             du  commanditaire   de   l’étude, la méthode
+       Directeur délégué – Stratégies politiques et d’opinion
+                                                                             d’enquête, les dates de réalisation et la taille de
+       jdlevy@toluna.com
+                                                                             l’échantillon.
+       Jean-Philippe Dubrulle
+       Directeur des études – Département Politique et Opinion
+       jphilippe.dubrulle@toluna.com
+
+                                                         wwwwww..ttoolluunnaaccoorrppoorraattee..ccoomm

@@ -1,0 +1,240 @@
+# notice commission des sondages
+# source_pdf: archives/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf
+# extraction: pdfplumber (layout=True)
+
+--- page 1 ---
+
+Ifop                 Les intentions de vote à l’élection présidentielle
+       Notice technique
+       Étude                N°123014
+       Méthodologie
+       Etude réalisée par Ifop-Fiducial pour LCI et Sud Radio
+       Echantillon          L’enquête a été menée auprès d’un échantillon de 1 884 personnes inscrites sur les listes électorales, extrait d’un échantillon de 2 020 personnes, représentatif de la population française âgée de 18
+                            ans et plus.
+       Méthodologie         La représentativité de l’échantillon a été assurée par la méthode des quotas (sexe, âge, profession de la personne interrogée) après stratification par région et catégorie d'agglomération.
+       Mode de recueil      Les interviews ont été réalisées par questionnaire auto-administré en ligne du 7 au 9 décembre 2026.
+       Nota Bene : Conditions d’interrogation : Les questions ont été placées à la suite des questions permettant d’établir les quotas.
+       Tout interviewé ayant complété un questionnaire a obtenu des points cumulables pour une valeur inférieure à 1 euro.
+       • L’enquête a fait l’objet d’un redressement sociodémographique (données INSEE 2022) et d’un redressement politique sur la base de la reconstitution des votes suivants : présidentielle 2022 1er tour, européennes 2024, législatives 2024 1er tour
+       Si il n'y a pas d'item « Ne se prononce pas » dans certaines questions, c'est qu'il n'a pas été proposé aux répondants, à la demande du commanditaire du projet.
+       La présente notice est consultable sur le site de la commission des sondages
+       Les intentions de vote mesurent un rapport de force à un moment donné. Elles ne peuvent en aucun cas être considérées comme étant prédictives des résultats du scrutin.
+       Structure de l’échantillon
+                              Brut   Redressé                       Brut  Redressé
+                               %      %                              %     %
+       SEXE                                       REGION
+       Hommes                 48,3    47,7        Grand Est         9,2    8,5
+       Femmes                 51,7    52,3        Nouvelle-Aquitaine 9,7   9,5
+       AGE                                        Auvergne-Rhône-Alpes 12,5 12,3
+       De 18 à 24 ans         11,3    10,3        Bourgogne-Franche-Comté 4,0 4,3
+       De 25 à 34 ans         15,1    14,8        Bretagne          4,6    5,2
+       De 35 à 49 ans         24,0    24,0        Centre-Val de Loire 4,1  3,9
+       De 50 à 64 ans         22,9    24,4        Île-de-France     19,2   18,4
+       65 ans et plus         26,7    26,5        Occitanie         9,1    9,4
+       PROFESSION                                 Hauts-de-France   9,4    8,9
+       Agriculteurs           0,8     0,7         Normandie         4,7    5,1
+       Artisans               4,1     3,8         Pays de la Loire  6,0    5,8
+       Cadres                 10,8    11,2        PACA et Corse     7,6    8,5
+       Intermédiaires         15,1    15,0        AGGLO
+       Employés               16,8    15,8        Commune rurale    22,7   21,1
+       Ouvriers               13,4    12,1        Unité urbaine de 2 000 à 19 999 hab. 16,3 18,2
+       Inactifs               39,0    41,3        Unité urbaine de 20 000 à 99 999 hab. 14,5 13,9
+                                                  Unité urbaine de 100 000 à 1 999 999 hab. 31,9 30,6
+                                                  Agglomération parisienne 14,7 16,3
+       * En raison des arrondis, les totaux sont susceptibles d’être supérieurs ou inférieurs à 100 de 0,1 point.
+
+--- page 2 ---
+
+L’intention et la certitude d’aller voter
+                            Vous personnellement, envisagez-vous d’aller voter à la
+       Question (INT) :                                    Question (CERT) : Et diriez-vous que… ?
+                            prochaine élection présidentielle qui aura lieu le 18 avril 2027 ?
+                                                           Base : Ensemble des personnes inscrites sur les listes
+       Base : Ensemble des personnes inscrites sur les listes électorales (1884) Brut Redressé électorales envisageant d'aller voter à la prochaine Brut Redressé
+                                                           élection présidentielle (N=1814)
+                                      (%)     (%)                                 (%)     (%)
+       Oui                            96,3    96,1         C’est tout à fait certain 76,9 76,9
+       Non                            3,7     3,9          C’est pratiquement certain 17,7 17,7
+       TOTAL                          100     100          Il y a de grandes chances 4,1  4,1
+                                                           Ce n’est pas certain    1,3    1,4
+       * En raison des arrondis, les totaux sont susceptibles d’être supérieurs ou inférieurs à 100 de 0,1 point TOTAL 100 100
+       Les intentions de vote à l’élection présidentielle – Hypothèse offre élargie
+       Question :           Si dimanche prochain se déroulait le premier tour de l’élection présidentielle, pour lequel des candidats suivants y aurait-il le plus de chances que vous votiez ?
+                                            En pourcentage des suffrages exprimés
+       Base : Ensemble des personnes inscrites sur les listes
+       électorales (1884, dont 1197 personnes certains d'aller voter Résultats publiés Marge d'erreur
+       ayant exprimé une intention de vote)
+                              (%)   (± X,X points)
+       Nathalie Arthaud        -       -
+       Jean-Luc Mélenchon     18      2,2
+       Fabien Roussel          2      0,8
+       Marine Tondelier       1,5     0,7
+       Raphaël Glucksmann     10      1,7
+       Gabriel Attal           3      1,0
+       Edouard Philippe        7      1,4
+       Dominique de Villepin  1,5     0,7
+       Bruno Retailleau        2      0,8
+       David Lisnard          17      2,1
+       Nicolas Dupont-Aignan  1,5     0,7
+       Marine Le Pen          31      2,6
+       Éric Zemmour            3      1,0
+       Natacha Polony          1      0,6
+       Teddy Riner            1,5     0,7
+       TOTAL                  100
+                        Ne sait pas 15,6
+                        Abstention 2,2
+                        Blanc ou nul 4,6
+
+--- page 3 ---
+
+Les intentions de vote à l’élection présidentielle – Hypothèse avec quatre candidats de la droite et du centre
+       Question :           Si dimanche prochain se déroulait le premier tour de l’élection présidentielle, pour lequel des candidats suivants y aurait-il le plus de chances que vous votiez ?
+                                            En pourcentage des suffrages exprimés
+       Base : Ensemble des personnes inscrites sur les listes
+       électorales (1884, dont 1196 personnes certains d'aller voter Résultats publiés Marge d'erreur
+       ayant exprimé une intention de vote)
+                              (%)   (± X,X points)
+       Nathalie Arthaud       0,5     0,4
+       Jean-Luc Mélenchon     18,5    2,2
+       Fabien Roussel          2      0,8
+       Raphaël Glucksmann     11      1,8
+       Gabriel Attal           3      1,0
+       Edouard Philippe        7      1,4
+       Dominique de Villepin   2      0,8
+       Bruno Retailleau        2      0,8
+       David Lisnard          18      2,2
+       Nicolas Dupont-Aignan   1      0,6
+       Marine Le Pen          32      2,6
+       Éric Zemmour            3      1,0
+       TOTAL                  100
+                        Ne sait pas 15,0
+                        Abstention 2,5
+                        Blanc ou nul 4,9
+       La sûreté du choix à l’élection présidentielle 2027
+       Question (SUR) :     Diriez-vous que vous êtes sûr(e) de votre choix ou que vous pouvez encore changer d’avis ?
+       Base : Ensemble des personnes inscrites sur les listes électorales ayant exprimé Brut Redressé
+       l’intention d’aller voter pour un candidat (N=1462)
+                                      (%)     (%)
+       Vous êtes sûr(e) de votre choix 68,4   69,6
+       Vous pouvez encore changer d’avis 31,6 30,4
+       TOTAL                          100     100
+
+--- page 4 ---
+
+Les intentions de vote à l’élection présidentielle – Hypothèse E. Philippe et D. Lisnard
+       Question :           Si dimanche prochain se déroulait le premier tour de l’élection présidentielle, pour lequel des candidats suivants y aurait-il le plus de chances que vous votiez ?
+                                            En pourcentage des suffrages exprimés
+       Base : Ensemble des personnes inscrites sur les listes
+       électorales (1884, dont 1178 personnes certains d'aller voter Résultats publiés Marge d'erreur
+       ayant exprimé une intention de vote)
+                              (%)   (± X,X points)
+       Nathalie Arthaud       0,5     0,4
+       Jean-Luc Mélenchon     18,5    2,2
+       Fabien Roussel          2      0,8
+       Raphaël Glucksmann     12      1,9
+       Edouard Philippe        9      1,6
+       Dominique de Villepin   3      1,0
+       David Lisnard          19      2,2
+       Nicolas Dupont-Aignan   1      0,6
+       Marine Le Pen          32      2,7
+       Éric Zemmour            3      1,0
+       TOTAL                  100
+                        Ne sait pas 15,7
+                        Abstention 2,4
+                        Blanc ou nul 5,5
+       Les intentions de vote à l’élection présidentielle – Hypothèse E. Philippe candidat unique de la droite et du centre
+       Question :           Si dimanche prochain se déroulait le premier tour de l’élection présidentielle, pour lequel des candidats suivants y aurait-il le plus de chances que vous votiez ?
+                                            En pourcentage des suffrages exprimés
+       Base : Ensemble des personnes inscrites sur les listes
+       électorales (1884, dont 1137 personnes certains d'aller voter Résultats publiés Marge d'erreur
+       ayant exprimé une intention de vote)
+                              (%)   (± X,X points)
+       Nathalie Arthaud        1      0,6
+       Jean-Luc Mélenchon     20      2,3
+       Fabien Roussel         3,5     1,1
+       Raphaël Glucksmann     15,5    2,1
+       Edouard Philippe       17      2,2
+       Nicolas Dupont-Aignan   3      1,0
+       Marine Le Pen          35      2,8
+       Éric Zemmour            5      1,3
+       TOTAL                  100
+                        Ne sait pas 15,8
+                        Abstention 3,4
+                        Blanc ou nul 7,1
+
+--- page 5 ---
+
+Les intentions de vote à l’élection présidentielle – Hypothèse D. Lisnard candidat unique de la droite et du centre
+       Question :           Si dimanche prochain se déroulait le premier tour de l’élection présidentielle, pour lequel des candidats suivants y aurait-il le plus de chances que vous votiez ?
+                                            En pourcentage des suffrages exprimés
+       Base : Ensemble des personnes inscrites sur les listes
+       électorales (1884, dont 1155 personnes certains d'aller voter Résultats publiés Marge d'erreur
+       ayant exprimé une intention de vote)
+                              (%)   (± X,X points)
+       Nathalie Arthaud       0,5     0,4
+       Jean-Luc Mélenchon     21      2,3
+       Fabien Roussel          3      1,0
+       Raphaël Glucksmann     15      2,1
+       David Lisnard          23      2,4
+       Nicolas Dupont-Aignan   2      0,8
+       Marine Le Pen          32      2,7
+       Éric Zemmour           3,5     1,1
+       TOTAL                  100
+                        Ne sait pas 16,0
+                        Abstention 2,9
+                        Blanc ou nul 6,9
+       Les intentions de vote au second tour de l’élection présidentielle - Hypothèse J.L. Mélenchon vs. M. Le Pen
+       Question :           Si dimanche prochain se déroulait le second tour de l'élection présidentielle, pour lequel des candidats suivants y aurait-il le plus de chances que vous votiez ?
+                                            En pourcentage des suffrages exprimés
+       Base : Ensemble des personnes inscrites sur les listes
+       électorales (1884, dont 956 personnes certains d'aller voter Résultats publiés Marge d'erreur
+       ayant exprimé une intention de vote)
+                              (%)   (± X,X points)
+       Jean-Luc Mélenchon     33      3,0
+       Marine Le Pen          67      3,0
+       TOTAL                  100
+                        Ne sait pas 9,9
+                        Abstention 5,7
+                        Blanc ou nul 21,5
+
+--- page 6 ---
+
+Les intentions de vote au second tour de l’élection présidentielle - Hypothèse R. Glucksmann vs. M. Le Pen
+       Question :           Si dimanche prochain se déroulait le second tour de l'élection présidentielle, pour lequel des candidats suivants y aurait-il le plus de chances que vous votiez ?
+                                            En pourcentage des suffrages exprimés
+       Base : Ensemble des personnes inscrites sur les listes
+       électorales (1884, dont 1099 personnes certains d'aller voter Résultats publiés Marge d'erreur
+       ayant exprimé une intention de vote)
+                              (%)   (± X,X points)
+       Raphaël Glucksmann     44      2,9
+       Marine Le Pen          56      2,9
+       TOTAL                  100
+                        Ne sait pas 9,1
+                        Abstention 4,6
+                        Blanc ou nul 13,4
+       Les intentions de vote au second tour de l’élection présidentielle - Hypothèse E. Philippe vs. M. Le Pen
+       Question :           Si dimanche prochain se déroulait le second tour de l'élection présidentielle, pour lequel des candidats suivants y aurait-il le plus de chances que vous votiez ?
+                                            En pourcentage des suffrages exprimés
+       Base : Ensemble des personnes inscrites sur les listes
+       électorales (1884, dont 982 personnes certains d'aller voter Résultats publiés Marge d'erreur
+       ayant exprimé une intention de vote)
+                              (%)   (± X,X points)
+       Edouard Philippe       43      3,0
+       Marine Le Pen          57      3,0
+       TOTAL                  100
+                        Ne sait pas 8,8
+                        Abstention 5,6
+                        Blanc ou nul 15,9
+       Les intentions de vote au second tour de l’élection présidentielle - Hypothèse D. Lisnard vs. M. Le Pen
+       Question :           Si dimanche prochain se déroulait le second tour de l'élection présidentielle, pour lequel des candidats suivants y aurait-il le plus de chances que vous votiez ?
+                                            En pourcentage des suffrages exprimés
+       Base : Ensemble des personnes inscrites sur les listes
+       électorales (1884, dont 982 personnes certains d'aller voter Résultats publiés Marge d'erreur
+       ayant exprimé une intention de vote)
+                              (%)   (± X,X points)
+       David Lisnard          50      3,1
+       Marine Le Pen          50      3,1
+       TOTAL                  100
+                        Ne sait pas 11,1
+                        Abstention 6,5
+                        Blanc ou nul 17,4
