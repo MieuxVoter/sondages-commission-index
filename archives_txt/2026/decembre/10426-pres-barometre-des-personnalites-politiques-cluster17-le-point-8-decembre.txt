@@ -1,0 +1,960 @@
+# notice commission des sondages
+# source_pdf: archives/2026/decembre/10426-pres-barometre-des-personnalites-politiques-cluster17-le-point-8-decembre.pdf
+# extraction: pdfplumber (layout=True)
+
+--- page 1 ---
+
+BAROMÈTRE                          DES
+
+     PERSONNALITÉS                                POLITIQUES
+
+     ET      QUESTIONS                       D’ACTUALITÉ
+
+     Décembre    2026                                                                         Échantillon  : 1 884 personnes
+
+--- page 2 ---
+
+MÉTHODOLOGIE
+
+         Étude Cluster17 réalisée pour Le Point auprès d’un échantillon de 1 884 personnes représentatives de la population
+         française âgée de 18 ans et plus.
+
+         L’échantillon est réalisé selon la méthode des quotas, au regard des critères de sexe, d’âge, de catégorie
+
+         socioprofessionnelle, de taille de commune et de région de résidence. L’enquête a fait l’objet d’un redressement
+         sociodémographique   (données  INSEE)  et d’un redressement politique sur la base de la reconstitution des votes
+         suivants : premier tour de l’élection présidentielle de 2022 et élections européennes de 2024.
+
+         Les interviews ont été réalisées par questionnaire auto-administré en ligne, du 30 novembre au 2 décembre 2026.
+
+         Les trois modules publiés reposent sur le même  échantillon. Les résultats des questions sont calculés sur les
+
+         réponses  valides à chaque item ; les résultats redressés utilisent le poids final de la base.
+
+         La notice de cette enquête est consultable sur le site de la Commission des sondages.
+
+--- page 3 ---
+
+MÉTHODOLOGIE
+
+         Aucune   reprise de ce sondage  ne  peut être faite sans précision de la mention  relative aux marges  d’erreur.
+         En cas de  reprise de ce sondage,  merci  de mentionner  le nom  de Cluster17.
+
+                                                   MARGES         D’ERREUR
+
+         Pour un pourcentage
+                               5%      10%      20%      30%      40%     50%      60%      70%      80%      90%     95%
+                 de
+
+           1 884 personnes     1,0      1,4      1,8     2,1      2,2      2,3      2,2     2,1      1,8      1,4      1,0
+
+--- page 4 ---
+
+QUESTIONNAIRE
+
+                                                                         © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 5 ---
+
+QUESTIONNAIRE
+
+        Concernant    les personnalités  politiques  suivantes,  pouvez-vous    nous  dire pour  chacune   d'entre elles si
+        vous  la soutenez,  si vous l'appréciez,  si vous ne  l'appréciez pas, si vous  ne la connaissez   pas ou  si vous
+
+        n'avez  pas  d'avis sur elle ?
+
+          • Marine Le Pen                         • Sébastien Lecornu                     • Rachida Dati
+          • Jean-Luc Mélenchon                    • Michel Barnier                        • Bruno Retailleau
+          • Jordan Bardella                       • François Bayrou                       • Manuel Bompard
+
+          • Emmanuel Macron                       • Fabien Roussel                        • Sandrine Rousseau
+          • Yaël Braun-Pivet                      • François Hollande                     • Laurent Wauquiez
+          • Dominique de Villepin                 • Xavier Bertrand                       • Bernard Cazeneuve
+          • François Ruffin                       • Raphaël Glucksmann                    • Yannick Jadot
+
+          • Édouard Philippe                      • François-Xavier Bellamy               • Olivier Faure
+          • Christian Estrosi                     • David Lisnard                         • Carole Delga
+          • Marion Maréchal                       • Valérie Pécresse                      • Éric Ciotti
+
+          • Éric Zemmour                          • Clémentine Autain                     • Jean-Philippe Tanguy
+          • Gabriel Attal                         • Gérald Darmanin
+          • Marine Tondelier                      • Sarah Knafo
+
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 6 ---
+
+QUESTIONNAIRE
+
+        Sur  une  échelle  de 0 à 10, comment     jugez-vous    l’action du Président   de  la République,   Emmanuel
+        Macron    ? 0 signifie que  vous   la rejetez complètement,     10 que  vous  l’approuvez    complètement
+
+        Sur  une  échelle  de 0 à 10, comment     jugez-vous    l’action du Premier    Ministre,  Sébastien   Lecornu   ? 0
+        signifie  que  vous  la rejetez complètement,     10  que vous   l’approuvez   complètement
+
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 7 ---
+
+QUESTIONNAIRE
+
+        Ces  derniers  jours,  Le Monde    et Mediapart    ont publié  de nouveaux     éléments   concernant    les
+
+        messages    à caractère   antisémite   et complotiste   attribués   à Jordan   Bardella  en  2013. Avez-vous
+        entendu   parler  de  ces nouvelles   révélations   ?
+
+          • Oui, et vous voyez précisément de quoi il s’agit
+          • Oui, mais vous n’en connaissez que les grandes lignes
+
+          • Oui, mais vous en avez seulement entendu  parler vaguement
+          • Non, vous n’en avez pas entendu parler
+
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 8 ---
+
+QUESTIONNAIRE
+
+        Fin septembre, Mediapart  a publié des messages privés à caractère antisémite et complotiste attribués à Jordan
+        Bardella et datant de 2013, alors qu’il avait 17 et 18 ans. Le 26 novembre, Le Monde a publié une nouvelle enquête après
+
+        avoir rencontré son interlocuteur de l’époque et obtenu l’intégralité de leur conversation, dont l’extraction a été
+        certifiée par un huissier. Le journal présente 19 éléments concordants qui, selon lui, établissent que Jordan Bardella
+        est bien l’auteur de ces messages. Mediapart a également publié de nouveaux  messages. Jordan  Bardella continue de
+
+        nier être l’auteur de ces propos et dénonce un acharnement médiatique visant à lui nuire politiquement.
+        Au regard de ces éléments, laquelle de ces deux versions vous paraît aujourd’hui la plus crédible ?
+
+          • La version présentée par Le Monde et Mediapart vous paraît nettement plus crédible
+          • La version présentée par Le Monde et Mediapart vous paraît plutôt plus crédible
+          • La version présentée par Jordan Bardella vous paraît plutôt plus crédible
+
+          • La version présentée par Jordan Bardella vous paraît nettement plus crédible
+          • Ni l’une ni l’autre ne vous paraît crédible
+          • Vous n’avez pas suffisamment d’éléments pour vous prononcer
+
+          • Sans opinion
+
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 9 ---
+
+QUESTIONNAIRE
+
+        Si Jordan   Bardella  était bien  l’auteur  de ces  messages,   lequel  des  deux  éléments    suivants   vous
+
+        semblerait   le plus  grave  ?
+
+          • Le fait d’avoir tenu des propos antisémites et complotistes lorsqu’il était plus jeune
+
+          • Le fait de nier aujourd’hui avoir tenu ces propos
+          • Les deux vous sembleraient aussi graves l’un que l’autre
+
+          • Aucun des deux  ne vous semblerait particulièrement grave
+          • Sans opinion
+
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 10 ---
+
+QUESTIONNAIRE
+
+        Cette  affaire et la manière   dont  Jordan   Bardella   y a réagi ont-elles  modifié   la confiance   que  vous
+
+        accordez   à sa  parole  ?
+
+          • Vous lui faites beaucoup plus confiance qu’auparavant
+
+          • Vous lui faites un peu plus confiance qu’auparavant
+          • Cela n’a pas changé la confiance que vous accordez à sa parole
+
+          • Vous lui faites un peu moins confiance qu’auparavant
+          • Vous lui faites beaucoup moins confiance qu’auparavant
+
+          • Sans opinion
+
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 11 ---
+
+QUESTIONNAIRE
+
+        Si le Rassemblement      national   accédait  au  pouvoir,  considérez-vous     que  cette  affaire serait
+
+        suffisamment     grave   pour  que  Jordan   Bardella  ne  soit pas nommé     Premier   ministre   ?
+
+          • Oui, tout à fait
+
+          • Oui, plutôt
+          • Non, plutôt pas
+
+          • Non, pas du tout
+          • Sans opinion
+
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 12 ---
+
+QUESTIONNAIRE
+
+        De  manière   générale,   diriez-vous   qu’aujourd’hui   le Rassemblement       national  est un  parti
+
+        politique…
+
+          • Qui véhicule des idées racistes
+
+          • Qui véhicule des idées antisémites
+
+          • Qui s’est éloigné des idées antisémites qui ont pu être associées  au Front national par le passé
+
+        Modalités  de réponse  :
+
+          • Tout à fait d’accord
+          • Plutôt d’accord
+
+          • Plutôt pas d’accord
+          • Pas du tout d’accord
+          • Sans opinion
+
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 13 ---
+
+QUESTIONNAIRE
+
+        Pour  chacune    des  personnalités   suivantes,   diriez-vous   qu’elle  a les qualités  nécessaires   pour  être
+
+        président   de la République    ?
+
+          • Raphaël  Glucksmann
+
+          • François Hollande
+
+        Modalités  de réponse  :
+
+          • Oui, tout à fait
+          • Oui, plutôt
+
+          • Non, plutôt pas
+          • Non, pas du tout
+          • Sans opinion
+
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 14 ---
+
+QUESTIONNAIRE
+
+        Pour  chacune    des  personnalités   suivantes,   pourriez-vous     envisager   de voter  pour  elle au premier
+
+        tour  de l’élection présidentielle   de  2027  si elle était candidate  ?
+
+          • Raphaël  Glucksmann
+
+          • François Hollande
+
+        Modalités  de réponse  :
+
+          • Oui, tout à fait
+          • Oui, plutôt
+
+          • Non, plutôt pas
+          • Non, pas du tout
+          • Sans opinion
+
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 15 ---
+
+QUESTIONNAIRE
+
+        Selon  vous,  laquelle  de  ces deux   personnalités   serait  la plus à même    de rassembler    largement    les
+
+        Français,   au-delà  de  son propre   camp   politique,  lors de l’élection présidentielle   de  2027  ?
+
+          • Raphaël Glucksmann
+          • François Hollande
+
+          • Les deux autant l’un que l’autre
+          • Ni l’un ni l’autre
+          • Sans opinion
+
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 16 ---
+
+REDRESSEMENT
+
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 17 ---
+
+REDRESSEMENT                  SOCIOLOGIQUE
+
+                         Sexe                     Brut    Redressé                   Région                Brut   Redressé
+
+                                                                               Auvergne Rhône Alpes        11,7%   12,2%
+                        Hommes                    49,9%    46,9%
+                                                                              Bourgogne Franche Comté      3,9%     4,1%
+                        Femmes                    50,1%    53,1%
+                                                                                    Bretagne               6,1%     5,2%
+                          Age                     Brut    Redressé
+                                                                                 Centre Val de Loire       4,8%     4,3%
+                        18-24 ans                 8,5%     9,4%
+                                                                                     Corse                 0,5%     0,3%
+                        25-34 ans                 8,9%     13,7%
+                                                                                    Grand-Est              6,5%     8,1%
+                        35-49 ans                 21,5%    24,2%                    Outre-mer              0,8%     1,1%
+                        50-64 ans                 26,9%    24,1%                 Hauts-de-France           6,1%     9,2%
+                                                                                   Ile de France           20,9%   17,9%
+                      65 ans et plus              34,2%    28,6%
+                                                                                   Normandie               4,9%     4,9%
+            Catégorie socio-professionnelle de l’individu Brut Redressé
+                                                                                 Nouvelle Aquitaine        9,4%     9,3%
+                       Agriculteurs               0,5%     0,6%
+                                                                                    Occitanie              11,0%    9,3%
+        Artisans, commerçants, chefs d’entreprise et professions
+                                                  4,2%     4,5%                   Pays de la Loire         5,5%     6,0%
+                      indépendantes
+                                                                              Provence Alpes Côte d'Azur   7,9%     8,1%
+           Cadres et professions intellectuelles supérieures 9,3% 10,8%
+                                                                                Taille de commune          Brut   Redressé
+                  Professions intermédiaires      14,5%    15,5%
+                                                                                  Inf à 3000 hab           25,1%   29,1%
+                        Employés                  18,9%    16,8%
+                                                                                 3000-10000 hab            20,6%   20,1%
+                        Ouvriers                  8,3%     11,4%
+                                                                                 10000-30000 hab           14,2%   17,5%
+                        Retraités                 34,9%    28,6%
+                                                                                 30000-100000 hab          14,8%   17,4%
+                      Autres Inactifs             9,4%     11,8%                Plus de 100000 hab         25,3%   15,9%
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 18 ---
+
+REDRESSEMENT                  POLITIQUE
+
+                                       1er tour de la présidentielle 2022        Brut       Redressé
+                                                Anne Hidalgo                     2,3%         1,8%
+
+                                             Emmanuel Macron                    25,7%        27,8%
+
+                                               Eric Zemmour                      7,7%         7,1%
+                                               Fabien Roussel                    4,9%         2,2%
+
+                                               Jean Lassalle                     2,8%         3,1%
+
+                                             Jean-Luc Mélenchon                 21,8%        22,0%
+                                               Marine Le Pen                    20,0%        23,2%
+
+                                              Nathalie Arthaud                   1,1%         0,6%
+
+                                            Nicolas Dupont Aignan                1,6%         2,2%
+                                               Philippe Poutou                   0,8%         0,8%
+
+                                              Valérie Pécresse                   6,3%         4,8%
+
+                                               Yannick Jadot                     5,0%         4,4%
+
+                                                                                  %          Effectif
+                                            Abstention, Blanc, nuls              9,4%         178
+
+                                                   NSP                           0,4%          8
+
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 19 ---
+
+REDRESSEMENT                  POLITIQUE
+
+                                           Elections européennes de 2024                                Brut       Redressé
+
+                                              Autre (veuillez préciser)                                 3,5%        5,8%
+
+                    Une liste « Lutte ouvrière le camp des travailleurs » de Lutte Ouvrière conduite par Nathalie Arthaud 0,2% 0,7%
+                   Une liste « La France insoumise -Union populaire » de la France Insoumise conduite par Manon Aubry 16,4% 10,0%
+
+         Une liste « Gauche unie pour le monde du travail soutenue par Fabien Roussel» du Parti Communiste Français, du MRC, de la Gauche
+                                                                                                        2,2%        2,4%
+                       Républicaine et Socialiste et du Mouvement l'Engagement conduite par Léon Deffontaines
+                  Une liste « Europe Écologie » des Ecologistes (ex-Europe Ecologie Les Verts) conduite par Marie Toussaint 4,7% 5,5%
+                               Une liste « Ecologie au centre » conduite par Jean-Marc Governatori      0,5%        1,3%
+
+                   Une liste « Réveiller l'Europe » du Parti Socialiste et de Place Publique conduite par Raphaël Glucksmann 14,7% 13,8%
+                  Une liste « Besoin d’Europe » de Renaissance, du Modem, de l'UDI et d’Horizons, conduite par Valérie Hayer 16,4% 14,5%
+
+                     Une liste "Les animaux comptent, votre voix aussi » du Parti animaliste conduite par Hélène Thouy 2,0% 2,0%
+
+           Une liste « La droite pour faire entendre la voix de la France en Europe » des Républicains conduite par François-Xavier Bellamy 8,3% 7,2%
+                        Une liste "La France revient !" du Rassemblement National conduite par Jordan Bardella 25,2% 31,3%
+
+            Une liste "La France fière" de Reconquête, Mouvement Conservateur et du Parti de la France conduite par Marion Maréchal 5,9% 5,5%
+
+                                                                                                         %         Effectif
+
+                                              Abstention, Blanc, nuls                                  12,2%         230
+                                                    NSP                                                 0,8%         15
+
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 20 ---
+
+RÉSULTATS
+
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 21 ---
+
+RÉSULTATS
+
+        Concernant    les personnalités  politiques  suivantes,  pouvez-vous    nous  dire pour  chacune   d'entre elles si
+        vous  la soutenez,  si vous l'appréciez,  si vous ne  l'appréciez pas, si vous  ne la connaissez   pas ou  si vous
+        n'avez  pas d'avis  sur elle ?
+
+                                    BRUT                              REDRESSÉ                             PUBLIÉ
+                                              Vous n’avez pas                     Vous n’avez pas                     Vous n’avez pas
+                      Vous la  Vous     Vous ne d’avis sur elle / Vous la Vous Vous ne d’avis sur elle / Vous la Vous Vous ne d’avis sur elle /
+         Personnalité
+                     soutenez l’appréciez l’appréciez pas Vous ne la soutenez l’appréciez l’appréciez pas Vous ne la soutenez l’appréciez l’appréciez pas Vous ne la
+                                               connaissez pas                      connaissez pas                     connaissez pas
+        Marine Le Pen 19,7%    14,4%    55,1%    10,8%    19,6%    14,6%    54,4%    11,4%    20%      15%      54%      11%
+      Jean-Luc Mélenchon 21,1% 5,5%     56,8%    16,6%    20,6%    5,7%     57,0%    16,7%    21%       6%      57%      16%
+        Jordan Bardella 17,9%  13,9%    58,3%    9,9%     17,9%    14,0%    57,9%    10,2%    18%      14%      58%      10%
+       Emmanuel Macron 5,3%    9,2%     72,2%    13,3%    5,1%     8,8%     72,8%    13,3%     5%       9%      73%      13%
+        Yaël Braun-Pivet 3,3%  13,8%    55,1%    27,8%    3,2%     13,2%    55,5%    28,1%     3%      13%      56%      28%
+      Dominique de Villepin 4,6% 21,2%  46,9%    27,3%    4,7%     20,8%    47,2%    27,3%     5%      21%      47%      27%
+        François Ruffin 4,5%   18,7%    38,4%    38,4%    4,5%     18,4%    38,8%    38,3%     4%      18%      39%      39%
+        Édouard Philippe 6,4%  14,3%    60,2%    19,1%    6,1%     14,3%    60,6%    19,0%     6%      14%      61%      19%
+        Christian Estrosi 1,4% 9,2%     60,5%    28,9%    1,4%     9,2%     60,7%    28,7%     1%       9%      61%      29%
+        Marion Maréchal 10,8%  13,8%    58,6%    16,8%    10,7%    13,8%    58,3%    17,2%    11%      14%      58%      17%
+        Éric Zemmour  8,7%     9,0%     63,8%    18,5%    8,5%     9,1%     63,7%    18,7%     9%       9%      64%      18%
+         Gabriel Attal 5,4%    11,7%    59,7%    23,2%    5,2%     11,4%    60,2%    23,2%     5%      11%      60%      24%
+        Marine Tondelier 3,1%  14,1%    62,8%    20,0%    3,0%     13,6%    63,2%    20,2%     3%      14%      63%      20%
+       Sébastien Lecornu 7,5%  18,6%    47,4%    26,5%    7,2%     18,4%    47,6%    26,8%     7%      18%      48%      27%
+        Michel Barnier 3,5%    17,2%    45,9%    33,4%    3,5%     16,9%    46,4%    33,2%     3%      17%      46%      34%
+        François Bayrou 2,2%   11,3%    60,3%    26,2%    2,1%     11,0%    60,6%    26,3%     2%      11%      61%      26%
+        Fabien Roussel 2,1%    16,5%    41,0%    40,4%    1,9%     16,2%    41,2%    40,7%     2%      16%      41%      41%
+       François Hollande 3,6%  12,1%    58,8%    25,5%    3,5%     11,7%    59,3%    25,5%     3%      12%      59%      26%
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 22 ---
+
+RÉSULTATS
+
+        Concernant    les personnalités  politiques  suivantes,  pouvez-vous    nous  dire pour  chacune   d'entre elles si
+        vous  la soutenez,  si vous l'appréciez,  si vous ne  l'appréciez pas, si vous  ne la connaissez   pas ou  si vous
+        n'avez  pas d'avis  sur elle ?
+
+                                    BRUT                              REDRESSÉ                             PUBLIÉ
+                                              Vous n’avez pas                     Vous n’avez pas                     Vous n’avez pas
+                      Vous la  Vous     Vous ne d’avis sur elle / Vous la Vous Vous ne d’avis sur elle / Vous la Vous Vous ne d’avis sur elle /
+         Personnalité
+                     soutenez l’appréciez l’appréciez pas Vous ne la soutenez l’appréciez l’appréciez pas Vous ne la soutenez l’appréciez l’appréciez pas Vous ne la
+                                               connaissez pas                      connaissez pas                     connaissez pas
+        Xavier Bertrand 1,9%   15,1%    51,8%    31,2%    1,8%     15,0%    52,1%    31,1%     2%      15%      52%      31%
+      Raphaël Glucksmann 8,6%  14,5%    49,5%    27,4%    8,1%     14,0%    49,9%    28,0%     8%      14%      50%      28%
+        François-Xavier
+                      5,9%     18,1%    42,7%    33,3%    5,6%     17,6%    42,5%    34,3%     6%      18%      42%      34%
+          Bellamy
+         David Lisnard 16,6%   12,3%    44,7%    26,4%    16,3%    12,2%    44,4%    27,1%    16%      12%      44%      28%
+        Valérie Pécresse 4,0%  14,3%    55,4%    26,3%    3,8%     13,9%    55,9%    26,4%     4%      14%      56%      26%
+       Clémentine Autain 2,8%  14,0%    53,9%    29,3%    2,6%     13,7%    53,7%    30,0%     3%      14%      54%      29%
+        Gérald Darmanin 3,3%   16,9%    56,3%    23,5%    3,1%     16,7%    56,4%    23,8%     3%      17%      56%      24%
+         Sarah Knafo  15,7%    10,3%    51,6%    22,4%    15,6%    10,3%    51,2%    22,9%    16%      10%      51%      23%
+         Rachida Dati 2,0%     13,2%    64,3%    20,5%    1,9%     12,9%    64,7%    20,5%     2%      13%      65%      20%
+        Bruno Retailleau 6,8%  17,9%    52,1%    23,2%    6,3%     17,6%    52,3%    23,8%     6%      18%      52%      24%
+        Manuel Bompard 14,2%   7,0%     51,6%    27,2%    13,8%    6,9%     51,6%    27,7%    14%       7%      52%      27%
+       Sandrine Rousseau 6,1%  11,2%    68,7%    14,0%    5,8%     10,9%    68,9%    14,4%     6%      11%      69%      14%
+       Laurent Wauquiez 1,4%   9,3%     65,5%    23,8%    1,3%     9,2%     65,3%    24,2%     1%       9%      65%      25%
+       Bernard Cazeneuve 4,1%  16,6%    41,6%    37,7%    3,9%     16,0%    41,7%    38,4%     4%      16%      42%      38%
+        Yannick Jadot 2,9%     12,5%    48,5%    36,1%    2,8%     12,0%    48,7%    36,5%     3%      12%      49%      36%
+         Olivier Faure 1,2%    11,4%    56,4%    31,0%    1,2%     10,9%    56,4%    31,5%     1%      11%      56%      32%
+         Carole Delga 2,6%     12,8%    36,1%    48,5%    2,4%     12,3%    36,0%    49,3%     2%      12%      36%      50%
+          Éric Ciotti 10,1%    12,8%    59,0%    18,1%    9,9%     12,8%    58,7%    18,6%    10%      13%      59%      18%
+      Jean-Philippe Tanguy 11,8% 12,0%  49,2%    27,0%    11,7%    12,0%    48,4%    27,9%    12%      12%      48%      28%
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 23 ---
+
+RÉSULTATS
+
+        Sur  une échelle  de 0 à 10, comment    jugez-vous   l’action du Président  de la République,   Emmanuel
+
+        Macron    ? 0 signifie que vous  la rejetez complètement,    10 que vous  l’approuvez   complètement
+
+                                                        Note moyenne  sur 10
+
+                                        Brut                  Redressé                  Publié
+
+                                         2,1                     2,1                     2,1
+
+        Sur  une échelle  de 0 à 10, comment    jugez-vous   l’action du Premier  Ministre,  Sébastien   Lecornu  ? 0
+
+        signifie que  vous  la rejetez complètement,    10 que vous  l’approuvez   complètement
+
+                                                        Note moyenne  sur 10
+
+                                        Brut                  Redressé                  Publié
+
+                                         2,9                     2,9                     2,9
+
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 24 ---
+
+RÉSULTATS
+
+        Ces  derniers  jours, Le  Monde    et Mediapart   ont  publié  de nouveaux     éléments   concernant    les
+
+        messages    à caractère   antisémite   et complotiste   attribués   à Jordan   Bardella  en 2013.  Avez-vous
+        entendu   parler  de ces  nouvelles   révélations   ?
+
+                                                                BRUT
+
+        Oui, et vous voyez précisément de Oui, mais vous n’en connaissez Oui, mais vous en avez seulement Non, vous n’en avez pas entendu
+                                                                                                                Oui
+               quoi il s’agit      que les grandes lignes entendu parler vaguement      parler
+                 73,7%                   18,0%                   6,2%                   2,1%                   97,9%
+
+                                                              REDRESSÉ
+
+        Oui, et vous voyez précisément de Oui, mais vous n’en connaissez Oui, mais vous en avez seulement Non, vous n’en avez pas entendu
+                                                                                                                Oui
+               quoi il s’agit      que les grandes lignes entendu parler vaguement      parler
+                 72,7%                   18,3%                   6,7%                   2,3%                   97,7%
+
+                                                               PUBLIÉ
+
+        Oui, et vous voyez précisément de Oui, mais vous n’en connaissez Oui, mais vous en avez seulement Non, vous n’en avez pas entendu
+                                                                                                                Oui
+               quoi il s’agit      que les grandes lignes entendu parler vaguement      parler
+                  73%                    18%                     7%                      2%                     98%
+
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 25 ---
+
+RÉSULTATS
+
+        Fin septembre, Mediapart a publié des messages privés à caractère antisémite et complotiste attribués à Jordan Bardella et
+        datant de 2013, alors qu’il avait 17 et 18 ans. Le 26 novembre, Le Monde a publié une nouvelle enquête après avoir rencontré son
+        interlocuteur de l’époque et obtenu l’intégralité de leur conversation, dont l’extraction a été certifiée par un huissier. Le journal
+
+        présente 19 éléments concordants qui, selon lui, établissent que Jordan Bardella est bien l’auteur de ces messages. Mediapart a
+        également publié de nouveaux messages. Jordan Bardella continue de nier être l’auteur de ces propos et dénonce un
+        acharnement  médiatique visant à lui nuire politiquement.
+
+        Au regard de ces éléments, laquelle de ces deux versions vous paraît aujourd’hui la plus crédible ?
+
+                                           Modalités                                      Brut        Redressé      Publié
+
+                    La version présentée par Le Monde et Mediapart vous paraît nettement plus crédible 46,0% 45,5%   45%
+
+                     La version présentée par Le Monde et Mediapart vous paraît plutôt plus crédible 14,7% 14,9%     15%
+                       La version présentée par Jordan Bardella vous paraît plutôt plus crédible 6,1%   6,1%         6%
+
+                      La version présentée par Jordan Bardella vous paraît nettement plus crédible 11,4% 11,3%       11%
+
+                                  Ni l’une ni l’autre ne vous paraît crédible             8,7%          8,8%         9%
+                          Vous n’avez pas suffisamment d’éléments pour vous prononcer     9,6%          9,7%         10%
+
+                                          Sans opinion                                    3,5%          3,7%         4%
+
+                                     Version Le Monde / Mediapart                         60,7%        60,4%         60%
+
+                                       Version Jordan Bardella                            17,5%        17,4%         17%
+
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 26 ---
+
+RÉSULTATS
+
+        Si Jordan   Bardella  était bien  l’auteur  de ces  messages,   lequel  des  deux  éléments    suivants   vous
+
+        semblerait   le plus  grave  ?
+
+                                           Modalités                                      Brut        Redressé      Publié
+
+                Le fait d’avoir tenu des propos antisémites et complotistes lorsqu’il était plus jeune 5,0% 5,0%     5%
+
+                             Le fait de nier aujourd’hui avoir tenu ces propos            31,1%        31,3%         31%
+
+                          Les deux vous sembleraient aussi graves l’un que l’autre        35,7%        35,2%         35%
+
+                         Aucun des deux ne vous semblerait particulièrement grave         22,7%        22,7%         23%
+
+                                          Sans opinion                                    5,5%         5,8%          6%
+
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 27 ---
+
+RÉSULTATS
+
+        Cette  affaire et la manière   dont  Jordan   Bardella   y a réagi ont-elles  modifié   la confiance   que  vous
+
+        accordez   à sa  parole  ?
+
+                                                                BRUT
+          Vous lui faites                                            Vous lui faites
+                       Vous lui faites un peu Cela n’a pas changé Vous lui faites un peu
+          beaucoup plus                                             beaucoup moins
+                         plus confiance la confiance que vous moins confiance       Sans opinion  Plus confiance Moins confiance
+            confiance                                                 confiance
+                         qu’auparavant accordez à sa parole qu’auparavant
+          qu’auparavant                                              qu’auparavant
+             5,0%           0,9%          47,2%          5,4%           25,1%         16,4%          5,9%           30,5%
+                                                              REDRESSÉ
+          Vous lui faites                                            Vous lui faites
+                       Vous lui faites un peu Cela n’a pas changé Vous lui faites un peu
+          beaucoup plus                                             beaucoup moins
+                         plus confiance la confiance que vous moins confiance       Sans opinion  Plus confiance Moins confiance
+            confiance                                                 confiance
+                         qu’auparavant accordez à sa parole qu’auparavant
+          qu’auparavant                                              qu’auparavant
+             5,1%           1,0%          47,2%          5,5%           24,7%         16,5%          6,1%           30,2%
+                                                               PUBLIÉ
+          Vous lui faites                                            Vous lui faites
+                       Vous lui faites un peu Cela n’a pas changé Vous lui faites un peu
+          beaucoup plus                                             beaucoup moins
+                         plus confiance la confiance que vous moins confiance       Sans opinion  Plus confiance Moins confiance
+            confiance                                                 confiance
+                         qu’auparavant accordez à sa parole qu’auparavant
+          qu’auparavant                                              qu’auparavant
+              5%             1%            47%            5%            25%            17%            6%            30%
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 28 ---
+
+RÉSULTATS
+
+        Si le Rassemblement      national   accédait  au  pouvoir,  considérez-vous     que  cette affaire  serait
+
+        suffisamment     grave   pour  que  Jordan   Bardella  ne  soit pas nommé     Premier   ministre   ?
+
+                                                                BRUT
+
+           Oui, tout à fait  Oui, plutôt    Non, plutôt pas Non, pas du tout  Sans opinion         Oui             Non
+
+              45,1%            11,7%           10,6%            24,2%            8,4%             56,8%           34,8%
+
+                                                              REDRESSÉ
+
+           Oui, tout à fait  Oui, plutôt    Non, plutôt pas Non, pas du tout  Sans opinion         Oui             Non
+
+              44,5%            11,8%           10,6%            24,4%            8,7%             56,3%           35,0%
+
+                                                               PUBLIÉ
+           Oui, tout à fait  Oui, plutôt    Non, plutôt pas Non, pas du tout  Sans opinion         Oui             Non
+
+              44%              12%              11%              24%              9%              56%              35%
+
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 29 ---
+
+RÉSULTATS
+
+        De  manière   générale,   diriez-vous   qu’aujourd’hui   le Rassemblement       national  est un  parti
+
+        politique…
+
+        Qui véhicule des idées racistes
+
+                                                                BRUT
+
+         Tout à fait d’accord Plutôt d’accord Plutôt pas d’accord Pas du tout d’accord Sans opinion D’accord    Pas d’accord
+
+              44,8%            15,4%           11,5%            26,1%            2,2%             60,2%           37,6%
+
+                                                              REDRESSÉ
+
+         Tout à fait d’accord Plutôt d’accord Plutôt pas d’accord Pas du tout d’accord Sans opinion D’accord    Pas d’accord
+
+              44,3%            15,4%           11,7%            26,3%            2,3%             59,7%           38,0%
+
+                                                               PUBLIÉ
+
+         Tout à fait d’accord Plutôt d’accord Plutôt pas d’accord Pas du tout d’accord Sans opinion D’accord    Pas d’accord
+
+              44%              16%              12%              26%              2%              60%              38%
+
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 30 ---
+
+RÉSULTATS
+
+        De  manière   générale,   diriez-vous   qu’aujourd’hui   le Rassemblement       national  est un  parti
+
+        politique…
+
+        Qui véhicule des idées antisémites
+
+                                                                BRUT
+
+         Tout à fait d’accord Plutôt d’accord Plutôt pas d’accord Pas du tout d’accord Sans opinion D’accord    Pas d’accord
+
+              33,2%            19,7%           12,3%            31,7%            3,1%             52,9%           44,0%
+
+                                                              REDRESSÉ
+
+         Tout à fait d’accord Plutôt d’accord Plutôt pas d’accord Pas du tout d’accord Sans opinion D’accord    Pas d’accord
+
+              32,6%            19,7%           12,7%            31,8%            3,2%             52,3%           44,5%
+
+                                                               PUBLIÉ
+
+         Tout à fait d’accord Plutôt d’accord Plutôt pas d’accord Pas du tout d’accord Sans opinion D’accord    Pas d’accord
+
+              32%              20%              13%              32%              3%              52%              45%
+
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 31 ---
+
+RÉSULTATS
+
+        De  manière   générale,   diriez-vous   qu’aujourd’hui   le Rassemblement       national  est un  parti
+
+        politique…
+
+        Qui s’est éloigné des idées antisémites qui ont pu être associées au Front national par le passé
+
+                                                                BRUT
+         Tout à fait d’accord Plutôt d’accord Plutôt pas d’accord Pas du tout d’accord Sans opinion D’accord    Pas d’accord
+
+              24,6%            19,1%           11,2%            40,3%            4,8%             43,7%           51,5%
+
+                                                              REDRESSÉ
+
+         Tout à fait d’accord Plutôt d’accord Plutôt pas d’accord Pas du tout d’accord Sans opinion D’accord    Pas d’accord
+
+              24,6%            19,3%           11,3%            39,6%            5,2%             43,9%           50,9%
+
+                                                               PUBLIÉ
+
+         Tout à fait d’accord Plutôt d’accord Plutôt pas d’accord Pas du tout d’accord Sans opinion D’accord    Pas d’accord
+
+              25%              19%              11%              40%              5%              44%              51%
+
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 32 ---
+
+RÉSULTATS
+
+        Pour  chacune    des  personnalités   suivantes,   diriez-vous   qu’elle  a les qualités  nécessaires   pour  être
+
+        président   de la République    ?
+
+        Raphaël  Glucksmann
+
+                                                                BRUT
+
+           Oui, tout à fait  Oui, plutôt    Non, plutôt pas Non, pas du tout  Sans opinion         Oui             Non
+
+              6,2%             15,8%           22,4%            53,8%            1,8%             22,0%           76,2%
+
+                                                              REDRESSÉ
+
+           Oui, tout à fait  Oui, plutôt    Non, plutôt pas Non, pas du tout  Sans opinion         Oui             Non
+
+              5,9%             15,4%           22,4%            54,5%            1,8%             21,3%           76,9%
+
+                                                               PUBLIÉ
+
+           Oui, tout à fait  Oui, plutôt    Non, plutôt pas Non, pas du tout  Sans opinion         Oui             Non
+
+               6%              15%              22%              55%              2%              21%              77%
+
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 33 ---
+
+RÉSULTATS
+
+        Pour  chacune    des  personnalités   suivantes,   diriez-vous   qu’elle  a les qualités  nécessaires   pour  être
+
+        président   de la République    ?
+
+        François Hollande
+
+                                                                BRUT
+
+           Oui, tout à fait  Oui, plutôt    Non, plutôt pas Non, pas du tout  Sans opinion         Oui             Non
+
+              12,9%            17,2%           22,7%            44,8%            2,4%             30,1%           67,5%
+
+                                                              REDRESSÉ
+
+           Oui, tout à fait  Oui, plutôt    Non, plutôt pas Non, pas du tout  Sans opinion         Oui             Non
+
+              12,3%            17,1%           22,7%            45,4%            2,5%             29,4%           68,1%
+
+                                                               PUBLIÉ
+
+           Oui, tout à fait  Oui, plutôt    Non, plutôt pas Non, pas du tout  Sans opinion         Oui             Non
+
+              12%              17%              23%              45%              3%              29%              68%
+
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 34 ---
+
+RÉSULTATS
+
+        Pour  chacune    des  personnalités   suivantes,   pourriez-vous    envisager    de voter  pour  elle au premier
+
+        tour  de l’élection présidentielle   de 2027   si elle était candidate  ?
+
+        Raphaël  Glucksmann
+
+                                                                BRUT
+
+           Oui, tout à fait  Oui, plutôt    Non, plutôt pas Non, pas du tout  Sans opinion         Oui             Non
+
+              11,5%            9,2%            18,8%            59,8%            0,7%             20,7%           78,6%
+
+                                                              REDRESSÉ
+
+           Oui, tout à fait  Oui, plutôt    Non, plutôt pas Non, pas du tout  Sans opinion         Oui             Non
+
+              11,0%            8,8%            18,9%            60,5%            0,8%             19,8%           79,4%
+
+                                                               PUBLIÉ
+
+           Oui, tout à fait  Oui, plutôt    Non, plutôt pas Non, pas du tout  Sans opinion         Oui             Non
+
+              11%               9%              19%              60%              1%              20%              79%
+
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 35 ---
+
+RÉSULTATS
+
+        Pour  chacune    des  personnalités   suivantes,   pourriez-vous    envisager    de voter  pour  elle au premier
+
+        tour  de l’élection présidentielle   de 2027   si elle était candidate  ?
+
+        François Hollande
+
+                                                                BRUT
+
+           Oui, tout à fait  Oui, plutôt    Non, plutôt pas Non, pas du tout  Sans opinion         Oui             Non
+
+              9,5%             9,5%            18,2%            61,2%            1,6%             19,0%           79,4%
+
+                                                              REDRESSÉ
+
+           Oui, tout à fait  Oui, plutôt    Non, plutôt pas Non, pas du tout  Sans opinion         Oui             Non
+
+              8,9%             9,5%            18,3%            61,7%            1,6%             18,4%           80,0%
+
+                                                               PUBLIÉ
+
+           Oui, tout à fait  Oui, plutôt    Non, plutôt pas Non, pas du tout  Sans opinion         Oui             Non
+
+               9%               9%              18%              62%              2%              18%              80%
+
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 36 ---
+
+RÉSULTATS
+
+        Selon  vous,  laquelle  de ces  deux   personnalités   serait  la plus à même    de rassembler    largement    les
+
+        Français,   au-delà  de son  propre   camp   politique,  lors de l’élection présidentielle   de  2027  ?
+
+                                                                BRUT
+                                                         Les deux autant l’un que
+           Raphaël Glucksmann       François Hollande                               Ni l’un ni l’autre      Sans opinion
+                                                                l’autre
+                 12,2%                   14,5%                   5,7%                   64,3%                   3,3%
+
+                                                              REDRESSÉ
+
+                                                         Les deux autant l’un que
+           Raphaël Glucksmann       François Hollande                               Ni l’un ni l’autre      Sans opinion
+                                                                l’autre
+                 12,1%                   14,2%                   5,5%                   64,8%                   3,4%
+
+                                                               PUBLIÉ
+                                                         Les deux autant l’un que
+           Raphaël Glucksmann       François Hollande                               Ni l’un ni l’autre      Sans opinion
+                                                                l’autre
+                  12%                    14%                     6%                     65%                     3%
+
+                                                                          © Baromètre des personnalités politiques et questions d’actualité – Décembre 2026
+
+--- page 37 ---
+
+Notre       ADN       : la   rigueur
+
+      L’identité de Cluster17 est la rigueur scientifique. Fondé                 scientifique
+
+      par des universitaires, nous avons à cœur de produire des
+      données  de qualité.
+
+      Cluster17  est le résultat d’un travail en recherche et
+      développement  de plusieurs années qui a permis de créer
+
+      un outil de sondages  performant, un panel de 200  000
+      individus et une  méthode   d’analyse innovante  testée
+
+      auprès   de  dizaines de   milliers de  personnes   sur
+      l’ensemble du  territoire. Cette approche repose sur une
+      segmentation   inédite de la  société française en  16
+
+      groupes homogènes   : les Clusters.
+
+                                                                            Jean-Yves  Dormagen   est le président & fondateur
+      Fort de ce travail, Cluster17 s’est hissé sur le podium des
+      meilleurs sondeurs à chaque  élection depuis sa création              de  Cluster17, docteur  et professeur  en  science
+      en 2022.                                                              politique, représentant  en  France  de   la World
+                                                                            Association for Public Opinion Research (WAPOR).
+
+             Retrouvez   nos  performances
+
+--- page 38 ---
+
+Nos      7  engagements
+
+                          1                                                             2
+
+                                                     Cluster17s’engageàappliquerles loisapplicablesenmatière deprotectiondedonnéespersonnelles.Ellea
+        Cluster17s’engageàappliquerlescodesetlestechniques
+                                                     désignéensonseinunDPO(DataProtection Officer)etamisenplaceunPIA(PrivacyImpactAssessment)
+        des Etudes de marché et d’opinion. Elle répond aux règles
+                                                     pourêtreconstammentenconformitéavecleRèglementGénéralsurlaProtectiondeDonnées(RGPD).Pour
+        déontologiques des spécialistes des sondages et protège
+                                                     plus de renseignements sur notre politique de protection de données: https://cluster17.com/politique-de-
+        lesdroitsdesespanélistes.
+                                                     protection-des-donnees/
+                          3
+                                                                                         4
+        Sauf engagement contractuel spécifique, la durée de
+                                                     Cluster17s’engageàréaliserdesprocéduresdecontrôlequalitéàchaqueétaped’uneétude:
+        conservation des données personnelles danslecadre d’un
+                                                       • Le questionnaire est rédigé en tenant compte des standards et normes professionnelles, il est rédigé et
+        sondage est de 36 mois pour les enquêtes récurrentes et
+                                                        reluparledirecteurdesétudespuisenvoyéauclientpourvalidationfinale.
+        de24moispourlesenquêtesadhoc.
+                                                       • Laprogrammationduquestionnaireesttestéeparaumoinstroispersonnesdifférentesavantsonenvoi.
+                          5
+                                                                                         6
+        Cluster17s’imposedesrèglestrèsstrictespourchoisirses
+        panélisteseteffectuerletiragealéatoiredespersonnesqui Cluster17 suit le terrain et la collecte de manière rigoureuse (lien unique, taux de participation, durée des
+        constituerontsonéchantillonpourunsondagedonné:taux réponses, comportement des répondants, contrôle des adresses IP des répondants, suivi des
+        desollicitation,tauxderéponse,tiragealéatoire... comportementsdespanélistes,cohérencedesréponses,…).
+             7    Cluster17analyseles résultats enappliquant les méthodesstatistiques envigueur.Lesrésultats bruts sontsystématiquement contrôlés etleurcohérence
+                  interrogée.Lesrésultatspondéréssontsystématiquementcontrôlésparaumoinsdeuxpersonnesqualifiéesdontunquantitativisteconfirmé.
+
+--- page 39 ---
+
+contact@cluster17.com
+       Retrouvez  Cluster17  sur        &
+                                                                                      jean-yves.dormagen@cluster17.com
