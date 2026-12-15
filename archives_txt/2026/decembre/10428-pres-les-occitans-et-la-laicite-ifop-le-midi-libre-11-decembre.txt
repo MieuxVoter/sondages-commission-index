@@ -1,0 +1,742 @@
+# notice commission des sondages
+# source_pdf: archives/2026/decembre/10428-pres-les-occitans-et-la-laicite-ifop-le-midi-libre-11-decembre.pdf
+# extraction: pdfplumber (layout=True)
+
+--- page 1 ---
+
+Les Occitans    et la laïcité
+
+        Notice  technique
+
+                                                             FD / FK / MT N° 122937
+                                                                CONTACTS IFOP :
+                                                         Frédéric Dabi / François Kraus /
+                                                              Mathilde Tchounikine
+                                                              Département Opinion
+                                                            et Stratégies d'Entreprise
+                                                               Tél. : 01 45 84 14 44
+                                                             prénom.nom@ifop.com
+                                                                NOVEMBRE 2026
+
+--- page 2 ---
+
+1
+
+                                                  La  méthodologie
+
+        Ifop pour la région Occitanie                                     1
+
+        Les Occitans et la laïcité - Novembre 2026
+
+--- page 3 ---
+
+Méthodologie
+
+        Ce document présente les résultats d’une étude réalisée par l’Ifop. Elle respecte fidèlement
+        les principes scientifiques et déontologiques de l’enquête par sondage. Les enseignements
+        qu’elle indique reflètent un état de l’opinion à l’instant de sa réalisation et non pas une
+
+        prédiction.
+
+        Aucune publication totale ou partielle ne peut être faite sans l’accord exprès de l’Ifop.
+
+         Etude réalisée par Ifop pour la région Occitanie
+
+         Echantillon
+                            L’enquête a été menée auprès d’un échantillon de 1 205 personnes
+                            représentatif de la population de la région Occitanie âgée de 18 ans et
+
+                            plus.
+
+                            La représentativité de l’échantillon a été assurée par la méthode des
+         Méthodologie
+                            quotas (sexe, âge, profession de la personne interrogée) après
+                            stratification par département et catégorie d'agglomération.
+
+                            Afin de disposer d’effectifs suffisants dans chaque département, l’échantillon brut a été
+                            "raisonné", c'est-à-dire que le nombre d'effectifs de répondants a été surreprésenté pour
+                            certains départements afin qu'il y dépasse le seuil de lisibilité (> à 50 répondants). Puis,
+                            lors du traitement informatique des données, chaque département a été ramené à son
+                            poids réel dans l'échantillon.
+            Mode de recueil
+
+                            Les interviews ont été réalisées par questionnaire auto-administré en ligne
+                            du 20 au 26 novembre 2026.
+
+        L’enquête a fait l’objet d’un redressement sociodémographique (données INSEE 2021) et d’un redressement
+        politique sur la base de la reconstitution des votes suivants : présidentielle 2022 1er tour, régionales 2021 1er
+        tour.
+        La présente notice est consultable sur le site de la commission des sondages.
+
+        Ifop pour la région Occitanie                                     2
+
+        Les Occitans et la laïcité - Novembre 2026
+
+--- page 4 ---
+
+Précision  relative  aux marges   d’erreur
+
+        La théorie statistique permet de mesurer l’incertitude à attacher à chaque résultat
+        d’une enquête. Cette incertitude s’exprime par un intervalle de confiance situé de
+
+        part et d’autre de la valeur observée et dans lequel la vraie valeur a une probabilité
+        déterminée de se trouver. Cette incertitude, communément appelée « marge
+        d’erreur », varie en fonction de la taille de l’échantillon et du pourcentage observé
+
+        comme le montre le tableau ci-dessous :
+
+                    INTERVALLE DE CONFIANCE   A 95% DE CHANCE
+                  Si le pourcentage trouvé est…
+
+          Taille de 5 ou 95% 10 ou 90% 20 ou 80% 30 ou 70% 40 ou 60% 50%
+         l’échantillon
+            100      4,4       6,0      8,0      9,2       9,8      10,0
+            200      3,1       4,2      5,7      6,5       6,9      7,1
+            300      2,5       3,5      4,6      5,3       5,7      5,8
+            400      2,2       3,0      4,0      4,6       4,9      5,0
+            500      1,9       2,7      3,6      4,1       4,4      4,5
+            600      1,8       2,4      3,3      3,7       4,0      4,1
+            700      1,6       2,3      3,0      3,5       3,7      3,8
+
+            800      1,5       2,1      2,8      3,2       3,5      3,5
+            900      1,4       2,0      2,6      3,0       3,2      3,3
+           1 000     1,4       1,8      2,5      2,8       3,0      3,1
+           1 100     1,3       1,8      2,4      2,7       2,9      3,0
+           1 200     1,2       1,7      2,3      2,6       2,8      2,8
+           1 300     1,2       1,6      2,2      2,5       2,7      2,7
+           1 400     1,1       1,6      2,1      2,4       2,6      2,6
+           1 500     1,1       1,5      2,0      2,3       2,4      2,5
+           2 000     1,0       1,3      1,8      2,0       2,2      2,2
+           3 000     0,8       1,1      1,4      1,6       1,8      1,8
+
+        Exemple de lecture du tableau : dans le cas d’un échantillon de 1 200 personnes, si le pourcentage mesuré
+        est de 10%, la marge d’erreur est égale à 1,7. Le vrai pourcentage est donc compris entre 8,3% et 11,7%.
+
+        Ifop pour la région Occitanie                                     3
+
+        Les Occitans et la laïcité - Novembre 2026
+
+--- page 5 ---
+
+Structure  de l’échantillon
+
+                                                 Brut   Redressé
+                                                  %        %
+
+        SEXE
+           Un homme                              44,6     47,7
+           Une femme                             55,4     52,3
+        AGE
+           De18a24ans1                           11,0     10,0
+           De25a39ans1                           21,7     20,9
+           De40a54ans1                           24,6     23,7
+
+           De55a64ans1                           18,7     16,3
+           De65ansetplus1                        23,9     29,1
+        DEPARTEMENT
+           ARIEGE1                                3,9     2,6
+           AUDE1                                  6,2     6,3
+           AVEYRON1                               4,6     4,7
+           GARD1                                 10,9     12,5
+
+           HAUTEGARONNE1                         21,2     23,7
+           GERS1                                  4,1     3,2
+           HERAULT1                              17,8     20,0
+           LOT1                                   4,1     3,0
+           LOZERE1                                3,9     1,3
+           HAUTESPYRENNEES1                       4,3     3,9
+           PYRENNEESORIENTALES1                   8,2     8,2
+
+           TARN1                                  6,5     6,5
+           TARNETGARONNE1                         4,2     4,2
+        AGGLO
+           Commune rurale                        20,4     23,9
+           Unité urbaine de 2 000 à 19 999 hab.  24,7     25,1
+           Unité urbaine de 20 000 à 99 999 hab. 22,9     18,6
+
+           Unité urbaine de 100 000 à 1 999 999 hab. 32,0 32,4
+        PROFESSION
+           Agriculteurs                           0,3     1,1
+           Artisans                               4,5     4,5
+           Cadres                                 9,8     9,8
+           Intermediaires                        11,6     14,5
+
+           Employes                              19,1     15,7
+           Ouvriers                               9,0     10,3
+           Retraites                             28,8     27,4
+           Autres                                16,9     16,7
+        VOTE PRESIDENTIELLE 2022 (1er tour)
+           Nathalie Arthaud                       1,8     0,5
+           Philippe Poutou                        2,5     0,7
+           Fabien Roussel                         3,6     2,5
+
+           Jean-Luc Mélenchon                    17,2     22,4
+           Anne Hidalgo                           2,4     2,3
+           Yannick Jadot                          4,9     4,2
+        Ifop pour la région Occitanie                                     4
+
+        Les Occitans et la laïcité - Novembre 2026
+
+--- page 6 ---
+
+Emmanuel Macron                       21,1     23,5
+           Valérie Pécresse                       4,0     3,9
+           Nicolas Dupont-Aignan                  1,9     1,9
+           Marine Le Pen                         30,9     24,6
+
+           Éric Zemmour                           3,9     7,9
+           Jean Lassalle                          5,9     5,6
+                                   Ne se prononce pas 29,5
+          VOTE REGIONALES 2021 (1er tour)
+        Liste LO conduite Malena ADRADA           3,1     1,8
+        Liste de La France Insoumise conduite par Myriam MARTIN 7,1 5,1
+        Liste d’Europe Ecologie Les Verts et de Génération.s conduite
+                                                  6,4     8,8
+        par Antoine MAURICE
+        Liste du Parti Socialiste, du Parti Communiste et du Parti
+                                                 28,9     39,6
+        Radical de Gauche conduite par Carole DELGA
+        Liste de La République en Marche, du Modem, de l'UDI et
+                                                 11,5     8,8
+        d'Agir conduite par Vincent TERRAIL-NOVÈS
+        Liste des Républicains et de l'UDI conduite par Aurélien
+                                                  9,6     12,2
+        PRADIÉ
+        Liste du Rassemblement National conduite par Jean-Paul
+                                                 31,9     22,6
+        GARRAUD
+        Liste régionaliste conduite par Jean-Luc DAVEZAC 1,0 0,8
+        Liste Divers conduite par Anthony LE BOURSICAUD 0,6 0,4
+                                   Ne se prononce pas 41,4
+         * En raison des arrondis, les totaux sont susceptibles d’être supérieurs ou inférieurs à 100 de 0,1 point.
+
+        Ifop pour la région Occitanie                                     5
+
+        Les Occitans et la laïcité - Novembre 2026
+
+--- page 7 ---
+
+Les quatre  principes  fondamentaux      de la République
+
+                                    française
+
+        Question : Les quatre principes fondamentaux de la République française
+                   Question ouverte, réponses non suggérées
+
+         Base : ensemble des occitans (N=1205)           Brut Redressé
+        TOTAL Cite les 4 bonnes réponses                 7,0  6,3
+        TOTAL Cite au moins une bonne réponse            35,9 35,3
+        Laïque / Laïcité                                 25,0 23,8
+        Démocratique / Démocratie                        19,2 18,8
+        Sociale / Social                                 8,3  7,6
+        Indivisible / Indivisibilité                     7,6  6,9
+        TOTAL Mauvaises réponses / Non réponses          91,5 92,3
+        Dont Cite 0 bonne réponse                        64,1 64,7
+        Égalité                                          78,8 80,5
+        Liberté                                          75,9 78,0
+        Fraternité                                       72,9 74,4
+        Solidarité / Entraide / Soutien / Partage        8,0  8,5
+        Respect / Tolérance / Humanisme / Paix / Accueil / Vivre ensemble 5,6 5,4
+        Droits / Libertés publiques / Vote / Souveraineté / Constitution / Valeurs
+                                                         5,1  5,4
+        républicaines
+        Nation / Patriotisme / Symboles / Culture / Traditions / Religion 4,1 4,0
+        Justice / Équité / Impartialité                  4,0  4,2
+        Économie / Travail / Fiscalité / Précarité / Aide sociale / Environnement 3,2 3,5
+        Critiques politiques / Corruption / Mensonges / Incompétence 2,4 2,4
+        Sécurité / Protection / Devoir / Responsabilité  2,2  1,9
+        Personnalités et partis politiques               1,7  1,9
+        Sous-total Non réponses                          4,8  4,0
+        Réponse incompréhensible / suite de lettres      0,9  0,8
+        Ne sait pas / Aucun / Rien / Refus               3,9  3,2
+
+        Ifop pour la région Occitanie                                     6
+
+        Les Occitans et la laïcité - Novembre 2026
+
+--- page 8 ---
+
+L’attachement    aux  principes  fondamentaux      de la
+
+                                   République
+
+        Question : Parmi les principes fondamentaux de la République française, êtes-
+
+                   vous attaché au fait qu’elle soit… ?
+
+         Base : ensemble des occitans (N=1205)
+                                              Brut     Redressé
+                    Démocratique
+                    Très attaché              61,5       63,3
+                    Assez attaché             26,1       25,0
+                    Peu attaché                8,3       8,0
+                    Pas du tout attaché        2,3       2,2
+                    Ne sait pas                1,7       1,5
+                    Sociale
+                    Très attaché              41,4       41,7
+                    Assez attaché             39,4       39,9
+                    Peu attaché               13,2       12,9
+                    Pas du tout attaché        4,0       4,1
+                    Ne sait pas                2,0       1,4
+                    Laïque
+                    Très attaché              50,3       51,5
+                    Assez attaché             30,4       30,3
+                    Peu attaché               13,0       12,5
+                    Pas du tout attaché        4,6       4,3
+
+                    Ne sait pas                1,7       1,5
+                    Indivisible
+                    Très attaché              37,4       37,7
+                    Assez attaché             36,8       37,1
+                    Peu attaché               15,6       15,6
+                    Pas du tout attaché        4,4       4,1
+                    Ne sait pas                5,8       5,5
+
+        Ifop pour la région Occitanie                                     7
+
+        Les Occitans et la laïcité - Novembre 2026
+
+--- page 9 ---
+
+L’aspect  prépondérant    du  principe  de laïcité
+
+        Question : Pour vous, le principe de la laïcité, c’est avant tout... ?
+
+         Base : ensemble des occitans (N=1205)
+                                                  Brut     Redressé
+                Faire reculer l’influence des religions dans notre
+                                                  13,4       12,6
+                société
+                Séparer les religions et la politique 35,0   37,5
+                Assurer la liberté de conscience  23,9       22,6
+                Mettre toutes les religions sur un pied d’égalité 23,2 22,8
+                Rien de tout cela                  4,5       4,4
+                Total                             100,0     100,0
+
+        Ifop pour la région Occitanie                                     8
+
+        Les Occitans et la laïcité - Novembre 2026
+
+--- page 10 ---
+
+Les éléments    constitutifs de  la laïcité
+
+        Question : Selon vous, chacun des éléments suivants est-il constitutif de la
+
+                   laïcité ?
+
+         Base : ensemble des occitans (N=1205)
+                                                  Brut     Redressé
+                La liberté de conscience
+                Oui                               87,2       87,7
+                Non                                8,0       7,4
+                Ne sait pas                        4,8       5,0
+                La séparation des Églises et de l’État
+                Oui                               84,5       85,1
+                Non                               11,4       10,7
+                Ne sait pas                        4,1       4,2
+                La neutralité de l’État à l’égard des religions
+                Oui                               83,5       85,3
+                Non                               10,8       9,8
+                Ne sait pas                        5,7       4,9
+                Le traitement égalitaire des cultes
+                Oui                               80,0       80,7
+                Non                               13,8       13,2
+                Ne sait pas                        6,2       6,0
+                La neutralité de la société à l’égard des religions
+                Oui                               78,3       78,5
+                Non                               14,8       14,9
+                Ne sait pas                        7,0       6,6
+                Un principe qui interdit les tenues ou signes
+                religieux visibles (croix, voile, kippa, turban,
+                soutane, kesa, etc.) dans la rue
+
+                Oui                               58,4       58,7
+                Non                               34,3       33,9
+                Ne sait pas                        7,3       7,4
+
+        Ifop pour la région Occitanie                                     9
+
+        Les Occitans et la laïcité - Novembre 2026
+
+--- page 11 ---
+
+L’attachement    au principe  de  laïcité
+
+                   La laïcité est définie dans le droit français (par les lois laïques de la fin du 19e siècle, la loi
+                   du 9 décembre 1905, la jurisprudence, etc.) de la manière suivante : c’est le principe qui
+                   sépare l’État des religions, permet à chacun de croire, de ne pas croire, de ne plus croire,
+                   de changer de religion, et d’exercer librement son culte. Le principe de laïcité impose la
+                   neutralité des services publics et des agents du service public et garantit l’impartialité de
+                   l’administration vis-à-vis de tous. La neutralité du service public signifie que les agents
+                   publics ont l’interdiction de manifester leurs opinions personnelles, notamment par le port
+                   de signes religieux.
+        Question : À titre personnel, êtes-vous très attaché, assez attaché, peu attaché
+                   ou pas du tout attaché au principe de laïcité tel qu’ainsi défini par le
+                   droit ?
+
+        Base : ensemble des occitans (N=1205)
+
+                                                  Brut     Redressé
+                Très attaché                      48,0       48,3
+                Assez attaché                     34,7       34,7
+                Peu attaché                       11,0       10,3
+                Pas du tout attaché                4,1       4,3
+                Vous ne souhaitez pas vous prononcer 2,3     2,5
+                Total                             100,0     100,0
+
+        Ifop pour la région Occitanie                                    10
+
+        Les Occitans et la laïcité - Novembre 2026
+
+--- page 12 ---
+
+La  satisfaction à l’égard  de la séparation   des  Églises et de
+
+                                      l’État
+
+        Question : Il y a en France une séparation entre les églises et l’État, selon laquelle
+                   les institutions religieuses n’interviennent pas dans le domaine
+
+                   politique, l’État n’intervient pas dans la vie des églises.Vous
+                   personnellement, diriez-vous que vous êtes très, assez, peu ou pas du
+                   tout satisfait de cette séparation entre les églises et l’État ?
+
+         Base : ensemble des occitans (N=1205)
+                                              Brut     Redressé
+                    Très satisfait            36,3       38,5
+                    Assez satisfait           38,4       38,0
+                    Peu satisfait             14,9       13,9
+                    Pas du tout satisfait      5,0       4,4
+                    Vous ne savez pas          5,5       5,1
+                    Total                     100,0     100,0
+
+        Ifop pour la région Occitanie                                    11
+
+        Les Occitans et la laïcité - Novembre 2026
+
+--- page 13 ---
+
+Le  test de connaissance    sur la laïcité
+
+        Question : Chacune des affirmations suivantes est-elle vraie ou fausse ?
+
+         Base : ensemble des occitans (N=1205)
+                                                            Brut    Redressé
+        La République assure la liberté de conscience et garantit le libre exercice des cultes
+        sous les seules restrictions dans l’intérêt de l’ordre public
+        C’est vrai                                          78,9     80,9
+        C’est faux                                          10,7     9,3
+        Ne sait pas                                         10,4     9,8
+        Les agents publics sont soumis au principe de neutralité : ils ne peuvent porter
+        aucun signe religieux, même discret
+        C’est vrai                                          77,4     78,5
+        C’est faux                                          13,6     12,9
+        Ne sait pas                                          9,0     8,6
+        À l’école publique, les élèves ne peuvent pas manifester ostensiblement leur
+        appartenance religieuse par un signe ou une tenue
+        C’est vrai                                          74,7     75,2
+        C’est faux                                          17,5     17,3
+        Ne sait pas                                          7,8     7,5
+        Les manifestations religieuses dans la rue peuvent être autorisées
+        C’est vrai                                          55,3     55,9
+        C’est faux                                          30,5     29,9
+        Ne sait pas                                         14,3     14,2
+        La République laïque française est séparée des associations religieuses et elle ne
+        peut pas les subventionner
+        C’est vrai                                          52,6     53,0
+        C’est faux                                          29,4     30,4
+        Ne sait pas                                         18,0     16,5
+        À l’université, les étudiants peuvent porter des signes religieux
+        C’est vrai                                          43,4     45,3
+        C’est faux                                          43,0     41,3
+        Ne sait pas                                         13,6     13,4
+        L’obligation de neutralité s’impose systématiquement au sein des entreprises
+        privées
+        C’est vrai                                          47,1     45,3
+        C’est faux                                          38,5     40,4
+        Ne sait pas                                         14,4     14,3
+        Une municipalité a le droit d’invoquer la laïcité pour refuser que soient servis des
+        menus avec et sans viande à la cantine scolaire
+        C’est vrai                                          43,9     43,5
+        C’est faux                                          37,5     38,6
+        Ne sait pas                                         18,6     17,8
+        Ifop pour la région Occitanie                                    12
+        Les Occitans et la laïcité - Novembre 2026
+
+--- page 14 ---
+
+Brut    Redressé
+        La laïcité interdit d’exprimer sa religion en public
+        C’est vrai                                          36,7     36,4
+        C’est faux                                          53,0     53,6
+        Ne sait pas                                         10,3     10,0
+        À l’école, on n’a pas le droit de parler de religion
+        C’est vrai                                          31,1     30,5
+        C’est faux                                          60,0     60,7
+        Ne sait pas                                          8,9     8,7
+        Être laïque, c’est être athée
+        C’est vrai                                          12,0     10,8
+        C’est faux                                          82,2     83,4
+        Ne sait pas                                          5,9     5,8
+
+        Ifop pour la région Occitanie                                    13
+
+        Les Occitans et la laïcité - Novembre 2026
+
+--- page 15 ---
+
+Le durcissement    de la législation en  France
+
+        Question : D’une manière générale, par rapport à la laïcité en France, diriez-vous
+                   qu’il faut… ?
+
+         Base : ensemble des occitans (N=1205)
+                                              Brut     Redressé
+                    …renforcer les règles     55,8       56,2
+                    …assouplir davantage les règles 19,3 18,4
+                    En rester à l’état actuel 25,0       25,4
+                    Total                     100,0     100,0
+
+        Nota bene : à la demande du commanditaire du projet, nous n’avons pas proposé d’item « Ne se prononce
+        pas »
+
+        Ifop pour la région Occitanie                                    14
+
+        Les Occitans et la laïcité - Novembre 2026
+
+--- page 16 ---
+
+L’application  de la laïcité par les autorités  publiques   en
+                                     France
+
+        Question : Diriez-vous que la laïcité en France… ?
+
+         Base : ensemble des occitans (N=1205)
+                                                  Brut     Redressé
+                Est globalement bien appliquée par les autorités
+                                                  21,8       22,2
+                publiques
+                Est plus ou moins bien appliquée selon les
+                                                  50,3       51,2
+                autorités publiques
+                Est globalement mal appliquée par les autorités
+                                                  23,3       22,3
+                publiques
+                Vous ne savez pas                  4,6       4,3
+                Total                             100,0     100,0
+
+        Ifop pour la région Occitanie                                    15
+
+        Les Occitans et la laïcité - Novembre 2026
+
+--- page 17 ---
+
+L’application  de la laïcité par les autorités  publiques   en
+
+                                    Occitanie
+
+        Question : Diriez-vous que la laïcité en Occitanie… ?
+
+         Base : ensemble des occitans (N=1205)
+                                                  Brut     Redressé
+                Est globalement bien appliquée par les autorités
+                                                  23,9       23,4
+                publiques
+                Est plus ou moins bien appliquée selon les
+                                                  50,0       52,1
+                autorités publiques
+                Est globalement mal appliquée par les autorités
+                                                  18,8       17,9
+                publiques
+                Vous ne savez pas                  7,2       6,6
+                Total                             100,0     100,0
+
+        Ifop pour la région Occitanie                                    16
+
+        Les Occitans et la laïcité - Novembre 2026
+
+--- page 18 ---
+
+Les actions  jugées  les plus utiles de la part de  la Région
+
+                   Depuis le 6 décembre 2024, il existe en Occitanie un Conseil régional de la
+                   laïcité et des valeurs républicaines.
+        Question : Etes-vous plutôt favorable ou pas favorable à ce que la Région
+
+                   Occitanie mette en place (ou renforce) chacune des actions
+                   suivantes ?
+
+        Base : ensemble des occitans (N=1205)
+                                                         Brut    Redressé
+         Mettre à disposition du public des réponses simples aux questions
+         les plus courantes sur la laïcité
+         Plutôt favorable                                88,5      89,0
+         Plutôt pas favorable                            11,5      11,0
+         Organiser des interventions dans les lycées pour expliquer les
+
+         règles de la laïcité à partir de situations concrètes
+         Plutôt favorable                                85,9      86,0
+         Plutôt pas favorable                            14,1      14,0
+         Former les agents régionaux en contact avec le public
+         Plutôt favorable                                83,9      84,9
+         Plutôt pas favorable                            16,1      15,1
+         Organiser des rencontres ouvertes aux habitants sur la laïcité et
+         son application au quotidien
+         Plutôt favorable                                80,8      81,1
+         Plutôt pas favorable                            19,2      18,9
+         Mettre à la disposition des associations des ressources pour
+         répondre à leurs questions sur la laïcité
+         Plutôt favorable                                79,8      80,9
+         Plutôt pas favorable                            20,2      19,1
+
+        Nota bene : à la demande du commanditaire du projet, nous n’avons pas proposé d’item « Ne se prononce
+        pas »
+
+        Ifop pour la région Occitanie                                    17
+
+        Les Occitans et la laïcité - Novembre 2026
+
+--- page 19 ---
+
+L’expérience   de situations  de  tension  liées à la laïcité
+
+        Question : Au cours de votre vie, en Occitanie, avez-vous rencontré une situation
+                   de tension liée à la laïcité dont… ?
+
+        Base : ensemble des occitans (N=1205)
+
+                                                  Brut     Redressé
+                … vous n’étiez pas personnellement l’objet
+                mais que vous observez
+                Oui, au cours de 12 derniers mois 20,2       18,5
+
+                Oui mais il y a plus d’un an      15,9       14,9
+                Non, jamais                       64,0       66,6
+                … vous étiez personnellement l’objet
+                Oui, au cours de 12 derniers mois 11,6       10,7
+                Oui mais il y a plus d’un an      10,4       9,6
+                Non, jamais                       78,0       79,6
+
+        Nota bene : à la demande du commanditaire du projet, nous n’avons pas proposé d’item « Ne se prononce
+        pas »
+
+        Ifop pour la région Occitanie                                    18
+
+        Les Occitans et la laïcité - Novembre 2026
+
+--- page 20 ---
+
+Le cadre  des situations  de  tension
+
+        Question : Et avez-vous personnellement été l’objet de tension liée à la laïcité… ?
+
+        Base : ensemble des occitans (N=1205)
+                                              Brut     Redressé
+                    Dans l'espace public
+                    Oui, au cours de 12 derniers mois 15,2 14,4
+                    Oui mais il y a plus d’un an 14,3    14,2
+                    Non, jamais               70,5       71,4
+                    Dans les transports
+                    Oui, au cours de 12 derniers mois 12,3 11,6
+                    Oui mais il y a plus d’un an 12,3    12,3
+                    Non, jamais               75,4       76,1
+                    Dans le service public
+                    Oui, au cours de 12 derniers mois 12,5 11,5
+                    Oui mais il y a plus d’un an 10,4    9,6
+                    Non, jamais               77,1       78,9
+                    Au Travail
+                    Oui, au cours de 12 derniers mois 10,6 9,5
+                    Oui mais il y a plus d’un an 12,6    11,1
+                    Non, jamais               76,8       79,4
+                    Dans la culture
+                    Oui, au cours de 12 derniers mois 10,8 10,1
+                    Oui mais il y a plus d’un an 10,2    10,2
+                    Non, jamais               79,0       79,8
+                    Au Collège / lycée
+                    Oui, au cours de 12 derniers mois 8,4 7,3
+                    Oui mais il y a plus d’un an 12,0    11,5
+                    Non, jamais               79,7       81,2
+                    A l’École
+                    Oui, au cours de 12 derniers mois 9,1 7,9
+                    Oui mais il y a plus d’un an 10,9    10,3
+                    Non, jamais               80,0       81,8
+                    Dans le sport
+                    Oui, au cours de 12 derniers mois 10,5 9,8
+                    Oui mais il y a plus d’un an 9,1     8,5
+                    Non, jamais               80,4       81,7
+                    Dans la santé
+                    Oui, au cours de 12 derniers mois 10,6 9,9
+                    Oui mais il y a plus d’un an 8,0     7,5
+                    Non, jamais               81,3       82,6
+                    Dans une association
+                    Oui, au cours de 12 derniers mois 9,4 8,2
+                    Oui mais il y a plus d’un an 7,2     7,2
+                    Non, jamais               83,4       84,6
+                    A l’Université
+                    Oui, au cours de 12 derniers mois 9,0 7,8
+                    Oui mais il y a plus d’un an 6,6     6,4
+                    Non, jamais               84,4       85,8
+                    Autre
+                    Oui, au cours de 12 derniers mois 7,1 6,1
+                    Oui mais il y a plus d’un an 7,7     7,1
+                    Non, jamais               85,2       86,8
+        Nota bene : à la demande du commanditaire du projet, nous n’avons pas proposé d’item « Ne se prononce pas »
+        Ifop pour la région Occitanie                                    19
+        Les Occitans et la laïcité - Novembre 2026
+
+--- page 21 ---
+
+L’origine perçue  des tensions autour  de la laïcité en Occitanie
+
+        Question : Selon vous, ces tensions autour de la laïcité rencontrées en Occitanie
+                   viennent-elles… ?
+
+                Base : ensemble des occitans (N=1205) Brut Redressé
+                d’une instrumentalisation politique
+                Oui, beaucoup                     41,8       42,3
+                Oui, un peu                       33,2       33,8
+                Non, pas vraiment                 15,6       15,6
+                Non, pas du tout                   9,4       8,3
+                d’une méconnaissance du droit
+                Oui, beaucoup                     32,4       33,1
+                Oui, un peu                       41,9       42,7
+                Non, pas vraiment                 14,9       14,2
+                Non, pas du tout                  10,9       10,0
+                d’une instrumentalisation médiatique
+                Oui, beaucoup                     39,4       40,3
+                Oui, un peu                       33,4       33,6
+                Non, pas vraiment                 15,8       15,8
+                Non, pas du tout                  11,4       10,4
+                d’un manque de courage des institutions
+
+                Oui, beaucoup                     35,1       34,8
+                Oui, un peu                       36,2       36,7
+                Non, pas vraiment                 18,0       18,7
+                Non, pas du tout                  10,7       9,8
+                de revendications religieuses
+                Oui, beaucoup                     32,3       31,2
+                Oui, un peu                       35,5       36,8
+                Non, pas vraiment                 21,0       22,0
+                Non, pas du tout                  11,2       10,0
+                d’un manque de formation des agents publics
+                Oui, beaucoup                     20,0       19,1
+                Oui, un peu                       40,9       43,0
+                Non, pas vraiment                 26,2       26,4
+                Non, pas du tout                  12,9       11,5
+                d’un rejet des religions
+                Oui, beaucoup                     24,0       23,2
+                Oui, un peu                       33,5       36,5
+                Non, pas vraiment                 28,3       28,2
+                Non, pas du tout                  14,2       12,2
+                d’un traitement inégal des religions
+                Oui, beaucoup                     27,1       27,0
+                Oui, un peu                       31,4       31,7
+                Non, pas vraiment                 25,0       25,7
+                Non, pas du tout                  16,5       15,6
+
+        Nota bene : à la demande du commanditaire du projet, nous n’avons pas proposé d’item « Ne se prononce
+        pas »
+
+        Ifop pour la région Occitanie                                    20
+        Les Occitans et la laïcité - Novembre 2026
