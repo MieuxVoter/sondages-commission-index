@@ -54,7 +54,7 @@ def save(href, bar=None, overwrite=False):
 
 @app.cell
 def _():
-    save("/notices/medias/fichiers/add/162", overwrite=True)
+    save("/notices/add/162", overwrite=True)
     return
 
 
