@@ -1,0 +1,576 @@
+# notice commission des sondages
+# source_pdf: archives/2026/decembre/10427-pres-barometre-politique-yougov-l-internaute-14-decembre.pdf
+# extraction: pdfplumber (layout=True)
+
+--- page 1 ---
+
+Baromètre                  politique
+
+            pour        l’internaute
+
+            Réalisé       par    YouGov
+
+            Terrain  du  7 au  10  décembre    2026
+
+            Notice   technique   à  la Commission     des
+            Sondages
+
+            Adam.chauchefoin@yougov.com
+            Eva.pierrey@yougov.com
+
+--- page 2 ---
+
+Informations                                    générales                             &
+
+            Méthodologie
+
+--- page 3 ---
+
+Notice YouGov pour L’internaute -Baromètre 11.2026 3
+
+      Informations      générales     sur  le  sondage
+
+       Organisme   ayant réalisé le sondage            YouGov
+
+       Commanditaires    du sondage                    L’internaute
+
+                                                       Gratification sous forme de points cumulables, dont le montant
+       Existence  d’une gratification
+                                                       correspondant environ à 0,4 € pour questionnaire complété.
+
+--- page 4 ---
+
+Notice YouGov pour L’internaute -Baromètre 11.2026 4
+
+      Méthodologie
+
+                   Echantillon
+                   •  1007  personnes  représentatives de la population française (18+)
+
+                   Méthodologie
+                   •  Le sondage  a été effectué en ligne, sur le panel propriétaire de YouGov
+
+                   •  Les  données  sont pondérées pour être représentatives des adultes français (quotas sur le genre,
+                      l’âge, la région, la taille d’agglomération, la CSP et les votes aux élections présidentielles de 2022)
+
+                   Terrain
+                   •  En  France
+
+                   •  Terrain réalisé du 7 au 10 décembre  2026
+
+         En raison des arrondis, la somme des pourcentages n’est pas égale à 100% dans certains cas.
+
+--- page 5 ---
+
+Notice YouGov pour L’internaute -Baromètre 11.2026 5
+
+      Méthodologie
+
+                Pour un échantillon de 1000 personnes  interrogées, les marges d’erreur sont les suivantes, avec un
+                niveau de confiance de 95%  :
+
+                    Pour un pourcentage de : 5% 10%    20%     30%    40%    50%     60%    70%    80%     90%    95%
+
+          Echantillon
+           de 1000  La marge d'erreur est de : 1,40 1,90 2,50  2,80   3,00   3,10    3,00   2,80   2,50    1,90   1,40
+          personnes
+
+                   Le résultat réel se situe dans 8,1 et 17,5 et 27,2 et 37,0 et 46,9 et 57,0 et 67,2 et 77,5 et 88,1 et 93,6 et
+                                       3,6 et 6,4
+                      une fourchette de :       11,9   22,5    32,8   43,0   53,1    63,0   72,8   82,5    91,9   96,4
+
+                 Exemple de lecture du tableau : pour un échantillon de 1 000 personnes, si le pourcentage mesuré est de 10%, la
+                 marge d’erreur est égale à 1,9. Le vrai pourcentage est donc compris entre 8,1% et 11,9%.
+
+--- page 6 ---
+
+Notice YouGov pour L’internaute -Baromètre 11.2026 6
+
+      Structure     de  l’échantillon
+
+                                      Brut (%)  Redressé (%)                                    Brut (%)  Redressé (%)
+
+                              Genre
+                                                                                  Taille d'agglomération
+      Un homme                         48.56       48.0
+                                                                Moins de 20 000 habitants                    38.7
+                                                                                                 40.12
+      Une femme                        51.44       52.0
+                                                                Entre 20 000 et 100 000 habitants            14.3
+                                                                                                 14.70
+                              Age
+                                                                Plus de 100 000 habitants                    47.0
+      18-24                             8.54       10.2                                          45.18
+      25-34                            12.91       14.6                   Vote au présidentielle de 2022 - premier tour
+      35-44                            15.09       15.7         Emmanuel Macron                              20.5
+                                                                                                 22.64
+      45-54                            16.39       15.8         Marine Le Pen                                17.1
+                                                                                                 19.76
+      55-64                            17.38       15.8
+                                                                Jean-Luc Mélenchon                           16.2
+                                                                                                 14.99
+      65+                              29.69       27.9
+                                                                Eric Zemmour                                 5.2
+                                                                                                  5.36
+                             Région
+                                                                Yannick Jadot                                3.4
+      Nord-Est                         20.56       21.4                                           3.67
+      Nord-Ouest                       21.65       22.9         Valérie Pécresse                  3.48       3.5
+      Region Parisienne                21.65       18.5         Autres                                       7.8
+                                                                                                  7.55
+      Sud-Est                          25.32       25.6         Vote blanc / N'a pas voté / Ne sait pas      26.3
+                                                                                                 22.54
+      Sud-Ouest                        10.82       11.6
+                                                                          Vote au présidentielle de 2022 - second tour
+                              CSP
+                                                                Macron                                       42.2
+                                                                                                 41.41
+      CSP+                             30.69       31.0
+                                                                Le Pen                                       29.8
+      CSP-                             26.61       28.0                                          29.00
+                                                                Non votant (vote blanc, ne sais pas, n'ai
+      Inactifs                         42.70       41.0                                                      28.0
+                                                                pas vote)                        29.59
+                                                           * En raison des arrondis, les totaux sont susceptibles d’être supérieurs ou inférieurs à 100 de 0,1 point.
+
+--- page 7 ---
+
+Questionnaire
+
+--- page 8 ---
+
+Notice YouGov pour L’internaute -Baromètre 11.2026 8
+
+      Questionnaire
+
+       [A tous] Parmi les personnalités candidates ou susceptibles de se présenter à l’élection présidentielle de 2027, y en a-t-il au
+
+       moins une dont vous seriez satisfait(e) de voir élue ? Veuillez sélectionner une seule réponse.
+       •  Oui, tout à fait
+       •  Oui, plutôt
+       •  Non, pas vraiment
+
+       •  Non, pas du tout
+       •  Je ne sais pas
+
+       [A tous] Vous arrive-t-il de vous disputer ou d’avoir des tensions avec vos proches au sujet de l’élection présidentielle de 2027 ?
+
+       Veuillez sélectionner une seule réponse.
+       •  Oui, très souvent
+       •  Oui, assez souvent
+
+       •  Non, rarement
+       •  Non, jamais
+       •  Je ne sais pas
+
+--- page 9 ---
+
+Notice YouGov pour L’internaute -Baromètre 11.2026 9
+
+      Questionnaire
+
+       [A tous] Parmi les personnalités suivantes, lesquelles correspondent le mieux à chacune des affirmations suivantes ? Veuillez
+
+       sélectionner toutes les réponses qui s’appliquent par affirmation.
+
+       A la stature présidentielle nécessaire et représenterait bien la France à l’étranger
+       Est honnête et intègre
+       Comprend la vie quotidienne et les difficultés des Français
+       Est crédible sur les dossiers économiques
+
+       Est capable d’améliorer concrètement la vie des Français
+       A la bonne posture à adopter face à la guerre en Ukraine
+
+       •  Jean-Luc Mélenchon
+       •  Fabien Roussel
+       •  Marine Tondelier
+       •  Raphaël Glucksmann
+       •  Gabriel Attal
+
+       •  Édouard Philippe
+       •  Dominique de Villepin
+       •  Bruno Retailleau
+       •  David Lisnard
+       •  Marine Le Pen
+       •  Éric Zemmour
+       •  François Hollande
+       •  Nicolas Dupont-Aignan
+       •  Nathalie Arthaud
+
+       •  Teddy Riner
+       •  Aucune de ces personnalités
+
+--- page 10 ---
+
+Notice YouGov pour L’internaute -Baromètre 11.2026 10
+
+      Questionnaire
+
+       [A tous] Selon vous, pour lequel ou lesquels des cas suivants une primaire devrait-elle être organisée afin de désigner un
+
+       candidat commun  avant l’élection présidentielle de 2027 ? Veuillez sélectionner toutes les réponses qui s’appliquent.
+
+       •  Les candidats de gauche
+       •  Les candidats de droite, hors Rassemblement National et ses alliés
+
+       •  Les candidats du bloc central
+       •  Les candidats du bloc central et de la droite
+       •  Aucune primaire ne devrait être organisée
+
+       •  Je ne sais pas
+
+--- page 11 ---
+
+Notice YouGov pour L’internaute -Baromètre 11.2026 11
+
+      Questionnaire
+
+       [A tous] Pour suivre la campagne de l’élection présidentielle de 2027, faites-vous confiance ou non à chacune des chaînes
+
+       d’information suivantes ? Veuillez sélectionner une réponse par chaîne.
+       •  Tout à fait confiance
+       •  Plutôt confiance
+       •  Plutôt pas confiance
+
+       •  Pas du tout confiance
+       •  Je ne connais pas suffisamment cette chaîne pour me prononcer
+
+       Chaînes d’information proposées
+
+       •  Franceinfo
+       •  BFMTV
+       •  LCI
+
+       •  CNews
+       •  France 24
+
+--- page 12 ---
+
+Notice YouGov pour L’internaute -Baromètre 11.2026 12
+
+      Questionnaire
+
+       [A tous] Parmi les personnalités politiques suivantes, avec laquelle aimeriez-vous le plus partager un moment convivial autour
+
+       d’un café ou d’un apéritif ? Veuillez sélectionner une seule réponse.
+       Jean-Luc   Mélenchon
+
+       Fabien  Roussel
+       Marine  Tondelier
+
+       Raphaël   Glucksmann
+
+       Gabriel Attal
+       Édouard   Philippe
+
+       Dominique   de  Villepin
+
+       Bruno  Retailleau
+       David  Lisnard
+
+       Marine  Le  Pen
+
+       Éric Zemmour
+       François  Hollande
+
+       Nicolas  Dupont-Aignan
+
+       Nathalie Arthaud
+       Teddy  Riner
+
+       Aucune   d’entre elles
+
+       Je ne  sais pas
+
+--- page 13 ---
+
+Notice YouGov pour L’internaute -Baromètre 11.2026 13
+
+      Questionnaire
+
+       [A tous] Pour la prochaine élection présidentielle, le fait qu’un(e) candidat(e) ait été membre du gouvernement au cours des 10
+
+       dernières années vous dissuaderait-il de voter pour lui/elle ? Veuillez sélectionner une seule réponse.
+       Oui, beaucoup
+
+       Oui, un  peu
+       Non,  pas vraiment
+
+       Non,  pas du  tout
+
+       Je ne  sais pas
+
+--- page 14 ---
+
+Résultats
+
+--- page 15 ---
+
+Notice YouGov pour L’internaute -Baromètre 11.2026 15
+
+      Questionnaire
+
+      [A tous] Parmi les personnalités candidates ou susceptibles de se présenter à l’élection présidentielle de 2027, y en a-t-il au
+
+      moins une dont vous seriez satisfait(e) de voir élue ? Veuillez sélectionner une seule réponse.
+
+                               Echantillon Brut Redressé
+                                     N=  1007    1007
+                               Oui, tout à fait 34% 34%
+                                 Oui, plutôt 29% 29%
+                             Non, pas vraiment 18% 19%
+
+                              Non, pas du tout 10% 11%
+                               Je ne sais pas 8% 8%
+                                  Net: Oui 63%   62%
+                                 Net: Non 29%    29%
+
+      [A tous] Vous arrive-t-il de vous disputer ou d'avoir des tensions avec vos proches au sujet de l'élection présidentielle de 2027 ?
+
+                             Echantillon Brut Redressé
+                                   N=   1007    1007
+                            Oui, très souvent 5% 5%
+
+                           Oui, assez souvent 18% 19%
+                              Non, rarement 35% 35%
+                               Non, jamais 41%  40%
+                              Je ne sais pas 2% 2%
+                                Net: Oui 23%    23%
+                                Net: Non 75%    75%
+
+--- page 16 ---
+
+Notice YouGov pour L’internaute -Baromètre 11.2026 16
+
+      Questionnaire
+
+       [A tous] Parmi les personnalités suivantes, lesquelles correspondent le mieux à chacune des affirmations suivantes ?
+
+       A la stature présidentielle nécessaire et
+                                                           Est honnête et intègre
+       représenterait bien la France à l’étranger
+                               Echantillon Brut Redressé                          Echantillon Brut Redressé
+                                    N=   1007    1007                                   N=   1007    1007
+                               Marine Le Pen 28% 27%                              Marine Le Pen 19%  18%
+                               David Lisnard 17% 17%                               David Lisnard 13% 13%
+                           Dominique de Villepin 17% 17%                       Jean-Luc Mélenchon 12% 13%
+                            Jean-Luc Mélenchon 14% 15%                         Raphaël Glucksmann 11% 11%
+                              Édouard Philippe 14% 14%                           François Hollande 10% 10%
+                             François Hollande 11% 11%                            Bruno Retailleau 9% 8%
+                              Bruno Retailleau 9% 9%                           Dominique de Villepin 9% 9%
+                            Raphaël Glucksmann 8% 8%                             Édouard Philippe 9% 9%
+                                Gabriel Attal 7%  6%                          Nicolas Dupont-Aignan 7% 7%
+                           Nicolas Dupont-Aignan 5% 6%                              Teddy Riner 7%   7%
+                               Éric Zemmour 5%    5%                               Éric Zemmour 7%   7%
+                              Fabien Roussel 4%   4%                              Fabien Roussel 6%  6%
+                              Marine Tondelier 3% 3%                                Gabriel Attal 6% 6%
+
+                                Teddy Riner 3%    3%                             Marine Tondelier 6% 6%
+                              Nathalie Arthaud 2% 2%                             Nathalie Arthaud 5% 6%
+                        Aucune de ces personnalités 24% 25%                Aucune de ces personnalités 35% 36%
+
+--- page 17 ---
+
+Notice YouGov pour L’internaute -Baromètre 11.2026 17
+
+      Questionnaire
+
+       [A tous] Parmi les personnalités suivantes, lesquelles correspondent le mieux à chacune des affirmations suivantes ?
+
+       Comprend la vie quotidienne et les difficultés
+                                                           Est crédible sur les dossiers économiques
+       des Français
+                               Echantillon Brut Redressé                          Echantillon Brut Redressé
+                                    N=   1007    1007                                   N=   1007    1007
+                               Marine Le Pen 31% 30%                              Marine Le Pen 24%  23%
+                            Jean-Luc Mélenchon 18% 19%                             David Lisnard 16% 15%
+                               David Lisnard 14% 14%                           Jean-Luc Mélenchon 14% 15%
+                            Raphaël Glucksmann 10% 10%                           Édouard Philippe 13% 13%
+                              Fabien Roussel 9%   9%                           Dominique de Villepin 11% 11%
+                              Bruno Retailleau 8% 8%                              Bruno Retailleau 10% 10%
+                               Éric Zemmour 8%    8%                             François Hollande 9% 9%
+                           Nicolas Dupont-Aignan 7% 7%                         Raphaël Glucksmann 9% 8%
+                              Édouard Philippe 7% 7%                                Gabriel Attal 7% 7%
+                           Dominique de Villepin 6% 6%                             Éric Zemmour 6%   6%
+                             François Hollande 6% 7%                          Nicolas Dupont-Aignan 5% 6%
+                                Gabriel Attal 6%  6%                              Fabien Roussel 4%  4%
+                              Marine Tondelier 6% 7%                             Marine Tondelier 3% 3%
+
+                                Teddy Riner 6%    6%                             Nathalie Arthaud 2% 2%
+                              Nathalie Arthaud 5% 6%                                Teddy Riner 2%   2%
+                        Aucune de ces personnalités 28% 28%                Aucune de ces personnalités 31% 31%
+
+--- page 18 ---
+
+Notice YouGov pour L’internaute -Baromètre 11.2026 18
+
+      Questionnaire
+
+       [A tous] Parmi les personnalités suivantes, lesquelles correspondent le mieux à chacune des affirmations suivantes ?
+
+       Est capable d’améliorer concrètement la vie         A la bonne posture à adopter face à la guerre
+       des Français                                        en Ukraine
+                               Echantillon Brut Redressé                          Echantillon Brut Redressé
+                                    N=   1007    1007                                   N=   1007    1007
+                               Marine Le Pen 29% 28%                              Marine Le Pen 22%  22%
+                               David Lisnard 15% 15%                               David Lisnard 11% 10%
+                            Jean-Luc Mélenchon 15% 16%                         Dominique de Villepin 11% 11%
+                            Raphaël Glucksmann 9% 9%                           Jean-Luc Mélenchon 11% 11%
+
+                              Édouard Philippe 8% 7%                           Raphaël Glucksmann 10% 10%
+                              Bruno Retailleau 7% 6%                             Édouard Philippe 10% 9%
+                             François Hollande 7% 7%                             François Hollande 9% 9%
+                           Dominique de Villepin 6% 6%                              Gabriel Attal 8% 7%
+                               Éric Zemmour 6%    6%                              Bruno Retailleau 7% 7%
+                                Gabriel Attal 5%  5%                          Nicolas Dupont-Aignan 5% 5%
+                           Nicolas Dupont-Aignan 5% 5%                            Fabien Roussel 4%  3%
+                              Fabien Roussel 4%   4%                             Marine Tondelier 4% 4%
+                              Marine Tondelier 4% 4%                               Éric Zemmour 4%   5%
+
+                              Nathalie Arthaud 3% 3%                                Teddy Riner 3%   3%
+                                Teddy Riner 3%    2%                             Nathalie Arthaud 1% 1%
+                        Aucune de ces personnalités 30% 30%                Aucune de ces personnalités 37% 38%
+
+--- page 19 ---
+
+Notice YouGov pour L’internaute -Baromètre 11.2026 19
+
+      Questionnaire
+
+       [A tous] Selon vous, pour lequel ou lesquels des cas suivants une primaire devrait-elle être organisée afin de désigner un
+       candidat commun  avant l’élection présidentielle de 2027 ?
+
+                              Echantillon Brut Redressé
+                                    N=   1007    1007
+
+                         Les candidats de gauche 19% 19%
+       Les candidats de droite, hors Rassemblement National et ses
+                                         19%     19%
+                                   alliés
+                Les candidats du bloc central et de la droite 21% 20%
+                       Les candidats du bloc central 11% 11%
+                 Aucune primaire ne devrait être organisée 28% 28%
+                               Je ne sais pas 28% 28%
+
+--- page 20 ---
+
+Notice YouGov pour L’internaute -Baromètre 11.2026 20
+
+      Questionnaire
+
+       Pour suivre la campagne de l'élection présidentielle de 2027, faites-vous confiance ou non à chacune des chaînes d'information
+
+       suivantes ?
+
+       Franceinfo                                          BFMTV
+
+                               Echantillon Brut Redressé                          Echantillon Brut Redressé
+                                    N=   1007    1007                                   N=   1007    1007
+                            Tout à fait confiance 12% 12%                       Tout à fait confiance 7% 6%
+                              Plutôt confiance 36% 36%                            Plutôt confiance 26% 25%
+                            Plutôt pas confiance 15% 16%                        Plutôt pas confiance 21% 21%
+                            Pas du tout confiance 22% 23%                      Pas du tout confiance 37% 38%
+            Je ne connais pas suffisamment cette chaîne p r p o o n u o r n m ce e r 14% 14% Je ne connais pas suffisamment cette chaîne p r p o o n u o r n m ce e r 10% 10%
+
+                              Net: Confiance 48% 48%                              Net: Confiance 33% 32%
+                            Net: Pas confiance 37% 38%                          Net: Pas confiance 58% 59%
+
+--- page 21 ---
+
+Notice YouGov pour L’internaute -Baromètre 11.2026 21
+
+      Questionnaire
+
+       Confiance accordée aux chaînes d’information pour suivre la campagne présidentielle
+
+       LCI                                                 CNews
+
+                               Echantillon Brut Redressé                          Echantillon Brut Redressé
+                                    N=   1007    1007                                   N=   1007    1007
+                            Tout à fait confiance 8% 8%                         Tout à fait confiance 13% 12%
+                              Plutôt confiance 31% 30%                            Plutôt confiance 20% 20%
+                            Plutôt pas confiance 18% 18%                        Plutôt pas confiance 13% 13%
+                            Pas du tout confiance 25% 26%                      Pas du tout confiance 41% 42%
+            Je ne connais pas suffisamment cette chaîne p r p o o n u o r n m ce e r 18% 18% Je ne connais pas suffisamment cette chaîne p r p o o n u o r n m ce e r 13% 13%
+
+                              Net: Confiance 40% 38%                              Net: Confiance 33% 31%
+                            Net: Pas confiance 42% 44%                          Net: Pas confiance 54% 55%
+
+--- page 22 ---
+
+Notice YouGov pour L’internaute -Baromètre 11.2026 22
+
+      Questionnaire
+
+       Confiance accordée aux chaînes d’information pour suivre la campagne présidentielle
+
+       France 24
+
+                               Echantillon Brut Redressé
+                                    N=   1007    1007
+                            Tout à fait confiance 9% 9%
+                              Plutôt confiance 30% 30%
+                            Plutôt pas confiance 14% 15%
+                            Pas du tout confiance 20% 20%
+            Je ne connais pas suffisamment cette chaîne pour me
+                                         27%     26%
+                                 prononcer
+                              Net: Confiance 39% 38%
+                            Net: Pas confiance 34% 35%
+
+--- page 23 ---
+
+Notice YouGov pour L’internaute -Baromètre 11.2026 23
+
+      Questionnaire
+
+       [A tous] Parmi les personnalités politiques suivantes, avec laquelle aimeriez-vous le plus partager un moment convivial autour
+
+       d’un café ou d’un apéritif ? Veuillez sélectionner une seule réponse.
+
+                               Echantillon Brut Redressé    [A tous] Pour la prochaine élection présidentielle, le fait qu’un(e)
+                                    N=   1007    1007
+                                                            candidat(e) ait été membre du gouvernement au cours des 10
+                               Marine Le Pen 17% 16%
+                                                            dernières années vous dissuaderait-il de voter pour lui/elle ?
+                            Jean-Luc Mélenchon 10% 11%
+                                                            Veuillez sélectionner une seule réponse.
+                               David Lisnard 7%   7%
+                             François Hollande 4% 4%
+                                                                                  Echantillon Brut Redressé
+                            Raphaël Glucksmann 4% 4%
+                                Teddy Riner 4%    4%                                    N=   1007    1007
+                           Dominique de Villepin 3% 3%                             Oui, beaucoup 37% 36%
+                              Fabien Roussel 3%   3%                                Oui, un peu 16%  17%
+                                Gabriel Attal 3%  3%                             Non, pas vraiment 21% 21%
+                              Marine Tondelier 3% 2%                              Non, pas du tout 15% 15%
+                              Édouard Philippe 3% 3%                               Je ne sais pas 11% 11%
+                               Éric Zemmour 3%    3%                                 Net: Oui 53%    53%
+                              Bruno Retailleau 2% 2%                                 Net: Non 36%    36%
+                           Nicolas Dupont-Aignan 2% 2%
+                              Nathalie Arthaud 1% 1%
+                            Aucune d’entre elles 27% 28%
+                               Je ne sais pas 6%  6%
+
+--- page 24 ---
+
+Contacts
+
+          Eva Pierrey
+          Research Executive
+          eva.pierrey@yougov.com
+
+          Adam Chauchefoin
+          Senior Research Executive
+          Adam.chauchefoin@yougov.com
+
+                                                         YouGov, 2026, all rights reserved. All materials contained herein are protected by copyright laws.
+                                                         Any storage, reproduction or distribution of such materials, in whole or in part, in any form without the prior written permission of YouGov is prohibited.
+                                                         This information (including any enclosures and attachments) is propriety and confidential and has been prepared for the exclusive use and benefit of the
+                                                         addressee(s) and solely for the purpose for which it is provided.
+                                                         We make no representations, warranties or guarantees, whether express or implied, that the information is accurate, complete or up to date. We exclude all
+                                                         implied conditions, warranties, representations or other terms that may apply and we will not be liable to you for any loss or damage, whether in contract, tort
+                                                         (including negligence), breach of statutory duty, or otherwise, even if foreseeable, arising under or in connection with use of or reliance on the information. We do
+                                                         not exclude or limit in any way our liability to you where it would be unlawful to do so.
+
+                                                                                                                                      13  novembre   2026
