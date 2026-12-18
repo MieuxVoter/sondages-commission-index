@@ -1,0 +1,391 @@
+# notice commission des sondages
+# source_pdf: archives/2026/decembre/10429-pres-le-piege-du-present-vardaxoglou-advisory-17-decembre.pdf
+# extraction: pdfplumber (layout=True)
+
+--- page 1 ---
+
+Notice              technique
+
+         « Le piège du  présent  »
+
+         9 décembre 2026
+
+         Sondage réalisé par Vardaxoglou Advisory pour le Cercle Hypérion, du 22 au 29 octobre 2026, auprès de 2 000
+         personnes représentatives de la population de France métropolitaine âgée de 18 ans et plus.
+
+         Notice déposée auprès de la Commission des sondages, auprès de laquelle elle peut être consultée.
+
+         Contact : contact@vardaxoglou-advisory.com
+
+                                                                                              Notice technique · Le piège du présent 01
+
+--- page 2 ---
+
+Article 3 de la loi du 19 juillet 1977
+
+         Fiche  technique     du  sondage
+
+         Organisme ayant réalisé le sondage Vardaxoglou Advisory
+
+         Commanditaire et acheteur Cercle Hypérion
+         Objet du sondage          Les priorités des Français pour le redressement du pays : industrie, souveraineté, énergie, éducation, famille, logement, finances publiques et retraites.
+
+         Nombre de personnes interrogées 2 000 personnes, constituant un échantillon représentatif de la population de France métropolitaine âgée de 18 ans et plus.
+
+         Dates de réalisation      Du 22 au 29 octobre 2026.
+         Méthode de sélection et composition de Méthode des quotas : sexe, âge, région (12 régions métropolitaines) et catégorie socioprofessionnelle de la personne interrogée. Pour les propositions testées en deux
+         l’échantillon             formulations, l’échantillon a été réparti au hasard en deux demi-échantillons de 1 000 personnes (A et B), chacun représentatif selon les mêmes quotas. Composition
+                                   de l’échantillon p. 4.
+
+         Conditions de l’interrogation Questionnaire auto-administré en ligne, auprès du panel en ligne Bilendi.
+         Critères de redressement  Redressement par calage sur marges sur le sexe, l’âge, la région, la catégorie socioprofessionnelle et la catégorie d’agglomération (données Insee). Poids compris entre
+                                   0,70 et 1,50. Structures brutes et redressées p. 4.
+
+         Non-réponse               À l’ensemble du sondage : seuls les questionnaires complets ont été retenus. À chaque question : la proportion de « Ne sait pas » et de « Ne souhaite pas répondre »
+                                   figure dans les résultats détaillés (p. 6 à 12).
+
+         Texte intégral des questions Questions publiées : p. 6 à 12, avec leurs résultats.
+
+                                                                                              Notice technique · Le piège du présent 02
+
+--- page 3 ---
+
+Limites d’interprétation
+
+         Marges    d’erreur
+
+         Tout sondage est affecté de marges d’erreur. Le tableau indique, au niveau de confiance de 95 %, l’intervalle dans lequel se situe la valeur réelle d’un pourcentage
+         observé, selon la taille de la base. Ces marges sont calculées par référence à la méthode aléatoire et données à titre indicatif pour un échantillon par quotas. Exemple :
+         un résultat de 50 % sur l’ensemble (n = 2 000) se situe entre 47,8 % et 52,2 %.
+
+         Taille de la base                 5 % ou 95 %     10 % ou 90 %    20 % ou 80 %     30 % ou 70 %     40 % ou 60 % 50 %
+
+         2 000 (ensemble)                      ±1,0            ±1,3             ±1,8             ±2,0            ±2,1    ±2,2
+         1 552 (base Q2)                       ±1,1            ±1,5             ±2,0             ±2,3            ±2,4    ±2,5
+
+         1 000 (demi-échantillon)              ±1,4            ±1,9             ±2,5             ±2,8            ±3,0    ±3,1
+
+         470 (18-34 ans)                       ±2,0            ±2,7             ±3,6             ±4,1            ±4,4    ±4,5
+         190 (sous-groupe)                     ±3,1            ±4,3             ±5,7             ±6,5            ±7,0    ±7,1
+
+         130 (sous-groupe)                     ±3,7            ±5,2             ±6,9             ±7,9            ±8,4    ±8,6
+
+         100 (sous-groupe)                     ±4,3            ±5,9             ±7,8             ±9,0            ±9,6    ±9,8
+
+         Marges en points de pourcentage.
+
+                                                                                              Notice technique · Le piège du présent 03
+
+--- page 4 ---
+
+Choix et composition de l’échantillon
+
+         Échantillon    brut  et échantillon    redressé
+
+         Critère                            n brut % brut % redressé Critère                       n brut  % brut    % redressé
+         Sexe                                                        Région
+
+         Femmes                             1 002   50,1     52,1    Auvergne-Rhône-Alpes           249     12,5         12,4
+         Hommes                              998    49,9     47,9    Bourgogne-Franche-Comté        86       4,3          4,3
+         Âge                                                         Bretagne                       109      5,5          5,3
+         18 à 29 ans                         322    16,1     17,4    Centre-Val de Loire            82       4,1          3,9
+
+         30 à 39 ans                         313    15,7     15,3    Grand Est                      161      8,1          8,5
+         40 à 49 ans                         307    15,4     15,6    Hauts-de-France                164      8,2          8,8
+         50 à 59 ans                         333    16,7     16,3    Île-de-France                  378     18,9         18,6
+         60 ans et plus                      725    36,3     35,4    Normandie                      107      5,4          5,1
+                                                                     Nouvelle-Aquitaine             194      9,7          9,6
+         Catégorie socioprofessionnelle
+         CSP+ (indépendants, cadres, prof. intermédiaires) 762 38,1 37,6 Occitanie                  183      9,2          9,5
+                                                                     Pays de la Loire               126      6,3          5,9
+         CSP− (employés, ouvriers)           542    27,1     26,1
+         Inactifs (retraités, chômeurs, étudiants, autres) 696 34,8 36,3 Provence-Alpes-Côte d'Azur 161      8,1          8,1
+         Catégorie d’agglomération (redressement uniquement)
+         Commune rurale                      376    18,8     21,0
+         2 000 à 19 999 hab.                 333    16,7     18,2
+
+         20 000 à 99 999 hab.                313    15,7     13,9
+         100 000 hab. et plus (hors agglo. parisienne) 645 32,3 30,6
+         Agglomération parisienne            333    16,7     16,3
+
+         Ensemble n = 2 000. Brut : avant redressement. Redressé : après calage sur marges (données Insee). La catégorie d’agglomération n’est pas un critère de quotas, seulement un critère de
+         redressement.
+                                                                                              Notice technique · Le piège du présent 04
+
+--- page 5 ---
+
+Souvenir de vote
+
+         Vote  au  premier    tour  de  l’élection  présidentielle     de 2022    : chiffres bruts   et redressés
+
+         P29
+         Pour qui avez-vous voté au premier tour de l’élection présidentielle d’avril 2022 ?
+         À tous (n = 2 000).
+         Réponses                                   n brut    % brut      % redressé
+
+         Nathalie Arthaud                             10        0,5           0,5
+         Philippe Poutou                              22        1,1           1,1
+         Fabien Roussel                               63        3,2           3,2
+         Jean-Luc Mélenchon                           213      10,7          10,6
+         Anne Hidalgo                                 44        2,2           2,2
+
+         Yannick Jadot                                69        3,5           3,4
+         Emmanuel Macron                              367      18,4          18,1
+         Jean Lassalle                                60        3,0           3,0
+         Valérie Pécresse                             79        4,0           3,9
+
+         Nicolas Dupont-Aignan                        49        2,5           2,5
+         Marine Le Pen                                407      20,4          20,5
+         Éric Zemmour                                 56        2,8           2,7
+         Vote blanc ou nul                            127       6,4           6,3
+
+         Je n’ai pas voté                             247      12,4          12,6
+         Ne se souvient plus / préfère ne pas dire    187       9,4           9,6
+         Total                                       2 000     100            100
+
+         Brut : avant redressement. Redressé : après redressement sociodémographique. Pourcentages arrondis séparément à une décimale : leur somme peut différer de 100. Le vote de 2022 n’est pas un
+         critère de redressement.
+                                                                                              Notice technique · Le piège du présent 05
+
+--- page 6 ---
+
+ARengnaerxde s·u rR leag Farradn scuer e lat cFhroainxc peo eutr c 2h0o2ix7 pour 2027
+         Résultats     détaillés    (1/7)
+
+         Q1                                                        Q23
+         Avec laquelle de ces deux opinions êtes-vous le plus d’accord ? Pour l’élection présidentielle de 2027, quel type de candidat préféreriez-vous ?
+         À tous (n = 2 000).                                       À tous (n = 2 000).
+         Réponses                                               %  Réponses                                               %
+
+         La France est un pays en déclin                       77,5 Un candidat qui prépare l’avenir (industrie, énergie, natalité), quitte à demander 35,6
+                                                                   des efforts sur le pouvoir d’achat dès maintenant
+         La France n’est pas un pays en déclin                 13,9
+                                                                   Un candidat qui protège d’abord le pouvoir d’achat immédiat, quitte à reporter les 37,8
+         Ne sait pas                                           8,6
+                                                                   grands investissements
+         Total                                                 100
+                                                                   Aucun des deux                                        15,1
+         Q2                                                        Ne sait pas                                           11,5
+         Et diriez-vous que ce déclin est…
+                                                                   Total                                                 100
+         À ceux qui jugent la France en déclin (n = 1 552).
+         Réponses                                               %
+         Irréversible                                          18,1
+         Pas irréversible : il est possible d’inverser la tendance 74,6
+         Ne sait pas                                           7,3
+         Total                                                 100
+         Rapporté à l’ensemble des Français : irréversible 14,0 % ; possible d’inverser la tendance
+         57,8 % ; ne sait pas 5,7 %.
+
+         Résultats en % pondérés, arrondis à une décimale : les totaux peuvent différer de 100 de 0,1 point.
+
+                                                                                                        Le piège du présent 2076
+
+--- page 7 ---
+
+APrnénoecxceu ·p aPtiroénosc ceut pparitoiornitsé set priorités
+         Résultats     détaillés    (2/7)
+
+         Q5A                                                       Q5B
+         Parmi les enjeux suivants, quels sont les trois qui vous préoccupent le plus à Parmi les grands thèmes suivants, quels sont les trois qui devraient être
+         titre personnel ?                                         prioritaires pour le prochain président de la République ?
+         À tous (n = 2 000). Trois réponses possibles ; total supérieur à 100 %. À tous (n = 2 000). Trois réponses possibles ; total supérieur à 100 %.
+         % de citations                                         %  % de citations                                         %
+
+         Les difficultés en termes de pouvoir d’achat (hausse des prix, salaires, impôts, etc.) 49,0 La souveraineté industrielle et technologique (production française, intelligence 37,2
+         L’avenir du système social (santé, retraites…)       33,8 artificielle, données)
+         Le niveau de la délinquance                          32,3 La réindustrialisation du pays (usines, emplois industriels, normes) 46,7
+         Les crises internationales (Ukraine, Proche-Orient…)  17,2 L’énergie et le nucléaire                            19,0
+         Le niveau de l’immigration                           23,0 L’éducation et la formation des talents               39,8
+
+         Le niveau de la dette et des déficits                34,6 La natalité et la politique familiale                 11,3
+         La protection de l’environnement (réchauffement climatique, biodiversité, 21,9 Le logement                      22,7
+         pollution, etc.)                                          Les finances publiques et la réduction du déficit     61,3
+         La montée des inégalités sociales                     17,4 Les retraites                                        34,4
+         L’avenir du système scolaire                          15,0 Ne sait pas                                          2,8
+         La menace terroriste                                  10,8 Sous-total : souveraineté industrielle et technologique ou réindustrialisation 64,7
+         Le taux de chômage                                    8,2 (sans double compte)
+         Les risques d’épidémies (Covid 19, grippe, etc.)      3,6
+
+         L’intégration des immigrés                            10,1
+         La perte de leadership technologique et industriel de la France 8,9
+         Ne sait pas                                            1,6
+
+         Résultats en % pondérés de personnes citant chaque réponse. « Inquiets pour leur pouvoir d’achat » : citent la première réponse de Q5A.
+
+                                                                                                        Le piège du présent 2087
+
+--- page 8 ---
+
+AMnenseuxrees · p Mrioersiutareirse sp,r rioertirtaaiirteess ,e rte dtréapiteenss eets dépenses
+         Résultats     détaillés    (3/7)
+
+         Q24C                                                      Q21
+         Parmi la liste suivante, quelles sont les mesures que le prochain président de la Pour assurer l’avenir financier du système de retraites, que faudrait-il faire
+         République devrait mettre en œuvre en priorité ?          en priorité ?
+         À tous (n = 2 000). Jusqu’à trois réponses possibles ; total supérieur à 100 %. À tous (n = 2 000).
+         % de citations                                         %  Réponses                                               %
+
+         Former beaucoup plus d’ingénieurs, de techniciens et d’apprentis pour l’industrie 46,3 Reculer l’âge de départ  33,4
+         Rendre l’enseignement des mathématiques plus exigeant au collège et au lycée 24,3 Augmenter les cotisations des actifs 15,0
+         Développer massivement l’apprentissage industriel    29,3 Baisser les pensions                                   6,2
+         Faciliter la venue en France de travailleurs étrangers très qualifiés 15,1 Aucune de ces propositions           31,6
+         Réduire les normes et les impôts qui pèsent sur les usines 25,8 Ne sait pas                                     13,8
+         Baisser les impôts de production des usines           15,0 Total                                                100
+         Accélérer les procédures et limiter les recours contre les grands projets industriels 12,3
+                                                                   Q22
+         et énergétiques
+                                                                   Si l’État devait augmenter ses dépenses, à qui la priorité devrait-elle aller ?
+         Assouplir le zéro artificialisation nette             5,8
+                                                                   À tous (n = 2 000).
+         Concentrer la réindustrialisation sur l’axe Marseille–Le Havre 8,4
+                                                                   Réponses                                               %
+         Protéger les grands ports comme infrastructures vitales 20,0
+         Automatiser massivement les ports français            8,7 Aux familles et à la jeunesse                         35,3
+         Ne souhaite pas répondre                              2,8 Aux retraités et à la gestion du grand âge            21,4
+         Ne sait pas                                           12,4 Ni l’un ni l’autre                                   28,2
+                                                                   Ne sait pas                                           15,1
+                                                                   Total                                                 100
+         Résultats en % pondérés, arrondis à une décimale. Q24C : jusqu’à trois réponses possibles, total supérieur à 100 %. Q21, Q22 : les totaux peuvent
+         différer de 100 de 0,1 point.
+
+                                                                                                        Le piège du présent 2098
+
+--- page 9 ---
+
+ASonunveexrea ·in Setoéu, vinedrauisntertiée, e itn pduosrttsrie et ports
+         Résultats     détaillés    (4/7)
+
+         Q6 et Q8 Dans quelle mesure êtes-vous d’accord ou pas d’accord avec chacune des affirmations suivantes ? À tous (n = 2 000).
+                                                                            Tout à        Plutôt Pas du
+                                                                              fait Plutôt   pas    tout Ne sait  Tota l Total pas
+         Proposition (texte intégral)                                     d’accord d’accord d’accord d’accord pas d’accord d’accord
+
+              « En matière de technologies de pointe (intelligence artificielle, robotique, cloud), l’État
+         Q6R1 devrait privilégier les commandes auprès des entreprises françaises plutôt qu’auprès 42,7 41,5 6,8 2,5 6,5 84,2 9,3
+              d’acteurs étrangers. »
+              « L’État et les entreprises publiques devraient être obligés d’héberger leurs données chez des
+         Q6R2                                                                35,9    41,1   10,6   2,9     9,5   77,0    13,5
+              acteurs français ou européens plutôt qu’américains, même s’ils sont moins performants. »
+              « Le président de la République devrait pouvoir prendre seul et rapidement les grandes
+         Q6R3                                                                10,7   21,9   30,8    29,5    7,1   32,7   60,3
+              décisions sur l’industrie et les technologies, quitte à se passer des consultations habituelles. »
+              « L’État devrait pouvoir bloquer en quelques jours le rachat d’une entreprise française
+         Q6R4                                                                35,8   38,8    9,4     4,1    11,9  74,6    13,5
+              stratégique par un acteur étranger. »
+              « Il faudrait simplifier les normes et les démarches administratives imposées aux usines, quitte
+         Q8R1                                                                25,4   35,1    19,4   11,7    8,4   60,6    31,0
+              à alléger certaines exigences environnementales. »
+              « Il faudrait raccourcir les délais pour contester en justice les projets d’usines, d’énergie et de
+         Q8R3                                                                20,4   35,6    19,5   11,5    13,1  55,9    31,0
+              logement, quitte à limiter les possibilités de recours des riverains et des associations. »
+              « Les ports français devraient s’automatiser davantage pour rester compétitifs face aux
+         Q8R6 grands ports mondiaux, même si cela transforme ou supprime une partie des métiers 19,2 39,3 21,2 6,5 13,8 58,5 27,7
+              portuaires actuels. »
+         Résultats en % pondérés.
+
+                                                                                                        Le piège du présent 3009
+
+--- page 10 ---
+
+AÉnnenregxiee, ·é dÉunceargtiioen, ,é rdeutrcaaittieosn e, tr eetnragaiteges mete netnsgagements
+         Résultats     détaillés    (5/7)
+
+         Q11, Q13, Q17 et Q27 Dans quelle mesure êtes-vous d’accord ou pas d’accord avec chacune des affirmations suivantes ? À tous (n = 2 000).
+                                                                            Tout à        Plutôt Pas du
+                                                                              fait Plutôt   pas    tout Ne sait  Tota l Total pas
+         Proposition (texte intégral)                                     d’accord d’accord d’accord d’accord pas d’accord d’accord
+
+               « La France devrait produire beaucoup plus d’électricité nucléaire pour en vendre à
+         Q11R2 ses voisins et attirer des entreprises, quitte à passer outre les oppositions locales aux 26,6 35,3 17,0 8,9 12,2 61,9 25,9
+               nouvelles centrales. »
+               « La France devrait former plus d’ingénieurs et de scientifiques, quitte à réduire les places
+         Q13R1                                                               31,0   43,0    12,0   4,4     9,7   73,9    16,4
+               dans les filières universitaires qui offrent peu d’emplois. »
+               « Il faudrait des programmes de mathématiques plus exigeants au lycée, quitte à réduire les
+         Q13R2                                                               21,2   36,6   23,2     8,1   10,9   57,8    31,3
+               heures consacrées à d’autres disciplines. »
+               « L’État devrait développer davantage l’apprentissage et les filières techniques industrielles,
+         Q13R3                                                               31,9   46,5    8,4    3,5     9,7   78,4    11,9
+               quitte à réorienter des moyens aujourd’hui consacrés aux filières universitaires générales. »
+               « La France devrait faciliter la venue d’ingénieurs, de scientifiques et de médecins étrangers
+         Q13R4                                                               21,3   40,7    17,6   9,9    10,5   62,0    27,5
+               qualifiés, avec un visa accéléré. »
+               « Il faudrait ne plus augmenter les pensions des retraités les plus aisés pour financer la garde
+         Q17R2                                                               16,0   30,8   22,0    21,4    9,9   46,8   43,4
+               gratuite des jeunes enfants. »
+               « Les candidats à la présidentielle devraient s’engager sur des objectifs chiffrés et vérifiables
+         Q27R1 (logements construits, réacteurs lancés, usines ouvertes, naissances) et accepter qu’un 38,1 42,4 6,0 2,2 11,3 80,4 8,2
+               organisme indépendant publie chaque année l’état de leur tenue. »
+         Résultats en % pondérés.
+
+                                                                                                        Le piège du présent 1301
+
+--- page 11 ---
+
+AExnpnéerxiee n·c Eexsp : édreieunxc feosr m: udleautxio fnosr m(1/u2la)tions (1/2)
+         Résultats     détaillés    (6/7)
+
+         Q6 et Q15 Dans quelle mesure êtes-vous d’accord ou pas d’accord avec chacune des affirmations suivantes ? Chaque version est posée à un demi-échantillon
+                représentatif (A ou B).
+                                                                            Tout à        Plutôt Pas du
+                                                                              fait Plutôt   pas    tout Ne sait  Tota l Total pas
+         Proposition (texte intégral)                                     d’accord d’accord d’accord d’accord pas d’accord d’accord
+
+                  « L’État devrait augmenter ses commandes militaires en intelligence artificielle auprès
+         Q6R6 · A des entreprises françaises, en les finançant par la suppression de certaines niches 27,0 41,6 10,5 7,1 13,8 68,6 17,6
+                  fiscales. » Demi-échantillon A (n = 1 000)
+                  « L’État devrait augmenter ses commandes militaires en intelligence artificielle auprès
+                  des entreprises françaises, en les finançant par la suppression de certaines niches fiscales
+         Q6R7 · B                                                            23,6   36,0    16,6   9,9    14,0   59,6   26,4
+                  (par exemple, la TVA réduite dans les restaurants ou sur les travaux de rénovation des
+                  logements). » Demi-échantillon B (n = 1 000)
+                  « L’État devrait aider plus les familles à payer le coût de leurs enfants, quitte à réduire
+         Q15R2 · A                                                           12,8   31,8   26,9    18,5    10,1  44,6   45,4
+                  certaines aides versées aux ménages sans enfant. » Demi-échantillon A (n = 1 000)
+                  « L’État devrait aider plus les familles à payer le coût de leurs enfants, quitte à
+         Q15R3 · B                                                            8,8   22,0   34,0    27,1    8,2   30,8    61,0
+                  augmenter légèrement les impôts. » Demi-échantillon B (n = 1 000)
+                  « L’État devrait garantir une place en crèche ou un mode de garde abordable à toute
+         Q15R4 · A famille, en le finançant par la réduction des aides perçues par des ménages sans 19,3 41,6 18,3 11,7 9,1 60,8 30,1
+                  enfant. » Demi-échantillon A (n = 1 000)
+                  « L’État devrait garantir une place en crèche ou un mode de garde abordable à
+         Q15R5 · B toute famille, en la finançant par une légère hausse d’impôts. » Demi-échantillon 13,3 32,7 27,1 17,9 9,0 46,0 45,0
+                  B (n = 1 000)
+         Résultats en % pondérés.
+
+                                                                                                        Le piège du présent 3121
+
+--- page 12 ---
+
+ADnénfeenxsee · e tD eéxfepnésriee nect eesx p: édreieunxc feosrm :u dlaetuiox nfos r(m2/u2la)tions (2/2)
+         Résultats     détaillés    (7/7)
+
+         Q7 À tous (n = 2 000).
+                                                                       Tout à fait Plutôt Plutôt Tout à fait Ne sait Tota l Tota l
+         Proposition (texte intégral)                                  favorable favorable opposé(e) opposé(e) pas favorable opposé
+
+             Certains estiment que l’intelligence artificielle et la robotique militaires deviennent des
+             armes aussi décisives que l’a été la dissuasion nucléaire. Dans la guerre russo-ukrainienne,
+         Q7  par exemple, les drones causent désormais la majorité des pertes au combat. Aujourd’hui, la 18,7 43,1 14,0 7,6 16,6 61,9 21,6
+             France consacre moins de 1 % de son budget militaire à ces technologies. Seriez-vous
+             favorable ou opposé(e) à ce que la France y consacre environ 10 % de son budget militaire ?
+         Q10 et Q12 Chaque version est posée à un demi-échantillon représentatif (A ou B).
+                                                                                           Non,      Non,
+                                                                        Oui,      Oui, probablement certainement
+         Proposition (texte intégral)                             certainement probablement pas       pas   Total oui Total non
+                 Accepteriez-vous l’implantation d’une grande usine à moins de 5 kilomètres
+         Q10A · A                                                       14,5     49,8      25,8       9,9      64,3      35,7
+                 de chez vous ? Demi-échantillon A (n = 1 000)
+                 Si elle créait plusieurs centaines d’emplois dans votre bassin de vie,
+         Q10B · B accepteriez-vous l’implantation d’une grande usine à moins de 5 kilomètres 15,6 55,0 22,4 7,0 70,6    29,4
+                 de chez vous ? Demi-échantillon B (n = 1 000)
+                 Accepteriez-vous la construction d’un réacteur nucléaire à moins de 20
+         Q12A · A                                                       11,6     33,7      30,7      24,1      45,2     54,8
+                 kilomètres de chez vous ? Demi-échantillon A (n = 1 000)
+                 En échange d’une réduction sur votre facture d’électricité, accepteriez-vous
+         Q12B · B la construction d’un réacteur nucléaire à moins de 20 kilomètres de chez 13,3 37,1 29,6 20,0 50,3      49,7
+                 vous ? Demi-échantillon B (n = 1 000)
+         Résultats en % pondérés.
+
+                                                                                                        Le piège du présent 3132
