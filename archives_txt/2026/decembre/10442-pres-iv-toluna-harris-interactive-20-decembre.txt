@@ -1,0 +1,2057 @@
+# notice commission des sondages
+# source_pdf: archives/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf
+# extraction: pdfplumber (layout=True)
+
+--- page 1 ---
+
+Intentions            de     vote       à   l’élection           présidentielle                2027
+
+     Etude  réalisée pour M6,  RTL et L’Express
+
+     21 décembre    2026
+
+     Notice technique à la Commission des sondages
+
+     Département Politique & Opinion
+
+--- page 2 ---
+
+Méthodologie                     d’enquête
+
+                                                                                                                                 2
+
+--- page 3 ---
+
+Méthodologie        d’enquête
+
+                      Terrain                               Échantillon                                Quotas
+
+        Enquête réalisée en ligne du 15 au 17                                            Méthode  des quotas et redressement
+                                                 Échantillon de 2 059 personnes
+        décembre   2026.                                                                 appliqués aux variables suivantes : sexe,
+                                                 inscrites sur les listes électorales, issu
+                                                                                         âge, catégorie socioprofessionnelle,
+                                                 d’un échantillon de 2 388 personnes,
+                                                                                         région de résidence de
+                                                 représentatif de la population
+                                                                                         l’interviewé(e) et comportement
+                                                 française âgée de 18 ans et plus.
+                                                                                         électoral aux élections antérieures.
+                  Aide à la lecture des résultats détaillés :
+                  • Les rappels sont issus des précédentes vagues du baromètre « Intentions de vote à l’élection présidentielle » réalisées pour M6 et RTL dans les
+                    mêmesconditionsméthodologiques.
+                  • Leschiffresprésentéssont exprimésenpourcentage.
+                  • Les intentions de vote mesurent un rapport de force à un moment donné. Elles ne peuvent en aucun cas être considérées comme étant
+                    prédictivesdesrésultatsduscrutin.
+                  • Pour rappel, tout sondage est affecté de marges d’erreur. La marge d’erreur des résultats d’ensemble s’établit, selon le score visé, entre plus
+                    ou moins 1,4 et 3,1 points. Aucune reprise de ce sondage ne peut être faite sans que soit reprise également la mention relative aux marges
+                    d’erreur.
+                  • Une noticepourcetteétudeestconsultablesurlesitedela Commissiondessondages:https://www.commission-des-sondages.fr/
+                  • Lors des reprises de ce sondage, merci de mentionner le nom de l’institut et du commanditaire « Toluna Harris Interactive pour M6, RTL et
+                    L’Express »
+
+                                                                                                                                 3
+
+--- page 4 ---
+
+Méthodologie          d’enquête
+
+    Les répondants à cette étude sont issus du panel propriétaire Toluna Harris Interactive.
+
+    Les panélistes Toluna ayant complété le questionnaire obtiennent des points cumulables pour une valeur inférieure à 1 euro.
+
+                                                                                                                                 4
+
+--- page 5 ---
+
+Intervalle    de   confiance
+
+     L’intervalle de confiance (parfois appelé «marge d’erreur »)permet de déterminer la confiance qui peut être attribuée à une valeur,en prenant en compte la valeur observée et la
+     taille de l’échantillon. Si le calcul de l’intervalle de confiance concerne les sondages réalisés avec la méthode aléatoire, il est communément admis qu’il est proche pour les
+     sondages réalisésaveclaméthodedesquotas.
+
+      Taille de l’échantillon   5% ou 95%        10% ou 90%      20% ou 80%       30% ou 70%      40% ou 60%         50%
+      100 interviews               4,4              6,0             8,0              9,2             9,8              10
+
+      200 interviews               3,1              4,3             5,7              6,5             6,9              7,1
+
+      300 interviews               2,5              3,5             4,6              5,3             5,7              5,8
+
+      400 interviews               2,2              3,0             4,0              4,6             4,9              5,0
+
+      500 interviews               2,0              2,7             3,6              4,1             4,4              4,5
+
+      600 interviews               1,8              2,4             3,3              3,8             4,0              4,1
+
+      800 interviews               1,5              2,1             2,8              3,2             3,4              3,5
+
+      1 000 interviews             1,4              1,8             2,5              2,9             3,0              3,1
+
+      2 000 interviews             1,0              1,3             1,8              2,1             2,2              2,3
+
+      3 000 interviews             0,8              1,1             1,5              1,7             1,8              1,8
+      4 000 interviews             0,7              0,9             1,3              1,5             1,6              1,6
+
+      6 000 interviews             0,6              0,8             1,1              1,3             1,4              1,4
+
+     Note de lecture :dans le cas d’un échantillon de 2 000 personnes, si le pourcentage mesuré est de 10%, la marge d’erreur est égale à 1,3.Il y a donc 95% de chances
+     quelepourcentageréelsoitcomprisentre8,7%et11,3%(plusou moins 1,3 point).
+
+                                                                                                                                 5
+
+--- page 6 ---
+
+Données       socio-démographiques
+
+                                               SEXE                        Brut          Redressé
+
+                                                           Un homme         49              48
+
+                                                          Une femme         51              52
+                                               ÂGE
+
+                                                            18 - 24 ans     11              10
+                                                            25 - 34 ans     16              15
+
+                                                            35 - 49 ans     26              25
+
+                                                            50 - 64 ans     27              25
+                                                          65 ans et plus    20              25
+
+                                         PCS DE L’INTERVIEWÉ(E)
+
+                                                                PCS+        27              29
+                                                                PCS-        29              29
+
+                                                              Inactifs      44              42
+
+                                              REGION
+                                                      Région Parisienne     19              19
+
+                                                              Nord-Est      23              22
+                                                           Nord-Ouest       22              23
+
+                                                               Sud-Est      25              25
+                                                            Sud-Ouest       11              11
+
+                                                                                                                                 6
+
+--- page 7 ---
+
+Données       politiques
+
+                       VOTE AU 1ER TOUR DE L’ÉLECTION PRÉSIDENTIELLE DE Bruts        Redressé
+
+                                        2022                     (Base ensemble)  (Base ensemble)
+
+                                                  Nathalie Arthaud     1                <1
+                                                   Philippe Poutou     1                <1
+
+                                                    Fabien Roussel     2                2
+                                               Jean-Luc Mélenchon     14                17
+
+                                                    Anne Hidalgo       2                1
+
+                                                    Yannick Jadot      3                3
+                                                Emmanuel Macron       18                21
+
+                                                  Valérie Pécresse     3                4
+
+                                             Nicolas Dupont-Aignan     2                2
+                                                    Marine Le Pen     26                18
+
+                                                     Éric Zemmour      2                5
+
+                                                     Jean Lassalle     2                2
+                                               Vous avez voté blanc    7                7
+
+                                                 Vous avez voté nul    2                2
+
+                                           Vous vous êtes abstenu(e)   6                6
+                           Vous n'étiez pas inscrit(e) sur les listes électorales 9     9
+
+                                                                                                                                 7
+
+--- page 8 ---
+
+Certitude      d’aller   voter    au  1er  tour
+
+                 CERTITUDE D’ALLER VOTER AU PREMIERTOUR DE L’ÉLECTION PRESIDENTIELLE DE 2027           Bruts      Redressés
+                                                                          Tout à fait certain(e) d'aller voter 70    71
+
+                 CERTITUDE D’ALLER VOTER AU PREMIERTOUR DE L’ÉLECTION PRESIDENTIELLE DE 2027 (note)
+                                                                Tout à fait décidé(e) à aller voter (note 10/10) 60  61
+
+                                                                                                                                 8
+
+--- page 9 ---
+
+Certitude      d’aller   voter    au  2nd  tour
+
+                 CERTITUDE D’ALLER VOTER AU SECOND TOUR DE L’ÉLECTION PRESIDENTIELLE DE 2027           Bruts      Redressés
+                                                                          Tout à fait certain(e) d'aller voter 72    73
+
+                 CERTITUDE D’ALLER VOTER AU SECOND TOUR DE L’ÉLECTION PRESIDENTIELLE DE 2027 (note)
+                                                                Tout à fait décidé(e) à aller voter (note 10/10) 61  62
+
+                                                                                                                                 9
+
+--- page 10 ---
+
+Proportion      de   répondants        ne   se  prononçant        pas   sur  chaque      question
+
+     Êtes-vousinscrit(e)surleslistesélectoralesfrançaises?
+       ▪ NSP = 0%
+
+     Si le premier tour de l’élection présidentielle avait lieu dimanche prochain, seriez-vous tout à fait certain(e), plutôt certain(e), plutôt pas certain(e) ou pas du tout
+     certain(e) d'aller voter ?
+       ▪ NSP = 0%
+
+     Et plus précisément sur une échelle de 1 à 10, dans quelle mesure seriez-vous décidé(e) à aller voter au premier tour de l’élection présidentielle ?
+       ▪ NSP = 0%
+
+     T1 –Hypothèse Gabriel Attal et Édouard Philippe
+     Parmi les candidats suivants, pour lequel y aurait-il le plus de chances que vous votiez si le premier tour de l’élection présidentielle avait lieu dimanche prochain ?
+       ▪ Vous voteriezblancou nul = 9%
+       ▪ Vous vousabstiendriez=3%
+       ▪ NSP = 0%
+
+     Etdiriez-vousquevousêtestoutà faitsûr(e)devotrechoixouquevouspourriezencorechangerd’avis?
+       ▪ NSP = 0%
+
+                                                                                                                                 10
+
+--- page 11 ---
+
+Proportion      de   répondants        ne   se  prononçant        pas   sur  chaque      question
+
+     T1 –Hypothèse Édouard Philippe
+     Parmi les candidats suivants, pour lequel y aurait-il le plus de chances que vous votiez si le premier tour de l’élection présidentielle avait lieu dimanche prochain ?
+       ▪ Vous voteriezblancou nul = 9%
+       ▪ Vous vousabstiendriez=3%
+       ▪ NSP = 0%
+
+     Etdiriez-vousquevousêtestoutà faitsûr(e)devotrechoixouquevouspourriezencorechangerd’avis?
+       ▪ NSP = 0%
+
+     T1 –Hypothèse Gabriel Attal
+     Parmi les candidats suivants, pour lequel y aurait-il le plus de chances que vous votiez si le premier tour de l’élection présidentielle avait lieu dimanche prochain ?
+       ▪ Vous voteriezblancou nul = 9%
+       ▪ Vous vousabstiendriez=4%
+       ▪ NSP = 0%
+
+     Etdiriez-vousquevousêtestoutà faitsûr(e)devotrechoixouquevouspourriezencorechangerd’avis?
+       ▪ NSP = 0%
+
+                                                                                                                                 11
+
+--- page 12 ---
+
+Proportion      de   répondants        ne   se  prononçant        pas   sur  chaque      question
+
+     Si le second tour de l’élection présidentielle avait lieu dimanche prochain, seriez-vous tout à fait certain(e), plutôt certain(e), plutôt pas certain(e) ou pas du tout
+     certain(e) d'aller voter ?
+       ▪ NSP = 0%
+
+     Et plus précisément sur une échelle de 1 à 10, dans quelle mesure seriez-vous décidé(e) à aller voter au second tour de l’élection présidentielle ?
+       ▪ NSP = 0%
+
+     T2 - Hypothèse Jean-Luc Mélenchon et Marine Le Pen
+     Parmi les candidats suivants, pour lequel y aurait-il le plus de chances que vous votiez si le second tour de l’élection présidentielle avait lieu dimanche prochain ?
+       ▪ Vous voteriezblancou nul = 25%
+       ▪ Vous vousabstiendriez=5%
+       ▪ NSP = 0%
+
+     Etdiriez-vousquevousêtestoutà faitsûr(e)devotrechoixouquevouspourriezencorechangerd’avis?
+       ▪ NSP = 0%
+
+     T2 - Hypothèse David Lisnard et Marine Le Pen
+     Parmi les candidats suivants, pour lequel y aurait-il le plus de chances que vous votiez si le second tour de l’élection présidentielle avait lieu dimanche prochain ?
+       ▪ Vous voteriezblancou nul = 25%
+       ▪ Vous vousabstiendriez=7%
+       ▪ NSP = 0%
+
+     Etdiriez-vousquevousêtestoutà faitsûr(e)devotrechoixouquevouspourriezencorechangerd’avis?
+       ▪ NSP = 0%
+
+                                                                                                                                 12
+
+--- page 13 ---
+
+Questionnaire
+
+                                                                                                                                 13
+
+--- page 14 ---
+
+Questionnaire
+
+     Êtes-vous inscrit(e) sur les listes électorales françaises ?
+     1.  Oui
+     2.  Non
+
+     Aux personnes inscrites sur les listes électorales
+       Si le premier tour de la prochaine élection présidentielle avait lieu dimanche prochain, seriez-vous tout à fait certain(e), plutôt certain(e), plutôt pas
+       certain(e) ou pas du tout certain(e) d'aller voter ?
+       1. Tout à fait certain(e)
+       2. Plutôt certain(e)
+
+       3. Plutôt pas certain(e)
+       4. Pas du tout certain(e)
+
+     Aux personnes inscrites sur les listes électorales
+       Et plus précisément, sur une échelle de 1 à 10, dans quelle mesure seriez-vous décidé(e)à aller voter au premier tour de l’élection présidentielle ?
+     1. 1 = Pas du tout décidé(e) à aller voter
+     2.  2
+     3.  3
+
+     4.  4
+     5.  5
+     6.  6
+     7.  7
+     8.  8
+     9.  9
+     10. 10 = Tout à fait décidé(e) à aller voter
+
+                                                                                                                                 14
+
+--- page 15 ---
+
+Questionnaire
+
+     Aux personnes inscrites sur les listes électorales
+     Parmi les candidats suivants, pour lequel y aurait-il le plus de chances que vous votiez si le premier tour de l’élection présidentielle avait lieu dimanche
+     prochain ?
+     1. Nathalie Arthaud
+     2. Jean-Luc Mélenchon
+     3. Fabien Roussel
+     4. Raphaël Glucksmann
+     5. Gabriel Attal
+     6. Édouard Philippe
+
+     7. Dominique de Villepin
+     8. David Lisnard
+     9. Bruno Retailleau
+     10.Nicolas Dupont-Aignan
+     11.Marine Le Pen
+     12.Éric Zemmour
+     13.Teddy Riner
+     14.Vous voteriez blanc
+     15.Vous voteriez nul
+
+     16.Vous vous abstiendriez
+
+     Aux personnes inscrites sur les listes électorales
+     Et diriez-vous que vous êtes tout à fait sûr(e) de votre choix ou que vous pourriez encore changer d’avis ?
+     1. Vous êtes tout à fait sûr(e) de votre choix
+     2. Vous pourriez encore changer d’avis
+
+                                                                                                                                 15
+
+--- page 16 ---
+
+Questionnaire
+
+     Présentation des 2 hypothèses de premier tour suivantes en rotation aléatoire
+
+     Aux personnes inscrites sur les listes électorales
+     Parmi les candidats suivants, pour lequel y aurait-il le plus de chances que vous votiez si le premier tour de l’élection présidentielle avait lieu dimanche
+     prochain ?
+     1. Nathalie Arthaud
+     2. Jean-Luc Mélenchon
+     3. Fabien Roussel
+     4. Raphaël Glucksmann
+
+     5. Édouard Philippe
+     6. Dominique de Villepin
+     7. David Lisnard
+     8. Bruno Retailleau
+     9. Nicolas Dupont-Aignan
+     10.Marine Le Pen
+     11.Éric Zemmour
+     12.Teddy Riner
+     13.Vous voteriez blanc
+
+     14.Vous voteriez nul
+     15.Vous vous abstiendriez
+
+     Aux personnes inscrites sur les listes électorales
+     Et diriez-vous que vous êtes tout à fait sûr(e) de votre choix ou que vous pourriez encore changer d’avis ?
+     1. Vous êtes tout à fait sûr(e) de votre choix
+     2. Vous pourriez encore changer d’avis
+
+                                                                                                                                 16
+
+--- page 17 ---
+
+Questionnaire
+
+     Aux personnes inscrites sur les listes électorales
+     Parmi les candidats suivants, pour lequel y aurait-il le plus de chances que vous votiez si le premier tour de l’élection présidentielle avait lieu dimanche
+     prochain ?
+     1. Nathalie Arthaud
+     2. Jean-Luc Mélenchon
+     3. Fabien Roussel
+     4. Raphaël Glucksmann
+
+     5. Gabriel Attal
+     6. Dominique de Villepin
+     7. David Lisnard
+     8. Bruno Retailleau
+     9. Nicolas Dupont-Aignan
+     10.Marine Le Pen
+     11.Éric Zemmour
+     12.Teddy Riner
+     13.Vous voteriez blanc
+
+     14.Vous voteriez nul
+     15.Vous vous abstiendriez
+
+     Aux personnes inscrites sur les listes électorales
+     Et diriez-vous que vous êtes tout à fait sûr(e) de votre choix ou que vous pourriez encore changer d’avis ?
+     1. Vous êtes tout à fait sûr(e) de votre choix
+     2. Vous pourriez encore changer d’avis
+
+                                                                                                                                 17
+
+--- page 18 ---
+
+Questionnaire
+
+     Aux personnes inscrites sur les listes électorales
+     Si la prochaine élection présidentielle en France avait lieu dimanche prochain, pourriez-vous voter pour chacune des personnalités suivantes ?
+     Échelle de réponse de 0 à 10
+     Présentation des items en rotation aléatoire
+     1. Nathalie Arthaud
+     2. Jean-Luc Mélenchon
+     3. Fabien Roussel
+
+     4. Raphaël Glucksmann
+     5. François Hollande
+     6. Gabriel Attal
+     7. Édouard Philippe
+     8. Dominique de Villepin
+     9. Xavier Bertrand
+     10.David Lisnard
+     11.Bruno Retailleau
+     12.Nicolas Dupont-Aignan
+
+     13.Marine Le Pen
+     14.Éric Zemmour
+     15.Teddy Riner
+
+                                                                                                                                 18
+
+--- page 19 ---
+
+Questionnaire
+
+     Aux personnes inscrites sur les listes électorales
+     Selon vous, quel candidat remportera l’élection présidentielle 2027 ?
+     1. Nathalie Arthaud
+     2. Jean-Luc Mélenchon
+     3. Fabien Roussel
+     4. Raphaël Glucksmann
+     5. Gabriel Attal
+
+     6. Édouard Philippe
+     7. Dominique de Villepin
+     8. David Lisnard
+     9. Bruno Retailleau
+     10.Nicolas Dupont-Aignan
+     11.Marine Le Pen
+     12.Éric Zemmour
+     13.Teddy Riner
+
+                                                                                                                                 19
+
+--- page 20 ---
+
+Questionnaire
+
+     Aux personnes inscrites sur les listes électorales
+       Si le second tour de la prochaine élection présidentielle avait lieu dimanche prochain, seriez-vous tout à fait certain(e), plutôt certain(e), plutôt pas
+       certain(e) ou pas du tout certain(e) d'aller voter ?
+       1. Tout à fait certain(e)
+       2. Plutôt certain(e)
+       3. Plutôt pas certain(e)
+       4. Pas du tout certain(e)
+
+     Aux personnes inscrites sur les listes électorales
+       Et plus précisément, sur une échelle de 1 à 10, dans quelle mesure seriez-vous décidé(e)à aller voter au second tour de l’élection présidentielle ?
+     1. 1 = Pas du tout décidé(e) à aller voter
+     2.  2
+     3.  3
+     4.  4
+     5.  5
+     6.  6
+     7.  7
+
+     8.  8
+     9.  9
+     10. 10 = Tout à fait décidé(e) à aller voter
+
+                                                                                                                                 20
+
+--- page 21 ---
+
+Questionnaire
+
+     Présentation des 6 hypothèses de second tour suivantesen rotation aléatoire
+
+     Aux personnes inscrites sur les listes électorales
+     Parmi les candidats suivants, pour lequel y aurait-il le plus de chances que vous votiez si le second tour de l’élection présidentielle avait lieu dimanche
+     prochain ?
+     1. Jean-Luc Mélenchon
+     2. Marine Le Pen
+     3. Vous voteriez blanc
+     4. Vous voteriez nul
+
+     5. Vous vous abstiendriez
+
+     Aux personnes inscrites sur les listes électorales
+     Et diriez-vous que vous êtes tout à fait sûr(e) de votre choix ou que vous pourriez encore changer d’avis ?
+     1. Vous êtes tout à fait sûr(e) de votre choix
+     2. Vous pourriez encore changer d’avis
+
+     Aux personnes inscrites sur les listes électorales
+     Parmi les candidats suivants, pour lequel y aurait-il le plus de chances que vous votiez si le second tour de l’élection présidentielle avait lieu dimanche
+
+     prochain ?
+     1. Gabriel Attal
+     2. Marine Le Pen
+     3. Vous voteriez blanc
+     4. Vous voteriez nul
+     5. Vous vous abstiendriez
+
+     Aux personnes inscrites sur les listes électorales
+     Et diriez-vous que vous êtes tout à fait sûr(e) de votre choix ou que vous pourriez encore changer d’avis ?
+     1. Vous êtes tout à fait sûr(e) de votre choix
+
+     2. Vous pourriez encore changer d’avis
+
+                                                                                                                                 21
+
+--- page 22 ---
+
+Questionnaire
+
+     Aux personnes inscrites sur les listes électorales
+     Parmi les candidats suivants, pour lequel y aurait-il le plus de chances que vous votiez si le second tour de l’élection présidentielle avait lieu dimanche
+     prochain ?
+     1. Édouard Philippe
+     2. Marine Le Pen
+     3. Vous voteriez blanc
+     4. Vous voteriez nul
+
+     5. Vous vous abstiendriez
+
+     Aux personnes inscrites sur les listes électorales
+     Et diriez-vous que vous êtes tout à fait sûr(e) de votre choix ou que vous pourriez encore changer d’avis ?
+     1. Vous êtes tout à fait sûr(e) de votre choix
+     2. Vous pourriez encore changer d’avis
+
+     Aux personnes inscrites sur les listes électorales
+     Parmi les candidats suivants, pour lequel y aurait-il le plus de chances que vous votiez si le second tour de l’élection présidentielle avait lieu dimanche
+
+     prochain ?
+     1. Raphaël Glucksmann
+     2. Marine Le Pen
+     3. Vous voteriez blanc
+     4. Vous voteriez nul
+     5. Vous vous abstiendriez
+
+     Aux personnes inscrites sur les listes électorales
+     Et diriez-vous que vous êtes tout à fait sûr(e) de votre choix ou que vous pourriez encore changer d’avis ?
+     1. Vous êtes tout à fait sûr(e) de votre choix
+
+     2. Vous pourriez encore changer d’avis
+
+                                                                                                                                 22
+
+--- page 23 ---
+
+Questionnaire
+
+     Aux personnes inscrites sur les listes électorales
+     Parmi les candidats suivants, pour lequel y aurait-il le plus de chances que vous votiez si le second tour de l’élection présidentielle avait lieu dimanche
+     prochain ?
+     1. Bruno Retailleau
+     2. Marine Le Pen
+     3. Vous voteriez blanc
+     4. Vous voteriez nul
+
+     5. Vous vous abstiendriez
+
+     Aux personnes inscrites sur les listes électorales
+     Et diriez-vous que vous êtes tout à fait sûr(e) de votre choix ou que vous pourriez encore changer d’avis ?
+     1. Vous êtes tout à fait sûr(e) de votre choix
+     2. Vous pourriez encore changer d’avis
+
+     Aux personnes inscrites sur les listes électorales
+     Parmi les candidats suivants, pour lequel y aurait-il le plus de chances que vous votiez si le second tour de l’élection présidentielle avait lieu dimanche
+
+     prochain ?
+     1. David Lisnard
+     2. Marine Le Pen
+     3. Vous voteriez blanc
+     4. Vous voteriez nul
+     5. Vous vous abstiendriez
+
+     Aux personnes inscrites sur les listes électorales
+     Et diriez-vous que vous êtes tout à fait sûr(e) de votre choix ou que vous pourriez encore changer d’avis ?
+     1. Vous êtes tout à fait sûr(e) de votre choix
+
+     2. Vous pourriez encore changer d’avis
+
+                                                                                                                                 23
+
+--- page 24 ---
+
+Questionnaire
+
+     Aux personnes inscrites sur les listes électorales
+     Diriez-vous que l’élection présidentielle de 2027 vous intéresse beaucoup, assez, pas vraiment ou pas du tout ?
+     1. Beaucoup
+     2. Assez
+     3. Pas vraiment
+     4. Pas du tout
+
+     Aux personnes inscrites sur les listes électorales
+     Quels sont tous les mots, toutes les idées qui vous viennent à l’esprit lorsque vous pensez à la prochaine élection présidentielle qui aura lieu en 2027 ?
+
+     Question ouverte, réponses spontanées
+
+                                                                                                                                 24
+
+--- page 25 ---
+
+Questionnaire
+
+     Aux personnes inscrites sur les listes électorales
+     Parmi la liste suivante, quels sont les thèmes qui vont le plus compter dans votre choix de vote au 1er tour de l’élection présidentielle ? 5 réponses possibles
+     Présentation des items en rotation aléatoire
+     1. L’emploi
+     2. Le pouvoir d’achat
+     3. La sécurité des personnes et des biens
+     4. L’immigration
+     5. L’éducation et la formation
+     6. La lutte contre les inégalités
+
+     7. L’Europe
+     8. L’environnement et le développement durable
+     9. Les impôts, la fiscalité
+     10.La lutte contre les déficits et la dette publique
+     11.La santé
+     12.La compétitivité des entreprises françaises
+     13.Les retraites
+     14.La politique étrangère de la France
+     15.La réforme des institutions
+
+     16.La moralisation de la vie politique
+     17.Les propositions de développement de référendum
+     18.La prise en charge des personnes âgées
+     19.La décentralisation
+     20.La lutte contre le terrorisme
+     21.L’égalité femmes-hommes
+     22.La guerre en Ukraine
+     23.Les tensions au Proche et Moyen Orient
+     24.L’accès au logement
+
+                                                                                                                                 25
+
+--- page 26 ---
+
+Questionnaire
+
+     Aux personnes inscrites sur les listes électorales
+     Plus précisément, diriez-vous que chacune des motivations suivantes va jouer beaucoup, assez, peu ou pas du tout dans votre choix de vote au premier
+     tour de l’élection présidentielle ?
+     Présentation des items en rotation aléatoire
+     1.  La notoriété de votre candidat(e)
+     2.  Le projet de votre candidat(e)
+     3.  La personnalité de votre candidat(e)
+     4.  La capacité de votre candidat(e) à rassembler
+     5.  Le bilan de votre candidat(e)
+
+     6.  L’honnêteté de votre candidat(e)
+     7.  La capacité de votre candidat(e) à porter des idées nouvelles
+     8.  La capacité de votre candidat(e) à porter l’image de la France à l’étranger
+     9.  La capacité de votre candidat(e) à parler de vos préoccupations
+     10. Le souhait d’empêcher un autre candidat de se qualifier pour le 2nd tour de l’élection présidentielle
+     11. La volonté de s’assurer que votre candidat(e) soit présent au 2nd tour
+     12. Le souhait que votre candidat(e) gagne l’élection présidentielle
+     13. L’expérience et le parcours de votre candidat(e)
+     14. Les valeurs de votre candidat(e)
+
+     15. Le parti ou mouvement politique de votre candidat(e)
+     16. Les personnes qui soutiennent votre candidat(e)
+     17. Le score de votre candidat(e) dans les sondages
+     18. Le souhait d’empêcher Jean-Luc Mélenchon de se qualifier pour le 2nd tour
+     19. Le souhait d’empêcher Marine Le Pen de se qualifier pour le 2nd tour
+     20. La capacité de votre candidat(e) à remporter l’élection présidentielle s’il se qualifiait au 2nd tour face à Jean-Luc Mélenchon
+     21. La capacité de votre candidat(e) à remporter l’élection présidentielle s’il se qualifiait au 2nd tour face à Marine Le Pen
+
+     1.  Beaucoup
+     2.  Assez
+
+     3.  Peu
+     4.  Pas du tout
+
+                                                                                                                                 26
+
+--- page 27 ---
+
+Questionnaire
+
+     A tous
+     Allez-vous parler avec votre famille de la campagne électorale pour l’élection présidentielle de 2027 lors des fêtes de fin d’année ?
+     1. Oui, certainement
+     2. Oui, probablement
+
+     3. Non, probablement pas
+     4. Non, certainement pas
+     5. Vous ne passez pas les fêtes de fin d’année avec votre famille
+
+     A ceux qui vont passer les fêtes de fin d’année avec leur famille
+     Allez-vous tenter de convaincre des membres de votre famille de voter pour un(e) candidat(e) en particulier ?
+     1. Oui, certainement
+     2. Oui, probablement
+     3. Non, probablement pas
+     4. Non, certainement pas
+
+     A ceux qui vont passer les fêtes de fin d’année avec leur famille
+     De laquelle des opinions suivantes vous sentez-vous le/la plus proche concernant les conversations politiques en famille ?
+     1. Vous appréciez ces discussions
+
+     2. Vous n’appréciez pas ces discussions
+     3. Cela vous indiffère
+
+     A tous
+
+     Selon vous, est-il possible que vous ne fréquentiez plus une personne de votre famille proche (parents, grands-parents, frères, sœurs, enfants, petits-
+     enfants…) en raison de leurs opinions politiques ?
+     1. Oui, cela vous est déjà arrivé
+
+     2. Oui, mais cela ne vous est pas encore arrivé
+     3. Non
+
+                                                                                                                                 27
+
+--- page 28 ---
+
+Résultats                     de
+
+                                                                                                 l’enquête
+
+--- page 29 ---
+
+Éléments                       de        contexte
+
+                                                                                                                                 29
+
+--- page 30 ---
+
+Pour  mémoire     : résultats de l’élection  présidentielle   de  2022
+
+                           Vote au 1er tour         % Exprimés                 Vote au 2nd tour         % Exprimés
+
+                          Nathalie Arthaud             0,6%                   Emmanuel Macron             58,6%
+
+                           Philippe Poutou             0,8%                     Marine Le Pen             41,4%
+
+                           Fabien Roussel              2,3%
+
+                         Jean-Luc Mélenchon            21,9%
+
+                            Anne Hidalgo               1,7%
+
+                           Yannick Jadot               4,6%
+
+                          Emmanuel Macron              27,9%
+                           Valérie Pécresse            4,8%
+
+                        Nicolas Dupont-Aignan          2,1%
+
+                            Marine Le Pen              23,1%
+
+                            Eric Zemmour               7,1%
+
+                            Jean Lassalle              3,1%
+
+     Source : ministère de l’Intérieur
+
+     En % de votes exprimés
+                                                                                                                                 30
+
+--- page 31 ---
+
+L’état             d’esprit                 des
+
+               Français                    concernant
+
+      l’élection                      présidentielle
+
+                                                                                                                                 31
+
+--- page 32 ---
+
+L’intérêt à l’égard de l’élection présidentielle de 2027
+
+                                                              48
+                   Intéressés par l’élection
+                présidentielle de 2027  : 81
+
+                                                  1
+
+                                                   5
+                                                                                             Beaucoup
+
+                                                                                             Assez
+                                                      13
+                                                                       33
+                                                                                             Pas vraiment
+                Pas intéressés par l’élection
+                                                                                             Pas du tout
+                présidentielle de 2027  : 18
+                                                                                             Ne se prononce  pas
+
+     Diriez-vousquel’électionprésidentiellede2027 vousintéressebeaucoup,assez,pasvraimentoupasdutout?
+     Base:Atous,en%
+
+                                                                                                                                 32
+
+--- page 33 ---
+
+L’intérêt à l’égard de l’élection présidentielle de 2027  – Évolutions
+
+                                                                                        83
+                                                                               82
+                          81                                                                     81      81
+         80                        80                         80
+                                            79       79               79
+                  77
+                                                                                                                    Intéressés
+
+                  22
+                                                     21
+                                            20                        20
+         19               18       19                         19                                 18      18         Pas intéressés
+                                                                               17
+                                                                                        16
+
+        28-30    25-27    7-8      18-19    8-10    22-24     5-8     19-21    3-5     18-19     2-3     15-17
+         avril   mai      juillet  août   septembre septembre octobre octobre novembre novembre décembre décembre
+        2026     2026     2026     2026     2026    2026     2026     2026     2026    2026     2026     2026
+
+     Diriez-vousquel’électionprésidentiellede2027 vousintéressebeaucoup,assez,pasvraimentoupasdutout?
+     Base:Atous,en%
+
+                                                                                                                                 33
+
+--- page 34 ---
+
+Évocations  spontanées    de l’élection présidentielle de 2027
+
+     Le nuage de mots est automatiquement généré à partir de l’exhaustivité des réponses spontanées à la question ouverte.
+     La taille d’un mot dans le visuel représente sa fréquence d’utilisation : le mot écrit en plus gros caractères est celui qui a été le plus utilisé par
+                                                                                              “
+     les sondés dans leurs réponses. L’emplacement d’un mot au sein du nuage n’a pas de signification particulière, pas plus que sa couleur.
+                                                                                                  « Un tournant décisif »
+
+                                                                                              “
+
+                                                                                                  « Une élection qui va être
+
+                                                                                                  compliquée »
+
+                                                                                              “
+
+                                                                                                  « Vivement le changement  »
+
+      Rappel 3-5 novembre  2026    Rappel 18-19 novembre  2026  Rappel  2-3 décembre 2026
+                                                                                              “
+
+                                                                                                  « Beaucoup  trop de candidats »
+
+     Quelssonttous lesmots, touteslesidéesquivousviennentàl’espritlorsquevouspensezàla prochaineélectionprésidentiellequiauralieuen2027 ?
+     Base:Atous,en%
+
+                                                                                                                                 34
+
+--- page 35 ---
+
+Intentions                      de         vote            pour
+
+         le      1er      tour           de        l’élection
+
+                     présidentielle                               2027
+
+                                                                                                                                 35
+
+--- page 36 ---
+
+Récapitulatif     – Intentions   de   vote   pour   le 1er tour  de  l’élection
+
+     présidentielle     de  2027
+
+                                Hypothèse                             Hypothèse                             Hypothèse
+                              Gabriel Attalet                      Édouard Philippe                         Gabriel Attal
+                             Édouard Philippe                   candidat unique du centre             candidat unique du centre
+
+               Nathalie Arthaud 1                               1                                 1
+            Jean-Luc Mélenchon      19                                19                                18
+
+                 Fabien Roussel 1                               2                                  2
+
+            Raphaël Glucksmann   10                                10                                 11
+
+                   Gabriel Attal 5                             Non testé                            6
+
+                Édouard Philippe 6                                8                              Non  testé
+
+            Dominique de Villepin 2                             2                                  2
+
+                  David Lisnard    17                                 18                                18
+
+                Bruno Retailleau 3                               3                                  4
+
+           Nicolas Dupont-Aignan 1                              1                                 1
+
+                  Marine Le Pen         31                                 31                                32
+
+                  Éric Zemmour 3                                 4                                  4
+                   Teddy Riner 1                                1                                 1
+
+                                                           Rappel : Les intentions de vote mesurent un rapport de force à un moment donné. Elles
+     Intentionsdevotepourle1er tourdel’électionprésidentielle
+                                                           ne peuvent en aucun cas être considérées comme étant prédictives des résultats du
+     Base:Auxinscritssurleslistesélectorales,en%desvotes exprimés
+                                                           scrutin. La marge d’erreur des résultats d’ensemble s’établit, selon le score visé, entre plus
+                                                           ou moins1,4et2,9points                                               36
+
+--- page 37 ---
+
+Intention  de  vote   au 1er tour  de  l’élection présidentielle
+     Hypothèse     Gabriel  Attal  et Édouard    Philippe
+
+                                                                                   Evolution 2-3 décembre 2026
+
+                                           Nathalie Arthaud 1
+                                                                                             =
+                                       Jean-Luc Mélenchon              19
+                                                                                            +2
+                                             Fabien Roussel 1
+                                                                                             =
+                                       Raphaël Glucksmann        10
+                                                                                             =
+                                              Gabriel Attal   5                              =
+
+                                           Édouard Philippe    6                             =
+
+                                       Dominique de Villepin 2                               =
+                                              David Lisnard           17                    +1
+
+                                           Bruno Retailleau  3                              -1
+
+                                      Nicolas Dupont-Aignan 1                                =
+
+                                             Marine Le Pen                     31            =
+
+                                              Éric Zemmour   3                              -2
+
+                                               Teddy Riner 1                                 =
+
+     Intentions de vote pour le 1er tour de l’élection présidentielle
+                                                           Rappel : Les intentions de vote mesurent un rapport de force à un moment donné. Elles
+     Base : Aux inscrits sur les listes électorales, certains d’aller voter et
+                                                           ne peuvent en aucun cas être considérées comme étant prédictives des résultats du
+     ayant exprimé une intention de vote, soit 1 347 personnes, en % des
+                                                           scrutin. La marge d’erreur des résultats d’ensemble s’établit, selon le score visé, entre plus
+     votes exprimés
+                                                           ou moins1,4et2,9points
+                                                                                                                                 37
+
+--- page 38 ---
+
+Intention  de  vote   au 1er tour  de  l’élection présidentielle   – Évolutions
+     Hypothèse     Gabriel  Attal  et Édouard    Philippe
+
+                                                                                                           Nathalie Arthaud
+                                                                    36
+                    35                 35        35       35
+                                                                                                           Jean-Luc Mélenchon
+        35                    33
+                                                                                                           Fabien Roussel
+                                                                             31        31       31
+                                                                                                           Marine Tondelier
+                                                                                                           Raphaël Glucksmann
+                                                                                                           Gabriel Attal
+
+                                                                                                           Édouard Philippe
+                                                                                                19
+                                                 18                 18       18                            Dominique de Villepin
+                                       17                 17                           17
+                    16        16
+                                                                                                           David Lisnard
+        16
+                    14        14       13        13       13                            16      17
+        14                                                                                                 Bruno Retailleau
+                                                                 11 11       11
+                    10                 10        10                              11    10       10         Nicolas Dupont-Aignan
+                              9
+        10           8        8                           12                   9
+                              7         7        7                  7                                      Marine Le Pen
+         8           6                                   6 6                           6         6
+         7                    5                                     6                            5
+                                        5       5 5                         4 4 4       5                  Éric Zemmour
+                     3 3      3          5                  5       4         3         5      3 3
+         2 2 4       1 2 2  2 1 2        3 22   2 1 2 2  2 2        2 22    1 1 1 1 1   1 2 1 4 1 2        Teddy Riner
+         1 1                             1                 1 1       1                  1     1 1 11
+          7-8      18-19     8-10     22-24      5-8     19-21      3-5     18-19      2-3      15-17
+          juillet  août    septembre septembre octobre  octobre  novembre  novembre décembre  décembre
+          2026     2026      2026      2026     2026      2026     2026      2026     2026      2026
+     Intentions de vote pour le 1er tour de l’élection présidentielle
+                                                           Jusqu’à la vague du 3-5 novembre
+     Base : Aux inscrits sur les listes électorales, , certains d’aller voter
+                                                           2026, Dominique de Villepin, David A partir de la vague du 2-3 décembre
+     et ayant exprimé une intention de vote, soit 1 347 personnes, en
+                                                            Lisnardet Teddy Riner n’étaient 2026, Marine Tondelier n’a plus été
+     % des votes exprimés                                   pas testés dans cette hypothèse. testée dans cette hypothèse.        38
+
+--- page 39 ---
+
+Reports   de  voix au  1er tour de  l’élection  présidentielle
+     Hypothèse     Gabriel  Attal  et Édouard    Philippe
+
+                                                      Vote au 1er tour de l’élection présidentielle 2022
+
+                                                  Jean-Luc           Emmanuel            Marine
+                                                 MÉLENCHON           MACRON              LE PEN
+
+                        Jean-Luc Mélenchon          81                  6                  1
+
+                        Raphaël Glucksmann           6                 14                  -
+
+                               Gabriel Attal         -                 11                  2
+
+                           Édouard Philippe          2                 15                  1
+
+                              David Lisnard          3                 37                  6
+
+                            Bruno Retailleau         1                  5                  1
+
+                              Marine Le Pen          1                  9                 86
+
+                              Éric Zemmour           -                  1                  3
+
+      Note de lecture : Parmi les électeurs d’Emmanuel Macron au 1er tour de l’élection présidentielle 2022 exprimant une intention de vote pour l’élection présidentielle
+      2027,15%auraientl’intentiondevoter pourÉdouardPhilippeau1ertourdanscetteconfiguration.
+
+     Intentions de vote pour le 1er tour de l’élection présidentielle
+     Base : Aux inscrits sur les listes électorales, , certains d’aller voter et ayant exprimé une intention de vote, soit 1 347 personnes, en % des votes exprimés
+
+                                                                                                                                 39
+
+--- page 40 ---
+
+Intention  de  vote   au 1er tour  de  l’élection présidentielle
+     Hypothèse     Édouard    Philippe
+
+                                                                                   Evolution 2-3 décembre 2026
+
+                                         Nathalie Arthaud 1
+                                                                                            =
+                                      Jean-Luc Mélenchon             19                     +1
+
+                                           Fabien Roussel  2                                =
+                                      Raphaël Glucksmann        10                          =
+
+                                         Édouard Philippe     8                             =
+
+                                     Dominique de Villepin 2                                =
+
+                                            David Lisnard            18                     +1
+
+                                          Bruno Retailleau 3                                -1
+
+                                    Nicolas Dupont-Aignan 1                                 =
+
+                                            Marine Le Pen                    31             -1
+
+                                            Éric Zemmour    4                               =
+
+                                              Teddy Riner 1                                 =
+
+                                                           Rappel : Les intentions de vote mesurent un rapport de force à un moment donné. Elles
+     Intentions de vote pour le 1er tour de l’élection présidentielle
+                                                           ne peuvent en aucun cas être considérées comme étant prédictives des résultats du
+     Base : Aux inscrits sur les listes électorales, certains d’aller voter et
+                                                           scrutin. La marge d’erreur des résultats d’ensemble s’établit, selon le score visé, entre plus
+     ayant exprimé une intention de vote, soit 1 345 personnes, en % des
+                                                           ou moins1,4et2,9points
+     votes exprimés
+                                                                                                                                 40
+
+--- page 41 ---
+
+Intention  de  vote   au 1er tour  de  l’élection présidentielle   – Évolutions
+     Hypothèse     Édouard    Philippe
+
+                                                                                                           Nathalie Arthaud
+                                                         36
+                                  35              35
+                          34              34                             34                                Jean-Luc Mélenchon
+                                                                 33
+          32                                                                             32
+                  31                                                             31              31        Fabien Roussel
+                                                                                                           Marine Tondelier
+                                                                                                           Raphaël Glucksmann
+                                                                                                           Édouard Philippe
+
+                          20                                                                               Dominique de Villepin
+          19      19                                                     19      19              19
+                                                  18     18                              18
+                                  17      17                     17                                        David Lisnard
+                          16
+                  14              17      17              17                              17     18        Bruno Retailleau
+                                                  16
+          12                                                     15
+          11      11      11                                             12      11                        Nicolas Dupont-Aignan
+                                                                                    11
+          10      10              10      10      10     10                              10      10
+                          8                       8              12       11                               Marine Le Pen
+                                  7       7               7       7               10      8       8
+          6       6                                                       9
+                                                                                                           Éric Zemmour
+                                          5       5
+          4               4       4                       4      5        5       4 4
+                                                                                     4
+                                                                                          44      4
+            4     33 2    2 3     33 3    33 3    2 3 2   2 3 2 4 2       2 3     2             2 2 3      Teddy Riner
+                                                                                           22
+          1 1       1     1 1     1       1       1       1     1 1 2     1 2     1 1     11
+                                                                  1       11       1       1    1 1 1
+                                                                                  1
+         28-30   25-27    7-8    18-19   8-10    22-24   5-8     19-21   3-5    18-19    2-3    15-17
+         avril   mai     juillet août  septembreseptembre octobre octobre novembre novembre décembredécembre
+         2026    2026    2026    2026    2026    2026    2026    2026    2026    2026    2026    2026
+     Intentions de vote pour le 1er tour de l’élection présidentielle
+                                                      Jusqu’à la vague du 5-8           A partir de la vague du 2-3
+     Base : Aux inscrits sur les listes électorales, , certains d’aller voter et Jusqu’à la vague du 3-5
+                                                      octobre 2026, Dominique            décembre 2026, Marine
+     ayant exprimé une intention de vote, soit 1 345 personnes, en % de Villepin et David novembre 2026, Teddy Tondelier n’a plus été
+                                                                       Riner n’était pas testé dans
+     des votes exprimés                               Lisnard n’étaient pas testés         testée dans cette                     41
+                                                                          cette hypothèse.
+                                                       dans cette hypothèse.                 hypothèse.
+
+--- page 42 ---
+
+Reports   de  voix au  1er tour de  l’élection  présidentielle
+     Hypothèse     Édouard    Philippe
+
+                                                      Vote au 1er tour de l’élection présidentielle 2022
+
+                                                  Jean-Luc           Emmanuel            Marine
+                                                 MÉLENCHON           MACRON              LE PEN
+
+                        Jean-Luc Mélenchon          81                  5                  1
+
+                        Raphaël Glucksmann           6                 16                  1
+
+                           Édouard Philippe          3                 20                  1
+
+                              David Lisnard          3                 37                  7
+
+                            Bruno Retailleau         1                  6                  1
+
+                              Marine Le Pen          2                  9                 84
+
+                              Éric Zemmour           1                  -                  4
+
+      Note de lecture : Parmi les électeurs d’Emmanuel Macron au 1er tour de l’élection présidentielle 2022 exprimant une intention de vote pour l’élection présidentielle
+      2027,20%auraientl’intentiondevoter pourÉdouardPhilippeau1ertourdanscetteconfiguration.
+
+     Intentions de vote pour le 1er tour de l’élection présidentielle
+     Base : Aux inscrits sur les listes électorales, , certains d’aller voter et ayant exprimé une intention de vote, soit 1 345 personnes, en % des votes exprimés
+
+                                                                                                                                 42
+
+--- page 43 ---
+
+Intention  de  vote   au 1er tour  de  l’élection présidentielle
+     Hypothèse     Gabriel  Attal
+
+                                                                                   Evolution 2-3 décembre 2026
+
+                                        Nathalie Arthaud 1
+                                                                                            =
+                                     Jean-Luc Mélenchon             18                      =
+
+                                          Fabien Roussel  2                                 =
+                                     Raphaël Glucksmann        11                           =
+
+                                            Gabriel Attal   6                               =
+
+                                    Dominique de Villepin 2                                 =
+
+                                           David Lisnard            18                      +1
+
+                                         Bruno Retailleau  4                                =
+
+                                   Nicolas Dupont-Aignan 1                                  =
+
+                                           Marine Le Pen                     32             -1
+
+                                           Éric Zemmour    4                                =
+
+                                             Teddy Riner 1                                  =
+
+     Intentions de vote pour le 1er tour de l’élection présidentielle
+                                                           Rappel : Les intentions de vote mesurent un rapport de force à un moment donné. Elles
+     Base : Aux inscrits sur les listes électorales, certains d’aller voter et ayant
+                                                           ne peuvent en aucun cas être considérées comme étant prédictives des résultats du
+     exprimé une intention de vote, soit 1 341 personnes, en % des votes
+                                                           scrutin. La marge d’erreur des résultats d’ensemble s’établit, selon le score visé, entre plus
+     exprimés
+                                                           ou moins1,4et2,9points
+                                                                                                                                 43
+
+--- page 44 ---
+
+Intention  de  vote   au 1er tour  de  l’élection présidentielle   – Évolutions
+     Hypothèse     Gabriel  Attal
+
+                                  37                                                                        Nathalie Arthaud
+                          36                      36     36
+                                          35                             35
+                                                                                                            Jean-Luc Mélenchon
+          33                                                     33                      33
+                  32                                                                             32
+                                                                                                            Fabien Roussel
+                                                                                 30
+                                                                                                            Marine Tondelier
+                                                                                                            Raphaël Glucksmann
+                                                                                                            Gabriel Attal
+                                                                                                            Dominique de Villepin
+                                                                         19      19
+                                                         18                              18   18 18         David Lisnard
+                                  17      17      17             17
+                       16 16
+               15 15                                                                                        Bruno Retailleau
+          14                      15      14                                              17
+          13                                     12       12      14                                        Nicolas Dupont-Aignan
+                                          12                             12      12
+                  1111    11      11              11     11                              11      11
+        12                                                                          11
+                                                                 10                                         Marine Le Pen
+                          9       9       9                             9 9
+          12
+                                                  10     10       8               7                         Éric Zemmour
+                  6                                                       6               6       6
+          5                               5       6               5
+         4 4      4       4                               5        5              5 5           4 4         Teddy Riner
+                  3      33      33       3       3       3               3       4       4 4
+          2       2               22      22      22      22      2 2     2        2 2    2       2 2
+          1       1       11      1       1       1       1                2
+                                                                 1 1 2    1 11    1 1     2 1   1 11
+                                                                                   1      1 1
+         28-30   25-27    7-8    18-19   8-10    22-24   5-8     19-21   3-5    18-19    2-3    15-17
+         avril   mai     juillet août  septembreseptembre octobre octobre novembre novembre décembredécembre
+         2026    2026    2026    2026    2026    2026    2026    2026    2026    2026    2026    2026
+     Intentions de vote pour le 1er tour de l’élection présidentielle
+                                                      Jusqu’à la vague du 5-8           A partir de la vague du 2-3
+     Base : Aux inscrits sur les listes électorales, , certains d’aller voter et Jusqu’à la vague du 3-5
+                                                      octobre 2026, Dominique            décembre 2026, Marine
+     ayant exprimé une intention de vote, soit 1 341 personnes, en % de Villepin et David novembre 2026, Teddy Tondelier n’a plus été
+                                                                       Riner n’était pas testé dans
+     des votes exprimés                               Lisnard n’étaient pas testés         testée dans cette                     44
+                                                                          cette hypothèse.
+                                                       dans cette hypothèse.                 hypothèse.
+
+--- page 45 ---
+
+Reports   de  voix au  1er tour de  l’élection  présidentielle
+     Hypothèse     Gabriel  Attal
+
+                                                     Vote au 1er tour de l’élection présidentielle 2022
+
+                                                 Jean-Luc          Emmanuel             Marine
+                                                MÉLENCHON           MACRON              LE PEN
+
+                       Jean-Luc Mélenchon          80                 5                   1
+
+                      Raphaël Glucksmann           6                  17                  1
+
+                              Gabriel Attal        1                  14                  2
+
+                             David Lisnard         3                  41                  5
+
+                           Bruno Retailleau        1                  7                   1
+                            Marine Le Pen          3                  10                 84
+
+                             Éric Zemmour          -                  1                   6
+
+      Note de lecture : Parmi les électeurs d’Emmanuel Macron au 1er tour de l’élection présidentielle 2022 exprimant une intention de vote pour l’élection présidentielle
+      2027,14%auraientl’intentiondevoter pourGabrielAttalau1er tourdanscetteconfiguration.
+
+     Intentions de vote pour le 1er tour de l’élection présidentielle
+     Base : Aux inscrits sur les listes électorales, , certains d’aller voter et ayant exprimé une intention de vote, soit 1 341 personnes, en % des votes exprimés
+
+                                                                                                                                 45
+
+--- page 46 ---
+
+Le potentiel électoral  des principales personnalités  politiques
+
+                                                                                                  Note     Rappel 2-3 Evolution vs.
+                                                                                                moyenne    décembre      2-3
+                                                                                                             2026     décembre
+             Marine Le Pen                 53                     12     9           26            4,1        4,3        -0,2
+
+              David Lisnard                 55                       19          14      12        3,5        3,5        =
+
+       Raphaël Glucksmann                      64                           20        9    7       2,8        2,7       +0,1
+
+        Jean-Luc Mélenchon                       70                          9    6     15         2,6        2,5       +0,1
+           Édouard Philippe                     66                           21         8   5      2,5        2,5        =
+
+           François Hollande                     68                           18       9    5      2,4        2,4        =
+
+            Bruno Retailleau                     69                            19       8   4      2,4        2,6        -0,2
+               Gabriel Attal                     69                            20        8   3     2,3        2,4        -0,1
+
+       Dominique de Villepin                      73                             18       6  3     2,0        2,0        =
+
+             Fabien Roussel                        76                              16     5  3     1,9        1,9        =
+
+            Xavier Bertrand                        74                             19      4  3     1,9        2,0        -0,1
+      Nicolas Dupont-Aignan                         77                             15     5  3     1,8        1,9        -0,1
+
+              Éric Zemmour                          79                             10   5   6      1,7        2,0        -0,3
+
+               Teddy Riner                           80                              14    3 3     1,6        1,7        -0,1
+           Nathalie Arthaud                          81                              13    3 3     1,5        1,5        =
+
+                           Notes de 0 à 3   Notes de 4 à 6    Notes de 7 à 8   Notes de 9 à 10
+     Si la prochaine élection présidentielle en France avait lieu dimanche prochain, pourriez-vous voter pour chacune des personnalités suivantes ? – Échelle de réponse
+     de0 à10
+     Base:Auxinscritssurleslistesélectorales,résultatsprésentésen%etenmoyenne
+
+                                                                                                                                 46
+
+--- page 47 ---
+
+Le pronostic  de victoire
+
+                                            Rappel 2-3 Evolution vs.
+                                            décembre  2-3 décembre               Symp. Les Symp.     Symp.                    Sans
+                                                                 Symp. LFI Symp. PS                         Symp. LR Symp. RN préférence
+                                              2026*       2026                   Ecologistes Renaissance Horizons
+                                                                                                                             partisane
+        Marine Le Pen                      41  43          -2      8       22      28       30        16      24      86 1     36 1
+         David Lisnard           22            16         +6       2       19       9       40  1     31      57 1     9       27
+
+   Jean-Luc Mélenchon          19              17         +2       83 1    26      31  1     6        8       4        1       13
+
+      Édouard Philippe  5                       6          -1      4       3        8        7        37 1    6        1       6
+
+   Raphaël Glucksmann   5                       5          =       -       20 1    10        1        -        -       1       5
+
+          Gabriel Attal 2                       4          -2      1       2        1       13        2        -       1       3
+
+          Teddy Riner 1                         2          -1      -       -        -        1        -        -       -       5
+
+       Bruno Retailleau 1                       2          -1      -       1        -        1        -       6        -       1
+
+         Éric Zemmour 1                         1          =       1       -        2        -        -        -       -       -
+
+        Fabien Roussel 1                       <1         +1       1       1        1        -        2       1        -       1
+
+      N. Dupont-Aignan 1                       <1         +1       -       -        2        -        -        -       1       1
+
+      Nathalie Arthaud 1                        1          =       -       1        3        -        1        -       -       1
+
+   Dominique de Villepin <1                     2          -2      -       5        5        1        3       2        -       1
+
+     Selonvous,quelcandidatremporteral’électionprésidentielle2027 ?
+     Base:Auxinscritssurleslistesélectorales,résultatsprésentésen%
+                                                               *Lors de la vague du 2-3 décembre 2026, Marine Candidat de
+                                                                                                                    Top 1        4477
+                                                                 Tondelier était testée dans cette question. référence
+
+--- page 48 ---
+
+Évolution du  pronostic de  victoire
+
+                        18-19 novembre 2026                2-3 décembre 2026                 15-17 décembre 2026
+
+       46
+         43
+            41
+
+                     22
+                         19    19
+                            17
+                   16
+                                   10
+                6                     6
+                                        5   5  5  5
+                                                        4      4
+                                                                         3
+                                                           2      2        2                                           2  2
+                                                      1             1         1   1  1 1   1     1        1   1  - 1
+                                                                                              -      - -                     -
+        Marine   David   Jean-Luc  Édouard  Raphaël    Gabriel  Teddy    Bruno    Éric      Fabien Nicolas     Nathalie Dominique
+        Le Pen   Lisnard Mélenchon Philippe Glucksmann Attal    Riner    Retailleau Zemmour Roussel Dupont-Aignan Arthaud de Villepin
+     Selonvous,quelcandidatremporteral’électionprésidentielle2027 ?
+                                                                                A partir de la vague du 15-17 décembre
+     Base:Auxinscritssurleslistesélectorales,résultatsprésentésen%
+                                                                                  2026, Marine Tondelier n’a plus été
+                                                                                    testée dans cette question.                  48
+
+--- page 49 ---
+
+Intentions                      de         vote            pour
+
+        le     2nd        tour           de        l’élection
+
+                     présidentielle                               2027
+
+                                                                                                                                 49
+
+--- page 50 ---
+
+Récapitulatif     – Intentions   de   vote   pour   le 2nd tour  de   l’élection
+
+     présidentielle     de  2027
+
+                   Hypothèse     Marine   Le Pen                                  Hypothèse     Marine   Le Pen
+                    et Jean-Luc    Mélenchon                                            et David   Lisnard
+
+            Jean-Luc
+                                         34                                 David Lisnard                         50
+           Mélenchon
+
+         Marine Le Pen                                  66                 Marine Le Pen                          50
+
+                                                           Rappel : Les intentions de vote mesurent un rapport de force à un moment donné. Elles
+     Intentions de vote pour le 2nd tour de l’élection présidentielle
+                                                           ne peuvent en aucun cas être considérées comme étant prédictives des résultats du
+     Base : Aux inscrits sur les listes électorales, en % des votes exprimés
+                                                           scrutin. La marge d’erreur des résultats d’ensemble s’établit, selon le score visé, entre plus
+                                                           ou moins2,9et3,1points                                               50
+
+--- page 51 ---
+
+Intention  de  vote   au 2nd  tour de  l’élection  présidentielle
+     Hypothèse     Marine   Le Pen  et  Jean-Luc   Mélenchon
+
+                                                                                                Evolution 2-3 décembre 2026
+
+                    Jean-Luc  Mélenchon                           34                                     +3
+
+                           Marine Le Pen                                               66                -3
+
+                                                            Rappel : Les intentions de vote mesurent un rapport de force à un moment donné. Elles
+     Intentions de vote pour le 1er tour de l’élection présidentielle ne peuvent en aucun cas être considérées comme étant prédictives des résultats du
+     Base : Aux inscrits sur les listes électorales, certains d’aller voter et ayant scrutin.La marged’erreurdesrésultatsd’ensembles’établitentreplusoumoins2,9 points.
+     exprimé une intention de vote, soit 1 135 personnes, en % des votes
+     exprimés
+
+                                                                                                                                 51
+
+--- page 52 ---
+
+Intention  de  vote   au 2nd  tour de  l’élection  présidentielle  – Évolutions
+     Hypothèse     Marine   Le Pen  et  Jean-Luc   Mélenchon
+
+                                                               70
+                                             69                                           69
+                            68                                          68
+          67       67                67               67
+                                                                                                  66
+                                                                                 65
+                                                                                                           Marine Le Pen
+
+                                                                                                           Jean-Luc Mélenchon
+                                                                                 35
+                                                                                                  34
+          33       33                33               33
+                            32                                          32
+                                             31                                           31
+                                                               30
+
+         25-27     7-8     18-19    8-10     22-24    5-8     19-21     3-5     18-19    2-3     15-17
+          mai     juillet  août   septembre septembre octobre octobre novembre novembre décembre décembre
+          2026    2026     2026     2026     2026     2026    2026     2026     2026     2026     2026
+     Intentions de vote pour le 1er tour de l’élection présidentielle
+     Base : Aux inscrits sur les listes électorales, , certains d’aller voter et ayant exprimé une intention de vote, soit 1 135 personnes, en % des votes exprimés
+
+                                                                                                                                 52
+
+--- page 53 ---
+
+Reports   de  voix au  2nd tour  de  l’élection  présidentielle
+     Hypothèse     Marine   Le Pen  et  Jean-Luc   Mélenchon
+
+                                                      Intention de vote au 1er tour de l’élection présidentielle 2027
+                                                        Hypothèse Gabriel Attal et Édouard Philippe candidats
+
+                                               Jean-Luc   Raphaël    Gabriel   Édouard    David      Marine
+                                             MÉLENCHON  GLUCKSMANN   ATTAL     PHILIPPE   LISNARD    LE PEN
+
+                         Jean-Luc Mélenchon      94        32         13         11         8          1
+
+                               Marine Le Pen     2          8         37         29        48         99
+
+                              N’exprime pas
+
+                           d’intention de vote
+                                                 4         60         50         60        44          1
+                           (vote blanc, nul ou
+                                 abstention)
+
+      Note de lecture : Parmi les Français exprimant une intention de vote pour Raphaël Glucksmann au 1er tour de l’élection présidentielle 2027, 32% auraient l’intention
+      devoterpourJean-LucMélenchon au2nd tourdanscetteconfiguration.
+
+     Intentions de vote pour le 1er tour de l’élection présidentielle
+     Base : Aux inscrits sur les listes électorales, , certains d’aller voter et ayant exprimé une intention de vote, soit 1 135 personnes, en % des votes exprimés
+
+                                                                                                                                 53
+
+--- page 54 ---
+
+Intention  de  vote   au 2nd  tour de  l’élection  présidentielle
+     Hypothèse     Marine   Le Pen  et  David  Lisnard
+
+                                                                                                Evolution 2-3 décembre 2026
+
+                            David Lisnard                                    50
+                                                                                                         =
+
+                           Marine Le Pen                                     50                          =
+
+                                                            Rappel : Les intentions de vote mesurent un rapport de force à un moment donné. Elles
+     Intentions de vote pour le 1er tour de l’élection présidentielle ne peuvent en aucun cas être considérées comme étant prédictives des résultats du
+     Base : Aux inscrits sur les listes électorales, certains d’aller voter et ayant scrutin.La marged’erreurdesrésultatsd’ensembles’établitentreplusoumoins3,1 points.
+     exprimé une intention de vote, soit 1 103 personnes, en % des votes
+     exprimés
+
+                                                                                                                                 54
+
+--- page 55 ---
+
+Reports   de  voix au  2nd tour  de  l’élection  présidentielle
+     Hypothèse     Marine   Le Pen  et  David  Lisnard
+
+                                                      Intention de vote au 1er tour de l’élection présidentielle 2027
+                                                        Hypothèse Gabriel Attal et Édouard Philippe candidats
+
+                                               Jean-Luc   Raphaël    Gabriel   Édouard    David      Marine
+                                             MÉLENCHON  GLUCKSMANN   ATTAL     PHILIPPE   LISNARD    LE PEN
+
+                               David Lisnard     24        34         59         59        97          3
+
+                               Marine Le Pen     6          6         17         14         2         95
+
+                              N’exprime pas
+
+                           d’intention de vote
+                                                 70        60         24         27         1          2
+                           (vote blanc, nul ou
+                                 abstention)
+
+      Note de lecture : Parmi les Français exprimant une intention de vote pour Raphaël Glucksmann au 1er tour de l’élection présidentielle 2027, 34% auraient l’intention
+      devoterpourDavidLisnardau2nd tourdanscetteconfiguration.
+
+     Intentions de vote pour le 1er tour de l’élection présidentielle
+     Base : Aux inscrits sur les listes électorales, , certains d’aller voter et ayant exprimé une intention de vote, soit 1 103 personnes, en % des votes exprimés
+
+                                                                                                                                 55
+
+--- page 56 ---
+
+Qualification                             du         vote
+
+       au        1er      tour           de        l’élection
+
+                                      présidentielle
+
+                                                                                                                                 56
+
+--- page 57 ---
+
+Les thèmes   qui comptent   le plus dans le choix de vote  à l’élection
+
+     présidentielle de  2027
+
+                                                   Rappel 2-3 décembre 2026                                  Rappel 2-3 décembre 2026
+
+              Le pouvoir d’achat                   53      59                      L’accès au logement   13          13
+
+                      La santé                41           41                      La guerre en Ukraine  13          12
+
+                  L’immigration            33              38                  L’égalité femmes-hommes   11          9
+
+             Les impôts, la fiscalité      32              26                               L’Europe    10           10
+
+                    Les retraites         31               30                   La réforme des institutions 9        9
+
+      La lutte contre les déficits et la
+                                         27                28
+                 dette publique                                         La politique étrangère de la France 9        9
+     La sécurité des personnes et des
+                                        26                 25              La compétitivité des entreprises
+                         biens                                                                          9            8
+                                                                                           françaises
+                      L’emploi          25                 22             La prise en charge des personnes
+                                                                                                        9            8
+                                                                                              âgées
+        L’éducation et la formation    22                  20
+                                                                          La moralisation de la vie politique 8      7
+        La lutte contre les inégalités 16                  16             Les tensions au Proche et Moyen
+                                                                                                      4              4
+                                                                                              Orient
+        La lutte contre le terrorisme 15                   14           Les propositions de développement
+                                                                                                      4              4
+                                                                                       de référendum
+            L’environnement et le
+                                    14                     15
+          développement durable                                                     La décentralisation 2            2
+     Parmilalistesuivante,quelssontlesthèmesquivontlepluscompterdansvotrechoixdevoteau1ertourdel’électionprésidentielle?
+     5 réponsespossibles
+     Base:Auxinscritssurleslistesélectorales,en%
+                                                                                                                                 57
+
+--- page 58 ---
+
+Les thèmes   qui comptent    le plus dans le choix de  vote  à l’élection présidentielle
+     de  2027 – Évolution des  7 principaux thèmes
+
+      28-30 avril 2026     25-27 mai 2026       7-8 juillet 2026     18-19 août 2026      8-10 septembre 2026   22-24 septembre 2026
+
+      5-8 octobre 2026     19-21 octobre 2026   3-5 novembre 2026    18-19 novembre 2026  2-3 décembre 2026     15-17 décembre 2026
+
+                5959
+               58
+          565656
+     53  54        53
+   52   52
+      50
+                       44
+                        43
+                     41   42        4141
+                             4040 40     4040
+                           39    38         39    38  38
+                                       37
+                               36              36  3636
+                                             35
+                                                34     33         33     32
+                                                          31  31
+                                                               30
+                                                                 31
+                                                                     30
+                                                                                31
+                                                                                 30
+                                                                                   31
+                                                                                    3030
+                                                                                         3130 31                    31
+                                                           2828     28 29
+                                                                        26
+                                                                            2828 29    29
+                                                                                              25    262626
+                                                                                                        28
+                                                                                                         26
+                                                                                                           282827 282828
+                                                                                                                      2727 25
+                                                                                                                          28
+                                                                                                                           26 2525 26
+                                                                                                 2424
+                                                                                               23
+      Lepouvoird’achat     La santé         L’immigration  Les impôts, la fiscalité Les retraites La lutte contre les déficits La sécurité des personnes
+                                                                                              et la dette publique et des biens
+     Parmilalistesuivante,quelssontlesthèmesquivontlepluscompterdansvotrechoixdevoteau1ertourdel’électionprésidentielle?
+     5 réponsespossibles
+     Base:Auxinscritssurleslistesélectorales,en%
+                                                                                                                                 58
+
+--- page 59 ---
+
+Top  5 des thèmes  qui comptent    le plus dans le choix de vote  à l’élection
+     présidentielle de  2027
+
+     Selon  la proximité politique
+
+                     Sympathisants                          Sympathisants                             Sympathisants
+
+                                                                                          L'environnement et le
+       Le pouvoir d'achat         51               Le pouvoir d'achat        56                                      51
+                                                                                         développement durable
+
+               La santé         44                        La santé          49                      La santé         48
+
+        La lutte contre les
+                               38                       Les retraites     43                 Le pouvoir d'achat     43
+           inégalités
+                                                    L'éducation et la                         La lutte contre les
+               L'emploi        37                                        33                                        37
+                                                       formation                                 inégalités
+
+                                                                                              L'éducation et la
+            Les retraites    30                  Les impôts, la fiscalité 30                                     29
+                                                                                                 formation
+
+     Parmi la liste suivante, quels sont les thèmes qui vont le plus compter dans votre choix de vote au 1er tour de l’élection présidentielle ? - 5 réponses possibles
+     Base : Aux inscrits sur les listes électorales, en %
+
+                                                                                                                                 59
+
+--- page 60 ---
+
+Top  5 des thèmes  qui comptent    le plus dans le choix de vote  à l’élection
+     présidentielle de  2027
+
+     Selon  la proximité politique
+
+                     Sympathisants                          Sympathisants                             Sympathisants
+
+           Le pouvoir d'achat       50            Le pouvoir d'achat        53                L'immigration         61
+
+           La lutte contre les
+           déficits et la dette    46            Les impôts, la fiscalité  48            Le pouvoir d'achat         58
+               publique
+
+         Les impôts, la fiscalité 32                  L'immigration        46                  Les retraites    36
+
+                                                   La lutte contre les
+           La sécurité des
+                                31                 déficits et la dette  37             Les impôts, la fiscalité 34
+        personnes et des biens
+                                                      publique
+            L'éducation et la                      La sécurité des                        La sécurité des
+                               27                                        36                                    33
+               formation                        personnes et des biens                 personnes et des biens
+
+     Parmi la liste suivante, quels sont les thèmes qui vont le plus compter dans votre choix de vote au 1er tour de l’élection présidentielle ? - 5 réponses possibles
+     Base : Aux inscrits sur les listes électorales, en %
+
+                                                                                                                                 60
+
+--- page 61 ---
+
+Les motivations   qui joueront  dans  le choix de  vote  à l’élection présidentielle de
+     2027                                          Rappel 2-3 décembre 2026
+                                                                                                                 Rappel 2-3 décembre 2026
+
+           Le projet de votre candidat(e)             63    63  La capacité de votre candidat(e) à rassembler   49       51
+
+                                                                      La personnalité de votre candidat(e)     48        48
+         L’honnêteté de votre candidat(e)             62    61
+                                                                La capacité de votre candidat(e) à remporter
+                                                                 l’élection présidentielle s’il se qualifiait au 2nd 45  45
+      Le souhait que votre candidat(e) gagne
+                                                     61     61               tour face à Marine Le Pen
+                l’élection présidentielle
+                                                                 Le souhait d’empêcher un autre candidat de
+                                                                    se qualifier pour le 2nd tour de l’élection 43       45
+          Les valeurs de votre candidat(e)           61     60                      présidentielle
+                                                                   Le parti ou mouvement politique de votre
+                                                                                                             42
+                                                                                     candidat(e)                         42
+  La volonté de s’assurer que votre candidat(e)
+                                                    57      59
+               soit présent au 2nd tour
+                                                                      L’expérience et le parcours de votre
+                                                                                                             41          40
+                                                                                     candidat(e)
+  La capacité de votre candidat(e) à parler de
+                                                    56      57
+                  vos préoccupations
+                                                                           Le bilan de votre candidat(e)    40           40
+  La capacité de votre candidat(e) à remporter
+   l’élection présidentielle s’il se qualifiait au 2nd 55   56
+                                                                  Le souhait d’empêcher Marine Le Pen de se
+          tour face à Jean-Luc Mélenchon                                                                    40           40
+                                                                              qualifier pour le 2nd tour
+  La capacité de votre candidat(e) à porter des
+                                                   53       56
+                     idées nouvelles                                    La notoriété de votre candidat(e) 32
+                                                                                                                         33
+   Le souhait d’empêcher Jean-Luc Mélenchon
+            de se qualifier pour le 2nd tour      51        55         Les personnes qui soutiennent votre 31            33
+                                                                                     candidat(e)
+    La capacité de votre candidat(e) à porter                        Le score de votre candidat(e) dans les
+                                                  50        51                                          28               29
+          l’image de la France à l’étranger                                           sondages
+     Plus précisément, diriez-vous que chacune des motivations suivantes va jouer beaucoup, assez, peu ou pas du tout dans votre choix de vote au premier tour de
+     l’électionprésidentielle?
+     Base:Auxinscritssurleslistesélectorales,en%de«Beaucoup»
+                                                                                                                                 61
+
+--- page 62 ---
+
+Top  5 des motivations  qui joueront dans  le choix de vote  à l’élection présidentielle
+     de  2027
+
+     Selon  la proximité politique
+
+                     Sympathisants                          Sympathisants                             Sympathisants
+
+            Le souhait que votre
+                                                   L’honnêteté de votre                     L’honnêteté de votre
+            candidat(e) gagne           73                                    69                                      62
+                                                      candidat(e)                              candidat(e)
+           l’élection présidentielle
+        La volonté de s’assurer que                                                      Le souhait d’empêcher
+                                                    Les valeurs de votre
+          votre candidat(e) soit        73                                    69        Marine Le Pen de se qualifier 58
+                                                      candidat(e)
+           présent au 2nd tour                                                              pour le 2nd tour
+         Le souhait d’empêcher                  Le souhait d’empêcher
+                                                                                              Le projet de votre
+        Marine Le Pen de se qualifier  72      Marine Le Pen de se qualifier  66                                    53
+                                                                                                candidat(e)
+            pour le 2nd tour                       pour le 2nd tour
+              Le projet de votre                     Le projet de votre                      Les valeurs de votre
+                                       71                                     65                                    49
+                candidat(e)                            candidat(e)                             candidat(e)
+                                                   Le souhait que votre                   La capacité de votre
+            L’honnêteté de votre
+                                       68          candidat(e) gagne         60         candidat(e) à parler de vos 49
+               candidat(e)
+                                                  l’élection présidentielle                 préoccupations
+     Plus précisément, diriez-vous que chacune des motivations suivantes va jouer beaucoup, assez, peu ou pas du tout dans votre choix de vote au premier tour de
+     l’électionprésidentielle?
+     Base:Auxinscritssurleslistesélectorales,en%de«Beaucoup»
+                                                                                                                                 62
+
+--- page 63 ---
+
+Top  5 des motivations  qui joueront dans  le choix de vote  à l’élection présidentielle
+     de  2027
+
+     Selon  la proximité politique
+
+                     Sympathisants                          Sympathisants                             Sympathisants
+
+         La capacité de votre                    La capacité de votre
+        candidat(e) à remporter                 candidat(e) à remporter                 La volonté de s’assurer que
+       l’élection présidentielle s’il se 71    l’élection présidentielle s’il se 76      votre candidat(e) soit         75
+       qualifiait au 2nd tour face à           qualifiait au 2nd tour face à              présent au 2nd tour
+         Jean-Luc Mélenchon                      Jean-Luc Mélenchon
+                                                                                         La capacité de votre
+         Le souhait d’empêcher                   Le souhait d’empêcher                  candidat(e) à remporter
+        Jean-Luc Mélenchon de se       70       Jean-Luc Mélenchon de se       72      l’élection présidentielle s’il se 74
+         qualifier pour le 2nd tour              qualifier pour le 2nd tour            qualifiait au 2nd tour face à
+                                                                                         Jean-Luc Mélenchon
+           L’hon c n a ê n t d e i t d é a d t( e e ) v otre 68 Le c p a ro n je d t id d a e t ( v e o ) tre 70 Je L a e n s - o Lu u c h a M it é d le ’e nc m h p o ê n c d h e e r s e 74
+
+                                                                                         qualifier pour le 2nd tour
+
+              Le projet de votre                   Le souhait que votre                    Le souhait que votre
+                                      62
+               candidat(e)                         candidat(e) gagne          67            candidat(e) gagne           74
+                                                  l’élection présidentielle                l’élection présidentielle
+         La capacité de votre
+        candidat(e) à remporter
+                                                                                          La capacité de votre
+       l’élection présidentielle s’il se 60        L’honnêteté de votre
+                                                                              66        candidat(e) à parler de vos    68
+       qualifiait au 2nd tour face à                  candidat(e)
+                                                                                           préoccupations
+            Marine Le Pen
+     Plus précisément, diriez-vous que chacune des motivations suivantes va jouer beaucoup, assez, peu ou pas du tout dans votre choix de vote au premier tour de
+     l’électionprésidentielle?
+     Base:Auxinscritssurleslistesélectorales,en%de«Beaucoup»
+                                                                                                                                 63
+
+--- page 64 ---
+
+La       campagne
+
+         électorale                         et      les        fêtes
+
+                               de         fin      d’année
+
+                                                                                                                                 64
+
+--- page 65 ---
+
+La campagne     électorale  pour l’élection présidentielle de 2027  comme    sujet de
+     discussion lors des fêtes de fin d’année
+
+                                                                                  En % de : Vont en parler /Ne vont pas en parler /Ne passent
+    Indiquent qu’ils vont parler de la campagne
+                                                                                  pas les fêtes de fin d’année en famille / Ne se prononce pas
+    électorale lors des fêtes de fin d’année : 53%
+                                                                                       Hommes           57               38     4 1
+                                                                                        Femmes         49              45       6
+
+                                                                                       18-24 ans          69               26    5
+                                    32                                                 25-34 ans          65              29    4 2
+                  21
+                                                                                       35-49 ans        57               38      5
+                                                                                       50-64 ans       48              47        5
+                                                                                    65 ans et plus   41               53        6
+                1
+
+                5
+                                                                                       Symp. LFI          68              26    5 1
+                                                                              Symp. Les Ecologistes    50              40      10
+                                                                                       Symp. PS        52               45       2 1
+                                    22
+                     19
+                                                                                Symp. Renaissance          76                23  1
+                                            Indiquent qu’ils ne vont pas parler
+                                                                                   Symp. Horizons       56               40      4
+  Oui, certainement
+                                            de la campagne   électorale lors
+  Oui, probablement                                                                    Symp. LR         57               39      4
+                                            des fêtes de fin d’année : 41%
+  Non, probablement pas                                                                Symp. RN         57               38     4 1
+  Non, certainement pas
+                                                                          Sans préférence partisane  36             56          8
+  Vous ne passez pas les fêtes de fin d'année avec votre famille
+   Allez-vousparleravecvotrefamilledelacampagneélectoralepourl’électionprésidentiellede2027 lorsdesfêtesdefin d’année?
+   Base:Atous,en%
+                                                                                                                                 65
+
+--- page 66 ---
+
+La volonté  de  convaincre  de  voter pour  quelqu’un  lors des fêtes de fin d’année
+
+   Indiquent  qu’ils vont tenter de convaincre   de
+                                                                                  En % de : Vont tenter de convaincre /Ne vont pas tenter de
+   voter  pour un candidat   en particulier : 30%
+                                                                                  convaincre /Ne se prononce pas
+                                                                                       Hommes        36               63          1
+                                                                                        Femmes     25               74            1
+
+                         18
+                                                                                       18-24 ans       52               44       4
+                                                                                       25-34 ans      46               52         2
+
+                                                                                       35-49 ans    32               67           1
+                12
+                                                                                       50-64 ans  24                75            1
+                                        32
+                                                                                    65 ans et plus 15             84              1
+                2
+                                                                                       Symp. LFI         59               39      2
+                                                                              Symp. Les Ecologistes 29              70            1
+                                                                                       Symp. PS    29                71
+                                                                                Symp. Renaissance   35                64          1
+                        36
+                                                                                   Symp. Horizons  29               68            3
+  Oui, certainement
+  Oui, probablement                                                                    Symp. LR     33               67
+  Non, probablement pas              Indiquent  qu’ils ne vont pas tenter              Symp. RN     32               67           1
+  Non, certainement pas
+                                     de  convaincre   de voter pour  un   Sans préférence partisane 12           86               2
+  Ne se prononce pas
+                                     candidat   en particulier : 68%
+
+   Allez-voustenterdeconvaincredesmembresdevotrefamilledevoterpourun(e) candidat(e)enparticulier?
+   Base:Aceuxquipassentlesfêtesdefind’annéeenfamille,en%
+                                                                                                                                 66
+
+--- page 67 ---
+
+L’opinion  à l’égard des  conversations  politiques lors des fêtes de fin d’année
+
+                                                                                  En % de : Apprécient /N’apprécient pas /Est indifférent / Ne se
+                                                                                  prononce pas
+    Apprécient   les conversations
+                                                                                       Hommes         46           29       24    1
+    politiques en  famille
+                                                                                        Femmes      35           38         26    1
+                             41
+                                                                                       18-24 ans       48            34       17  1
+                                                                                       25-34 ans       53            25      20   2
+
+                                                                                       35-49 ans      42          30        27    1
+                                                                                       50-64 ans     37          36         26    1
+                                                     N’apprécient   pas les
+                                                                                    65 ans et plus  33          38          27    2
+   Ne se prononce pas 1                              conversations  politiques
+                                                     en famille                        Symp. LFI         59            22    18   1
+                                            33
+                                                                              Symp. Les Ecologistes  39            42       12  7
+                                                                                       Symp. PS       43            37       19   1
+                         25
+                                                                                Symp. Renaissance       57             29     11  3
+  Sont  indifférents aux                                                           Symp. Horizons    38          34         28
+                                                                                       Symp. LR      41            35        23   1
+  conversations   politiques
+                                                                                       Symp. RN       47            30       22   1
+  en  famille
+                                                                          Sans préférence partisane 20      41            38      1
+
+   Delaquelledesopinionssuivantesvoussentez-vousle/laplusprocheconcernantlesconversationspolitiquesenfamille?
+   Base:Aceuxquipassentlesfêtesdefind’annéeenfamille,en%
+                                                                                                                                 67
+
+--- page 68 ---
+
+La propension   à ne plus fréquenter  un membre    de  sa famille proche  en raison
+     d’opinions  politiques
+
+    Ont déjà  arrêté de fréquenter  un  membre   de  leur
+                                                                                                En % de : Oui /Non /Ne se prononce pas
+    famille proche  en raison d’opinions  politiques ou le
+
+    pourraient : 29%                                                                   Hommes       32               67           1
+                                                                                        Femmes     26               73            1
+
+                               14
+                                                                                       18-24 ans        58                41      1
+                                                                                       25-34 ans      46               52         2
+
+                                                                                       35-49 ans    33               66           1
+                      15
+                                                                                       50-64 ans  19               80             1
+                                                                                    65 ans et plus 13             86              1
+                     1                              N’ont jamais  arrêté de
+                                                    fréquenter  un membre              Symp. LFI        54               45       1
+                                                                              Symp. Les Ecologistes  36               62          2
+                                                    de leur famille proche
+                                                                                       Symp. PS     32               66           2
+                                         70
+                                                    en raison d’opinions
+                                                                                Symp. Renaissance  29               69            2
+                                                    politiques et ne               Symp. Horizons 23               76             1
+                                                    l’envisageraient pas               Symp. LR    28               71            1
+        Oui, cela vous est déjà arrivé
+        Oui, mais cela ne vous est pas encore arrivé                                   Symp. RN    27               72            1
+        Non
+                                                                          Sans préférence partisane 16            83              1
+        Ne se prononce pas
+   Selon vous, est-il possible que vous ne fréquentiez plus une personne de votre famille proche (parents, grands-parents, frères, sœurs, enfants, petits-enfants…) en
+   raisondeleursopinions politiques?
+   Base:Atous,en%
+                                                                                                                                 68
+
+--- page 69 ---
+
+Contacts  Toluna  – Harris Interactive en France :
+
+        Jean-Daniel Lévy                                                     Merci  de  noter que   toute diffusion de ces
+
+        Directeur délégué – Stratégies politiques et d’opinion               résultats doit être accompagnée  des éléments
+                                                                             techniques suivants : le nom de l’institut, le nom
+        jdlevy@toluna.com
+                                                                             du  commanditaire   de   l’étude, la méthode
+                                                                             d’enquête, les dates de réalisation et la taille de
+        Jean-Philippe Dubrulle
+                                                                             l’échantillon.
+        Directeur des études politiques et d’opinion
+        jphilippe.dubrulle@toluna.com
+                                                                             Copyright © Toluna
+                                                                             All rights reserved. Nothing from this report is allowed to be
+                                                                             multiplied, to be stored in an automated file, or to be made
+                                                                             public electronically, mechanical, by photocopies, recording
+                                                                             or any other manner, without written consent of Toluna.
+
+                                                        wwwwww.t.otolulunnaaccoorprpooraratete.c.coomm/fr

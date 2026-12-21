@@ -1,0 +1,1815 @@
+# notice commission des sondages
+# source_pdf: archives/2026/decembre/10441-pres-barometre-ipsos-bva-la-tribune-du-dimanche-19-decembre.pdf
+# extraction: pdfplumber (layout=True)
+
+--- page 1 ---
+
+•  18   décembre          2026
+
+                                NOTICE               TECHNIQUE
+
+                                Baromètre    politique  Ipsos  bva  Cesi  Ecole  d’ingénieurs   pour  la
+                                Tribune   Dimanche    – Décembre     2026
+
+--- page 2 ---
+
+ARTICLE      2 –  INFORMATIONS           GENERALES
+
+    ▪ Organisme    ayant  réalisé  le sondage              IPSOS  bva
+
+    ▪ Commanditaires      du sondage                       La Tribune   Dimanche
+
+                                                           1000  personnes,
+
+    ▪ Nombre    de personnes    interrogées                constituant   un  échantillon  national   représentatif   de la
+
+                                                           population   française,  âgée   de 18 ans  et plus.
+
+    ▪ Dates  de réalisation   des  interviews              Du 16 au  17 décembre    2026
+
+    ▪ Date  de diffusion  prévue                           Le samedi   19 décembre     2026   à 23H
+
+    ▪ Questionnaire                                        Présenté   intégralement     dans  le rapport  d’étude  ci-après
+
+--- page 3 ---
+
+PRÉCISIONS             SUR     L’INTERVALLE             DE    CONFIANCE
+
+    L’intervalle de confiance (appelé aussi marge d’erreur) est l’intervalle dans lequel se trouve la valeur recherchée avec une probabilité fixée (le niveau
+
+    de confiance). L’amplitude de cet intervalle dépend du niveau de confiance, de la valeur observée et de la taille de l’échantillon. Le calcul n’est
+    justifié que pour les sondages aléatoires. Il ne peut pas être déterminé dans le cas de sondages par quotas mais on considère qu’il est proche de
+    celui des sondages aléatoires.
+
+                             INTERVALLE   DE CONFIANCE
+
+                         (avec un niveau de confiance de 95%)
+                                      SCORES OBTENUS (P)                      Note de lecture : pour un échantillon de 1000 personnes, si le score
+        Taille                                                                mesuré est de 20%, il y a 95% de chances pour que la valeur réelle
+     d'échantillon 2% ou 5% ou 10% ou 15% ou 20% ou 25% ou 30% ou 35% ou 40% ou 45% ou se situe aujourd’hui entre 17,5% et 22,5% (plus ou moins 2,5
+                                                                        50%
+         (N)    98%   95%  90%   85%  80%   75%  70%   65%   60%  55%         points).
+
+        100      2,7  4,3   5,9  7,0   7,8  8,5   9,0  9,3   9,6   9,8  9,8
+        500      1,2  1,9   2,6  3,1   3,5  3,8   4,0  4,2   4,3   4,4  4,4
+
+        1 000    0,9  1,4   1,9  2,2   2,5  2,7   2,8  3,0   3,0   3,1  3,1
+        2 500    0,5  0,9   1,2  1,4   1,6  1,7   1,8  1,9   1,9   2,0  2,0
+        6 000    0,4  0,6   0,8  0,9   1,0  1,1   1,2  1,2   1,2   1,3  1,3
+
+       10 000    0,3  0,4   0,6  0,7   0,8  0,8   0,9  0,9   1,0   1,0  1,0
+       15 000    0,2  0,3   0,5  0,6   0,6  0,7   0,7  0,8   0,8   0,8  0,8
+
+                                                                 3
+
+--- page 4 ---
+
+ARTICLE      3 – INFORMATIONS            GENERALES
+
+     ▪ Objet du sondage                              Baromètre  politique Ipsos bva Cesi école d’ingénieurs pour la Tribune Dimanche
+
+                                                     1000 personnes,  constituant un échantillon national représentatif de la
+                                                     population française, âgée de 18 ans et plus.
+     ▪ Echantillon interrogé
+                                                     Méthode  des quotas : sexe, âge, profession de la personne interrogée,
+                                                     catégorie d’agglomération, région.
+
+     ▪ Mode de recueil                               En ligne
+
+                                                     Le taux de non-réponse  (lorsqu’il est supérieur à 0) est présenté pour chaque
+     ▪ Taux de non-réponse
+                                                     question dans le rapport ci-après.
+
+                                                     Chaque  répondant  a obtenu des points cumulables pour une valeur inférieure à 1
+     ▪ Gratification des personnes interrogées
+                                                     euro.
+
+                                                     Le redressement  a été effectué à partir de la structure sociodémographique de
+
+                                                     la population française âgée de 18 ans et plus (sexe, âge, catégorie
+     ▪ Critères de redressement                      socioprofessionnelle de la personne interrogée, région et catégorie
+
+                                                     d’agglomération), du souvenir de vote aux élections européennes de 2024 et du
+                                                     souvenir de vote au 1er tour de l’élection présidentielle de 2022.
+
+--- page 5 ---
+
+Baromètre
+
+   IPSOS            BVA          /    CESI         École
+
+   d’ingénieurs                       pour
+
+   LA       TRIBUNE                  DIMANCHE
+
+     Décembre    2026
+
+--- page 6 ---
+
+LES        PRINCIPALES
+      LES         PRINCIPALES
+
+     PRÉOCCUPATIONS                                    DES
+      PRÉOCCUPATIONS                                     DES
+
+     FRANÇAIS
+      FRANÇAIS
+
+                                                                  66
+
+--- page 7 ---
+
+7 ‒
+
+    Les     principales            préoccupations                  des     Français
+
+     Parmi les enjeux suivants, quels sont les trois qui vous préoccupent le plus à titre personnel ?
+     (A tous, Total supérieur à 100% car 3 réponses possibles)
+                                                                                                             Rappel Nov. 2026
+
+           Les difficultés en termes de pouvoir d'achat (hausse des prix, salaires, impôts, etc.) 49                60
+
+                                     L'avenir du système social (santé, retraites...)       42                      38
+
+                                            Le niveau de la dette et des déficits      33                           36
+
+                                                  Le niveau de la délinquance         29                            30
+
+      La protection de l'environnement (réchauffement climatique, biodiversité, pollution, etc.) 26                 26
+
+                                                   Le niveau de l'immigration       25                              28
+
+                                              La montée des inégalités sociales   22                                20
+
+                                Les crises internationales (Ukraine, Proche-Orient…) 19                             17
+
+                                                  L'avenir du système scolaire 12                                   16
+
+                                                       Le taux de chômage    11                                     9
+
+                                                       La menace terroriste  10                                     9
+
+                                     Les risques d'épidémies (Covid 19, grippe, etc.) 5                             2
+
+     ©Ipsos bva - Baromètre politique Ipsos bva / CESI Ecole d’ingénieurs - La Tribune Dimanche – Décembre 2026 7
+
+--- page 8 ---
+
+8 ‒
+
+    Les     principales            préoccupations                  des     Français
+
+     Parmi les enjeux suivants, quels sont les trois qui vous préoccupent le plus à titre personnel ?
+     (A tous, Total supérieur à 100% car 3 réponses possibles)
+
+                                                                                                60
+
+         55          55
+                                                                                             54
+
+                                                                                                    49  Le pouvoir d’achat
+                                44                            44  44                          44
+                                                       42              42
+                                                    40                                              42  L’avenir du système social
+
+                                                                                                 38
+                35                                     35                                        36     Le niveau de la dette et
+           34
+                                                            33                                33        des déficits
+                                                                                    32              33
+                                                            30                                   30
+                                                                                              29
+                                                                                                        Le niveau de la délinquance
+                                               31                                                   29
+                                                                                                        La protection de
+                                                                                                 28  26
+                                            26                       26         26         26 27        l'environnement
+                                                                                                     25 Le niveau de l’immigration
+                                                                                    20
+      12
+         4 4  4  4 4  4 4  4  4 4  4 4  5 5  5  5 5  5 5  5  5 5  5 5  6 6  6  6 6  6 6  6 6  6  6 6
+         2 2  2  2 2  2 2  2  2 2  2 2  2 2  2  2 2  2 2  2  2 2  2 2  2 2  2  2 2  2 2  2 2  2  2 2
+         - -  -  - -  - -  -  - -  - -  - -  -  - -  - -  -  - -  - -  - -  -  - -  - -  - -  -  - -
+         v
+         n a
+           r
+           v é
+              s
+              r a
+                 r
+                 v a
+                   ia
+                   m
+                      n
+                      iu
+                        l
+                        iu j
+                           t
+                           û o
+                              t
+                              p e
+                                t
+                                c o
+                                   v
+                                   o n
+                                     c
+                                     é d
+                                        v
+                                        n a
+                                          r
+                                          v é
+                                             s
+                                             r a
+                                                r
+                                                v a
+                                                  ia
+                                                  m
+                                                     n
+                                                     iu
+                                                       l
+                                                       iu j
+                                                          t
+                                                          û o
+                                                             t
+                                                             p e
+                                                               t
+                                                               c o
+                                                                  v
+                                                                  o n
+                                                                    c
+                                                                    é d
+                                                                       v
+                                                                       n a
+                                                                         r
+                                                                         v é
+                                                                            s
+                                                                            r a
+                                                                               r
+                                                                               v a
+                                                                                 ia
+                                                                                 m
+                                                                                    n
+                                                                                    iu
+                                                                                      l
+                                                                                      iu j
+                                                                                         t
+                                                                                         û o
+                                                                                           t
+                                                                                           p e
+                                                                                              t
+                                                                                              c o
+                                                                                                 v
+                                                                                                 o n
+                                                                                                   c
+                                                                                                   é d
+         j f  m       j    a  s         j f  m       j    a  s         j f  m       j    a s
+     ©Ipsos bva - Baromètre politique Ipsos bva / CESI Ecole d’ingénieurs - La Tribune Dimanche – Décembre 2026 8
+
+--- page 9 ---
+
+9 ‒
+
+    Les     principales            préoccupations                  des     Français
+
+    selon       la  proximité           partisane
+
+     Parmi les enjeux suivants, quels sont les trois qui vous préoccupent le plus à titre personnel ?
+     (A tous, Total supérieur à 100% car 3 réponses possibles)
+                                                                                                      Symp. Ren.-
+                                                                           Symp.     Symp.    Symp.              Symp.     Symp.
+                                                                Ensemble                              Horizons-
+                                                                             FI      EELV     PS / PP          LR-UDI- NE   RN
+                                                                                                       MoDem
+      Les difficultés en termes de pouvoir d'achat (hausse des prix, salaires, impôts, etc.) 49 42 21 57 34        35       58
+
+                                L'avenir du système social (santé, retraites...) 42 59 38       53       46       32        30
+
+                                       Le niveau de la dette et des déficits 33 14    23       40        44       50        32
+
+                                             Le niveau de la délinquance 29  7        4         19       19        41       42
+
+ La protection de l'environnement (réchauffement climatique, biodiversité, pollution, etc.) 26 44 75 28  22       22        11
+
+                                              Le niveau de l'immigration 25  1        13        3        16       33        56
+
+                                        La montée des inégalités sociales 22 59       40       24        12        10       12
+
+                           Les crises internationales (Ukraine, Proche-Orient…) 19 17 16       30        36        27       12
+
+                                            L'avenir du système scolaire 12  19       18        13       6         11       7
+                                                  Le taux de chômage 11     20        4         8        14        9        7
+
+                                                 La menace terroriste 10     3        8         5        12        11       13
+
+                                Les risques d'épidémies (Covid 19, grippe, etc.) 5 7  8         6        7         7         1
+
+         Préoccupations les plus citées
+     ©Ipsos bva - Baromètre politique Ipsos bva / CESI Ecole d’ingénieurs - La Tribune Dimanche – Décembre 2026 9
+
+--- page 10 ---
+
+LE      JUGEMENT                      PORTÉ              SUR
+      LE      JUGEMENT                       PORTÉ              SUR
+
+     L’ACTION                  DU       PRÉSIDENT                      DE
+      L’ACTION                   DU      PRÉSIDENT                       DE
+
+     LA      RÉPUBLIQUE                         ET      DU
+      LA       RÉPUBLIQUE                         ET      DU
+
+     PREMIER                  MINISTRE
+      PREMIER                  MINISTRE
+
+                                                                  1100
+
+--- page 11 ---
+
+11 ‒
+
+    La    popularité           du    président           de    la  République
+
+     Quel jugement portez-vous sur l'action d’Emmanuel Macron en tant que président de la République ?
+     (A tous)
+     DECEMBRE     2026                               DEPUIS   MAI 2017
+
+                                                      90%
+        Très favorable    4       18%
+                                        (+4)
+      Plutôt favorable    14      Favorable           80%                                                            78%   (-5)
+                                                                                                                     Défavorable
+                                                      70%
+
+    Plutôt défavorable
+                          26
+                                                      60%
+
+                                                      50%46%
+
+                                                      40%
+
+     Très défavorable                                 30%
+                          52
+                                                          27%
+                                                      20%                                                             18%
+                                                                                                                           (+4)
+                                  78%                                                                                 Favorable
+                                         (-5)
+                                                      10%
+                                  Défavorable
+   Ne se prononce pas
+                          4
+                                                       0%
+                                                          7102
+                                                          sram
+                                                            7102
+                                                            niuj
+                                                             7102
+                                                             tpes
+                                                               7102
+                                                               céd
+                                                                8102
+                                                                sram
+                                                                 8102
+                                                                 niuj
+                                                                   8102
+                                                                   tpes
+                                                                    8102
+                                                                    céd
+                                                                      9102
+                                                                      sram
+                                                                       9102
+                                                                       niuj
+                                                                         9102
+                                                                         tpes
+                                                                          9102
+                                                                          céd
+                                                                            0202
+                                                                            sram
+                                                                             0202
+                                                                             niuj
+                                                                              0202
+                                                                              tpes
+                                                                                0202
+                                                                                céd
+                                                                                 1202
+                                                                                 sram
+                                                                                   1202
+                                                                                   niuj
+                                                                                    1202
+                                                                                    tpes
+                                                                                      1202
+                                                                                      céd
+                                                                                       2202
+                                                                                       sram
+                                                                                         2202
+                                                                                         niuj
+                                                                                          2202
+                                                                                          tpes
+                                                                                           2202
+                                                                                           céd
+                                                                                             3202
+                                                                                             sram
+                                                                                              3202
+                                                                                              niuj
+                                                                                                3202
+                                                                                                tpes
+                                                                                                 3202
+                                                                                                 céd
+                                                                                                   4202
+                                                                                                   sram
+                                                                                                    4202
+                                                                                                    niuj
+                                                                                                     4202
+                                                                                                     tpes
+                                                                                                       4202
+                                                                                                       céd
+                                                                                                        5202
+                                                                                                        sram
+                                                                                                          5202
+                                                                                                          niuj
+                                                                                                           5202
+                                                                                                           tpes
+                                                                                                             5202
+                                                                                                             céd
+                                                                                                              6202
+                                                                                                              sram
+                                                                                                                6202
+                                                                                                                niuj
+                                                                                                                 6202
+                                                                                                                 tpes
+                                                                                                                  6202
+                                                                                                                  céd
+                                                      Avant janvier 2024, les données sont issues du baromètre de l’action politique Ipsos pour le Point
+     ©Ipsos bva - Baromètre politique Ipsos bva / CESI Ecole d’ingénieurs - La Tribune Dimanche – Décembre 2026 11
+
+--- page 12 ---
+
+12 ‒
+
+    La    popularité           du    président           de    la  République             selon      la
+
+    proximité           partisane
+
+     Quel jugement portez-vous sur l'action d’Emmanuel Macron en tant que président de la République ?
+     (A tous)
+                                                                         SYMPATHISANTS       SYMPATHISANTS
+                 SYMPATHISANTS      SYMPATHISANTS     SYMPATHISANTS                                            SYMPATHISANTS
+                                                                         RENAISSANCE-        LR-UDI-NOUVELLE
+                 FI                 LES ÉCOLOGISTES   PS-PLACE PUBLIQUE                                        RN
+                                                                         MODEM-HORIZONS      ENERGIE*
+            Très   5                  3                 4                                      3                  1 4
+        favorable
+                   3   8%                 21%                16%                60%                36%                5%
+                            (+4)               (+8)     12        (+3)     19        (-1)                (+15)            (-1)
+                                     18
+                       Favorable          Favorable          Favorable          Favorable          Favorable      17  Favorable
+                                                                                              33
+           Plutôt  26
+        favorable
+                                     32
+                                                        45                 41
+           Plutôt
+                                                                                              35
+      défavorable
+                                                                                                                  78
+                   64
+                                                                           18
+                                     42
+            Très
+                                                        38
+      défavorable      90%                74%                83%                33%                62%                95%
+                             (-1)               (-5)              (-4)     15        (-4)     27         (-16)              (+1)
+                       Défavorable        Défavorable        Défavorable        Défavorable        Défavorable        Défavorable
+           Ne se
+    prononce pas   2                  5                 1                   7                  2
+     ©Ipsos bva - Baromètre politique Ipsos bva / CESI Ecole d’ingénieurs - La Tribune Dimanche – Décembre 2026 12
+
+--- page 13 ---
+
+13 ‒
+
+    La    popularité           des     présidents            de    la  Vème      République
+
+     Quel jugement portez-vous sur l'action de […] en tant que président de la République ?
+
+     (A tous)
+
+                        Jacques Chirac                  Nicolas Sarkozy    François Hollande       Emmanuel Macron
+  90
+                                                                                                                          78%
+                                                                                                                               (-5)
+  80
+                                                                                                                          Défavorable
+  70
+
+  60
+
+  50
+
+  40
+
+  30
+
+  20                                                                                                                      18%
+                                                                                                                               (+4)
+                                                                                                                          Favorable
+  10
+    0
+       6 6 6 7 7 7 8 8 8 9 9 9 0 0 0 1 1 1 2 2 2 3 3 3 4 4 4 5 5 5 6 6 6 7 7 7 8 8 8 9 9 9 0 0 0 1 1 1 2 2 2 3 3 3 4 4 4 5 5 5 6 6 6 7 7 8 8 8 9 9 9 0 0 1 1 2 2 2 3 3 4 4 5 5 5 6 6 6
+       9 9 9 9 9 9 9 9 9 9 9 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+       .n
+       a J
+        .ia
+        M
+         .p
+         e S
+           .n
+           a J
+            .ia
+            M
+             .p
+             e S
+               .n
+               a J
+                .ia
+                M
+                 .p
+                 e S
+                  .n
+                  a J
+                    .ia
+                    M
+                     .p
+                     e S
+                      .n
+                      a J
+                        .ia
+                        M
+                         .p
+                         e S
+                          .n
+                          a J
+                           .ia
+                           M
+                             .p
+                             e S
+                              .n
+                              a J
+                               .ia
+                               M
+                                 .p
+                                 e S
+                                  .n
+                                  a J
+                                   .ia
+                                   M
+                                    .tp
+                                    e S
+                                      .n
+                                      a J
+                                       .ia
+                                       M
+                                        .tp
+                                        e S
+                                          .n
+                                          a J
+                                           .ia
+                                           M
+                                            .tp
+                                            e S
+                                             .n
+                                             a J
+                                               .ia
+                                               M
+                                                .tp
+                                                e S
+                                                 .n
+                                                 a J
+                                                   .ia
+                                                   M
+                                                    .tp
+                                                    e S
+                                                     .n
+                                                     a J
+                                                      .ia
+                                                      M
+                                                        .tp
+                                                        e S
+                                                         .n
+                                                         a J
+                                                          .ia
+                                                          M
+                                                            .tp
+                                                            e S
+                                                             .n
+                                                             a J
+                                                              .ia
+                                                              M
+                                                                .tp
+                                                                e S
+                                                                 .n
+                                                                 a J
+                                                                  .ia
+                                                                  M
+                                                                   .tp
+                                                                   e S
+                                                                     .n
+                                                                     a J
+                                                                      .ia
+                                                                      M
+                                                                       .tp
+                                                                       e S
+                                                                         .n
+                                                                         a J
+                                                                          .ia
+                                                                          M
+                                                                           .tp
+                                                                           e S
+                                                                            .n
+                                                                            a J
+                                                                              .ia
+                                                                              M
+                                                                               .tp
+                                                                               e S
+                                                                                .n
+                                                                                a J
+                                                                                  .ia
+                                                                                  M
+                                                                                   .tc
+                                                                                   O
+                                                                                    .sra
+                                                                                    M
+                                                                                     .tû
+                                                                                     o A
+                                                                                       .c
+                                                                                       é D
+                                                                                        .rvA .tp
+                                                                                         e S
+                                                                                           .n
+                                                                                           a J
+                                                                                            .ia
+                                                                                            M
+                                                                                             .tc
+                                                                                             O
+                                                                                              .ra
+                                                                                              M
+                                                                                                .liu
+                                                                                                J
+                                                                                                 .c
+                                                                                                 é D
+                                                                                                  .rvA .tc
+                                                                                                    O
+                                                                                                     .ra
+                                                                                                     M
+                                                                                                      .tp
+                                                                                                      e S
+                                                                                                       .n
+                                                                                                       a J
+                                                                                                         .liu
+                                                                                                         J
+                                                                                                          .c
+                                                                                                          é D
+                                                                                                           .ia
+                                                                                                           M
+                                                                                                             .vo
+                                                                                                             N
+                                                                                                              .ra
+                                                                                                              M
+                                                                                                               -tp
+                                                                                                               e s
+                                                                                                                -rvé
+                                                                                                                f
+                                                                                                                  -n
+                                                                                                                  iu j
+                                                                                                                   -vo
+                                                                                                                   n
+                                                                                                                    -sra
+                                                                                                                    m
+                                                                                                                      -liu
+                                                                                                                      j
+                                                                                                                       -c
+                                                                                                                       é d
+       Avant janvier 2024, les données sont issues du baromètre de l’action politique Ipsos pour le Point
+     ©Ipsos bva - Baromètre politique Ipsos bva / CESI Ecole d’ingénieurs - La Tribune Dimanche – Décembre 2026 13
+
+--- page 14 ---
+
+14 ‒
+
+    La    popularité           du    Premier         ministre
+
+     Quel jugement portez-vous sur l'action de Sébastien Lecornu en tant que Premier ministre ?
+     (A tous)
+
+     DECEMBRE     2026                               DEPUIS   MAI 2017
+                                                    90%
+        Très favorable    4                                      Edouard          Jean     Elisabeth la r e  Sébastien
+
+      Plutôt favorable            24%    (+5)       80%          Philippe        Castex      Borne
+                                                                                                    t
+                                                                                                    t A le
+                                                                                                      in
+                                                                                                      r a B  Lecornu
+                          20      Favorable                      72%                      72%       ir b le h 74%
+                                                                                                    a c
+                                                                                                    G iM             67%   (-5)
+                                                    70%
+                                                                              62%                                    Défavorable
+    Plutôt défavorable
+                                                    60%                                          55%
+                          31
+                                                    50%
+                                                                        46%
+                                                                                   39%           40%
+                                                    40%
+                                                                                        35%
+     Très défavorable                               30%
+                          36
+                                  67%
+                                        (-5)                                                                         24%   (+5)
+                                  Défavorable       20%                                                              Favorable
+                                                                                                       17%
+                                                    10%
+                          9
+    Ne se prononce pas
+                                                     0%
+                                                        7 7 7 8 8 8 8 9 9 9 9 0 0 0 0 1 1 1 1 2 2 2 2 3 3 3 3 4 4 4 4 5 5 5 5 6 6 6 6
+                                                        1 1 1 1 1 1 1 1 1 1 1 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+                                                        0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+                                                        2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+                                                        rva liu
+                                                          j
+                                                           tc
+                                                           o
+                                                             vn
+                                                             a j
+                                                              rva liu
+                                                                j
+                                                                 tc
+                                                                 o
+                                                                   vn
+                                                                   a j
+                                                                    rva liu
+                                                                      j
+                                                                       tc
+                                                                       o
+                                                                         vn
+                                                                         a j
+                                                                          rva liu
+                                                                            j
+                                                                             tc
+                                                                             o
+                                                                               vn
+                                                                               a j
+                                                                                rva liu
+                                                                                 j
+                                                                                   tc
+                                                                                   o
+                                                                                    vn
+                                                                                    a j
+                                                                                      rva liu
+                                                                                       j
+                                                                                         tc
+                                                                                         o
+                                                                                          vn
+                                                                                          a j
+                                                                                            rva liu
+                                                                                             j
+                                                                                               tc
+                                                                                               o
+                                                                                                vn
+                                                                                                a j
+                                                                                                  rva liu
+                                                                                                   j
+                                                                                                     tc
+                                                                                                     o
+                                                                                                      vn
+                                                                                                      a j
+                                                                                                        rva liu
+                                                                                                         j
+                                                                                                           tc
+                                                                                                           o
+                                                                                                            vn
+                                                                                                            a j
+                                                                                                              rva liu
+                                                                                                               j
+                                                                                                                 tc
+                                                                                                                 o
+                                                     Avant janvier 2024, les données sont issues du baromètre de l’action politique Ipsos pour le Point
+     ©Ipsos bva - Baromètre politique Ipsos bva / CESI Ecole d’ingénieurs - La Tribune Dimanche – Décembre 2026 14
+
+--- page 15 ---
+
+15 ‒
+
+    La    popularité           du    Premier         ministre
+
+    selon       la  proximité           partisane
+
+     Quel jugement portez-vous sur l'action de Sébastien Lecornu en tant que Premier ministre ?
+     (A tous)                                                            SYMPATHISANTS       SYMPATHISANTS
+                 SYMPATHISANTS      SYMPATHISANTS     SYMPATHISANTS                                            SYMPATHISANTS
+                                                                         RENAISSANCE-        LR-UDI-NOUVELLE
+                 FI                 LES ECOLOGISTES   PS-PLACE PUBLIQUE                                        RN
+                                                                         MODEM-HORIZONS      ENERGIE*
+            Très   4                                    2
+        favorable                                                                              8                  8
+                   3   7%            12   12%                34%           13   65%                51%                8%
+                           (+3)                (-5)                (+17)             (-1)               (+13)             (-4)
+                       Favorable          Favorable          Favorable          Favorable          Favorable          Favorable
+                                                        32
+                   24
+           Plutôt
+        favorable
+                                                                                                                  35
+                                                                                               43
+                                                                           52
+                                     57
+           Plutôt
+      défavorable
+                                                        46
+                   64
+                                                                                               30
+                                                                                                                  54
+            Très                                                           20
+      défavorable                    19
+                       88%                76%                62%                25%                41%                89%
+                             (+5)               (+7)               (-18)             (=)                (-15)               (+5)
+                       Défavorable        Défavorable   16   Défavorable    5   Défavorable    11  Défavorable        Défavorable
+           Ne se
+    prononce pas                     12                                    10                  8
+                   5                                    4                                                         3
+     ©Ipsos bva - Baromètre politique Ipsos bva / CESI Ecole d’ingénieurs - La Tribune Dimanche – Décembre 2026 15
+
+--- page 16 ---
+
+16 ‒
+
+    La    popularité           des     Premiers           ministres
+
+    de    la  Vème      République
+
+     Quel jugement portez-vous sur l'action de […] en tant que Premier ministre ?
+     (A tous)
+                                                                   e                                      r   u
+                    François Fillon    Jean-Marc Ayrault Manuel Valls v u e n E P d h o il u ip a p r e d C J a e s a te n x El B is o a r b n e e th la t t A e in r a o r y a S L é e b c a o s r t n ie u n
+ 90                                                                e
+                                                                   z
+                                                                   a
+                                                                                                        .G B
+                                                                                                          .M
+                                                                                                              B
+                                                                                                              .F
+                                                                   C
+ 80
+                                                                   .B
+                                                                                                                          67%
+ 70                                                                                                                            (-5)
+                                                                                                                          Défavorable
+ 60
+ 50
+ 40
+ 30
+                                                                                                                          24%
+                                                                                                                                (+5)
+ 20
+                                                                                                                         Favorable
+ 10
+  0
+      77778888889999990000001111112222223333334444445555566666677777888888999990000011112222233334444455555666666
+      00000000000000001111111111111111111111111111111111111111111111111111111112222222222222222222222222222222222
+      .ia
+      M
+       .liu
+       J
+        .tp
+        e S
+         .vo
+         N
+          .n
+          a J
+           .sra
+           M
+            .ia
+            M
+             .liu
+             J
+               .tp
+               e S
+                .vo
+                N
+                 .n
+                 a J
+                  .sra
+                  M
+                   .ia
+                   M
+                    .liu
+                    J
+                     .tp
+                     e S
+                      .vo
+                      N
+                       .n
+                       a J
+                        .sra
+                        M
+                         .ia
+                         M
+                          .liu
+                          J
+                           .tp
+                           e S
+                            .vo
+                            N
+                             .n
+                             a J
+                              .sra
+                              M
+                               .ia
+                               M
+                                 .liu
+                                 J
+                                  .tp
+                                  e S
+                                   .vo
+                                   N
+                                    .n
+                                    a J
+                                     .sra
+                                     M
+                                      .ia
+                                      M
+                                       .liu
+                                       J
+                                        .tp
+                                        e S
+                                         .vo
+                                         N
+                                          .n
+                                          a J
+                                           .sra
+                                           M
+                                            .ia
+                                            M
+                                             .liu
+                                             J
+                                              .tp
+                                              e S
+                                               .vo
+                                               N
+                                                .n
+                                                a J
+                                                  .sra
+                                                  M
+                                                   .ia
+                                                   M
+                                                    .liu
+                                                    J
+                                                     .tp
+                                                     e S
+                                                      .vo
+                                                      N
+                                                       .n
+                                                       a J
+                                                        .sra
+                                                        M
+                                                         .ia
+                                                         M
+                                                          .liu
+                                                          J
+                                                           .tc
+                                                           O
+                                                            .n
+                                                            a J
+                                                             .sra
+                                                             M
+                                                              .ia
+                                                              M
+                                                               .liu
+                                                               J
+                                                                .tc
+                                                                O
+                                                                 .c
+                                                                 é D
+                                                                  .ve
+                                                                  F
+                                                                    .lirvA .n
+                                                                     iu J
+                                                                      .tp
+                                                                      e S
+                                                                       .vo
+                                                                       N
+                                                                        .n
+                                                                        a J
+                                                                         .sra
+                                                                         M
+                                                                          .ia
+                                                                          M
+                                                                           .liu
+                                                                           J
+                                                                            .tc
+                                                                            O
+                                                                             .c
+                                                                             é D
+                                                                              .ra
+                                                                              M
+                                                                               .ia
+                                                                               m
+                                                                                .liu
+                                                                                J
+                                                                                 .tc
+                                                                                 O
+                                                                                  .c
+                                                                                  é D
+                                                                                   .vé
+                                                                                   F
+                                                                                     .rvA .liu
+                                                                                      J
+                                                                                       .tc
+                                                                                       O
+                                                                                        .c
+                                                                                        é D
+                                                                                         .ra
+                                                                                         M
+                                                                                          .ia
+                                                                                          M
+                                                                                           .tp
+                                                                                           e S
+                                                                                            .vo
+                                                                                            N
+                                                                                             .n
+                                                                                             a J
+                                                                                              .ra
+                                                                                              M
+                                                                                               .liu
+                                                                                               J
+                                                                                                .tc
+                                                                                                O
+                                                                                                 .c
+                                                                                                 é D
+                                                                                                  .vé
+                                                                                                  F
+                                                                                                   .ia
+                                                                                                   M
+                                                                                                    .tp
+                                                                                                    e S
+                                                                                                     .vo
+                                                                                                     N
+                                                                                                       .vn
+                                                                                                       a J
+                                                                                                        .ra
+                                                                                                        M
+                                                                                                         -ia
+                                                                                                         m
+                                                                                                          -tp
+                                                                                                          e s
+                                                                                                           -vo
+                                                                                                           n
+                                                                                                            -rvé
+                                                                                                            f
+                                                                                                             -rva -n
+                                                                                                              iu j
+                                                                                                               -tp
+                                                                                                               e s
+                                                                                                                -vo
+                                                                                                                n
+                                                                                                                 -vn
+                                                                                                                 a j
+                                                                                                                  -sra
+                                                                                                                  m
+                                                                                                                   -ia
+                                                                                                                   m
+                                                                                                                    -liu
+                                                                                                                    j
+                                                                                                                     -tc
+                                                                                                                     o
+                                                                                                                      -c
+                                                                                                                      é d
+     ©Ipsos bva - Baromètre politique Ipsos bva / CESI Ecole d’ingénieurs - La Tribune Dimanche – Décembre 2026 16
+
+--- page 17 ---
+
+L’OPINION                   VIS-À-VIS                   DES
+      L’OPINION                    VIS-À-VIS                   DES
+
+     MEMBRES                    DU
+      MEMBRES                     DU      GOUVERNEMENT
+
+     GOUVERNEMENT
+
+                                                                  1177
+
+--- page 18 ---
+
+18 ‒
+
+    Les     membres             du    gouvernement                 considérés             comme           les   meilleurs
+
+     Parmi les différents ministres du Gouvernement, lesquels sont selon vous les deux meilleurs ?
+     (A tous, Total supérieur à 100% car 2 réponses possibles)
+                                                                                        Rappel Nov. 2026
+
+                                 Gérald Darmanin                                 35          40
+
+                                   Laurent Nunez                     22                      24
+
+                                 Jean-Noël Barrot            14                               13
+                                     Serge Papin           12                                 13
+
+                                  Roland Lescure           12                                 12
+
+                                 Catherine Vautrin         12                                 10
+
+                                    Aurore Bergé          11                                  11
+                                   Maud Bregeon          10                                   10
+
+                             Jean-Pierre Farandou     7                                       8
+
+                                  Annie Genevard     6                                        6
+                                  Edouard Geffray    6                                        6
+
+                                 Catherine Pégard    6                                        6
+
+                                Vincent Jeanbrun     6                                        4
+                                     David Amiel     6                                        4
+
+                                  Monique Barbut    5                                         5
+
+                               Jean-Didier Berger  4                                          5
+
+     ©Ipsos bva - Baromètre politique Ipsos bva / CESI Ecole d’ingénieurs - La Tribune Dimanche – Décembre 2026 18
+
+--- page 19 ---
+
+19 ‒
+
+    Les     membres             du    gouvernement                 considérés             comme           les   meilleurs
+
+    –  Top      3  selon       la  proximité           partisane
+
+     Parmi les différents ministres du Gouvernement, lesquels sont selon vous les deux meilleurs ?
+
+     (A tous, Total supérieur à 100% car 2 réponses possibles)
+
+          #1
+                     J-N. Barrot       A. Bergé        G. Darmanin      G. Darmanin      G. Darmanin       G. Darmanin
+                       (18%)            (24%)            (30%)            (47%)             (54%)            (41%)
+
+         #2
+                     M. Barbut         L.Nunez         J-N. Barrot        L.Nunez          L.Nunez          L.Nunez
+                       (17%)            (24%)            (25%)            (30%)             (26%)            (22%)
+
+          #3                                                                               A. Bergé
+                    A. Genevard        S. Papin         L.Nunez         J-N. Barrot                         A. Bergé
+                                                                                           S. Papin
+                       (15%)            (21%)            (24%)             (19%)                             (14%)
+                                                                                            (13%)
+
+     ©Ipsos bva - Baromètre politique Ipsos bva / CESI Ecole d’ingénieurs - La Tribune Dimanche – Décembre 2026 19
+
+--- page 20 ---
+
+BAROMÈTRE                         DES
+      BAROMÈTRE                          DES         POTENTIELS
+
+     POTENTIELS                         SUCCESSEURS
+      SUCCESSEURS                              D’EMMANUEL
+
+     D’EMMANUEL                          MACRON                   EN
+      MACRON                   EN      2027
+
+     2027
+
+                                                                  2200
+
+--- page 21 ---
+
+La   satisfaction             vis-à-vis         de    l’accession           à   la  présidence             de    la
+
+     République            –  1/2
+
+      Pour chacune des personnalités politiques suivantes, diriez-vous que si elle devenait président(e) de la République en
+                                                                                             %                   %
+      2027, vous seriez satisfait(e) ou mécontent(e) ?
+                                                 (A tous)                                              Nov.                Nov.
+                                                                                         «Satisfait»        «Mécontent»
+                                                                                                       2026                2026
+                          Marine Le Pen       20      13    13    11          40         3   33        36        51         53
+
+                         Jordan Bardella     17      16     13    11          40         3   33        34        51         52
+
+                           David Lisnard   7     17        27         18         28      3   24        20        46        45
+
+                    Raphaël Glucksmann    4    17         27          23          26     3   21        17        49         52
+
+                    Jean-Luc  Mélenchon     11   8   9    13              56             3   19        19        69         71
+
+                       François Hollande  3  12       23          26            32       4   15        16        58         60
+
+                        Edouard Philippe  2  13       23         25             34       3   15        16        59         56
+
+                        Bruno Retailleau  2  12       27          24            32       3   14        19        56         52
+
+                            Gabriel Attal 2  12      24          25            33        4   14        15        58         58
+
+        Très satisfait Plutôt satisfait Ni satisfait, ni mécontent Plutôt mécontent Très mécontent Ne se prononce pas
+
+     ©Ipsos bva - Baromètre politique Ipsos bva / CESI Ecole d’ingénieurs - La Tribune Dimanche – Décembre 2026 21
+
+--- page 22 ---
+
+La   satisfaction             vis-à-vis         de    l’accession           à   la  présidence             de    la
+
+     République            selon       la  proximité           partisane
+
+      Pour chacune des personnalités politiques suivantes, diriez-vous que si elle devenait président(e) de la République en
+                                                                                                                   %  « Satisfait »
+      2027, vous seriez satisfait(e) ou mécontent(e) ?
+                                                 (A tous)
+                SYMPATHISANTS       SYMPATHISANTS      SYMPATHISANTS      SYMPATHISANTS       SYMPATHISANTS      SYMPATHISANTS
+                LFI            Nov. ECOLOGISTES   Nov. PS-PP         Nov. RENAISSANCE –  Nov. LR-UDI-NOUVELLE Nov. RN           Nov.
+                              2026                2026               2026 MODEM – HORIZONS 2026 ENERGIE     2026                2026
+
+      Marine Le Pen 9           3     17           11                 9      15           6       32         39            88   96
+                                                         6
+     Jordan Bardella 9          3     9            10                 9      15           4        36        36            90   95
+                                                         7
+
+       David Lisnard 5          2    6             5      13          3         40       22           66     59      25         24
+
+  Raphaël Glucksmann 18         4      26          29           73    70      28         22      15          5     4             6
+
+  Jean-Luc Mélenchon      88   91       32         23      22         22    5             1    1             1     2             1
+
+    François Hollande 12       24      19          23        51       40      19          13    8            9     2             6
+
+    Edouard Philippe 9          3     10           14     19          11          63      65     23          18    5             8
+
+                                                         4
+     Bruno Retailleau 5         1     9            14                 7       19          28        46       54     12          24
+
+                                                          15
+       Gabriel Attal 8          3     15           12                 12       37        50       24         19    7             8
+
+     ©Ipsos bva - Baromètre politique Ipsos bva / CESI Ecole d’ingénieurs - La Tribune Dimanche – Décembre 2026 22
+
+--- page 23 ---
+
+‒
+     La   satisfaction             vis-à-vis         de    l’accession           à   la  présidence             de    la
+
+     République            –  2/2
+
+     Pour chacune des personnalités politiques suivantes, diriez-vous que si elle devenait président(e) de la République en 2027, vous
+     seriez satisfait(e) ou mécontent(e) ?
+                                                                                            %                   %
+     (A tous)
+                                                                                                     Nov.                 Nov.
+                                                                                        «Satisfait»        «Mécontent»
+                                                                                                     2026                 2026
+                      Dominique  De Villepin 3 10      29         27         29     2       13        12        56        57
+
+                             Eric Zemmour    5  8   14    15           55          3        13        15        70        72
+
+                            Fabien Roussel   2 10      32         24        28     4        12        12        52        55
+
+                            Xavier Bertrand  2 10     30          26         29    3        12        11        55        56
+
+                     Nicolas Dupont Aignan   2 10    24       21          40       3        12        11        61        64
+
+                        Bernard Cazeneuve    2 9      31          26        28     4         11       11        54        58
+
+                               Teddy  Riner  2 7    24       23           41       3         9        17        64        48
+
+                            Natacha Polony   1 7      36          25         27    4         8        9         52        57
+
+       Très satisfait Plutôt satisfait Ni satisfait, ni mécontent Plutôt mécontent Très mécontent Ne se prononce pas
+
+     ©Ipsos bva - Baromètre politique Ipsos bva / CESI Ecole d’ingénieurs - La Tribune Dimanche – Décembre 2026 23
+
+--- page 24 ---
+
+La   satisfaction             vis-à-vis         de    l’accession           à   la  présidence             de    la
+
+     République            selon       la  proximité           partisane
+
+      Pour chacune des personnalités politiques suivantes, diriez-vous que si elle devenait président(e) de la République en
+                                                                                                                   %  « Satisfait »
+      2027, vous seriez satisfait(e) ou mécontent(e) ?
+                                                 (A tous)
+                SYMPATHISANTS       SYMPATHISANTS      SYMPATHISANTS      SYMPATHISANTS       SYMPATHISANTS      SYMPATHISANTS
+                LFI            Nov. ECOLOGISTES   Nov. PS-PP         Nov. RENAISSANCE –  Nov. LR-UDI-NOUVELLE Nov. RN           Nov.
+                              2026                2026               2026 MODEM – HORIZONS 2026 ENERGIE     2026                2026
+
+  Dominique De Villepin 16     23     13           5      17          14      23          19    12           14    4             6
+
+      Eric Zemmour 3            -     8            11   2             3     2             3     9            12       32        33
+
+      Fabien Roussel 22        17       31         30      27         28     8            3     5            3     3             3
+
+     Xavier Bertrand 7          -     15           6      15          10       29         32      27         27    5             8
+
+ Nicolas Dupont Aignan 7        -    6             9     5             1    6             3     9            11      25         23
+
+   Bernard Cazeneuve 5          3     11           13      25         23      27          29     13          9     5             4
+
+       Teddy Riner 8           14     14           24    8            18     18           28    4            12    8             13
+
+     Natacha Polony 12          9      19          5     10           9      11           7     6            10    4             7
+
+     ©Ipsos bva - Baromètre politique Ipsos bva / CESI Ecole d’ingénieurs - La Tribune Dimanche – Décembre 2026 24
+
+--- page 25 ---
+
+25 ‒
+     La   satisfaction             vis-à-vis         de    l’accession           à   la  présidence             de    la
+
+     République
+
+     Pour chacune des personnalités politiques suivantes, diriez-vous que si elle devenait président(e) de la République en 2027, vous
+     seriez satisfait(e) ou mécontent(e) ?
+
+     (A tous)
+                                                         %Satisfait
+
+                                                                                                           33 Marine Le Pen
+
+                                                                                                          24 David Lisnard
+
+                                                                                                           21 Raphaël Glucksmann
+
+                                                                                                           19 Jean-Luc Mélenchon
+                                                                                                           15 Edouard Philippe
+                                                                                                           14
+                                                                                                             Bruno Retailleau
+                                                                                                           14Gabriel Attal
+                                                                                                           13 Eric Zemmour
+
+           4 4  4  4 4  4  4  4 4  4  4 4  5  5 5  5  5  5 5  5  5 5  5  5 6  6  6 6  6  6  6 6  6  6 6  6
+           2 2  2  2 2  2  2  2 2  2  2 2  2  2 2  2  2  2 2  2  2 2  2  2 2  2  2 2  2  2  2 2  2  2 2  2
+           - -  -  - -  -  -  - -  -  - -  -  - -  -  -  - -  -  - -  -  - -  -  - -  -  -  - -  -  - -  -
+           .
+           v n a j
+             .
+             r v é f
+                s
+                r a m
+                   .
+                   r v a
+                     ia
+                     m
+                        n
+                        iu j
+                           .
+                           l iu j
+                              t
+                              û o a
+                                .
+                                t p e s
+                                   .
+                                   t c o
+                                      .
+                                      v o n
+                                        .
+                                        c é d
+                                           .
+                                           v n a j
+                                              .
+                                              r v é f
+                                                s
+                                                r a m
+                                                   .
+                                                   r v a
+                                                      ia
+                                                      m
+                                                         n
+                                                         iu j
+                                                           .
+                                                           l iu j
+                                                              t
+                                                              û o a
+                                                                 .
+                                                                 t p e s
+                                                                   .
+                                                                   t c o
+                                                                      .
+                                                                      v o n
+                                                                         .
+                                                                         c é d
+                                                                           .
+                                                                           v n a j
+                                                                              .
+                                                                              r v é f
+                                                                                 s
+                                                                                 r a m
+                                                                                   .
+                                                                                   r v a
+                                                                                      ia
+                                                                                      m
+                                                                                         n
+                                                                                         iu j
+                                                                                            .
+                                                                                            l iu j
+                                                                                              t
+                                                                                              û o a
+                                                                                                 .
+                                                                                                 t p e s
+                                                                                                    .
+                                                                                                    t c o
+                                                                                                      .
+                                                                                                      v o n
+                                                                                                         .
+                                                                                                         c é d
+     ©Ipsos bva - Baromètre politique Ipsos bva / CESI Ecole d’ingénieurs - La Tribune Dimanche – Décembre 2026 25
+
+--- page 26 ---
+
+QUESTIONS                      D’ACTUALITÉ
+      QUESTIONS                       D’ACTUALITÉ
+
+                                                                  2266
+
+--- page 27 ---
+
+27 ‒
+    Les    dépenses          prévues        pour    Noël     2026
+
+     Cette année, en raison de votre situation financière et de l'évolution des prix, envisagez-vous de réduire vos dépenses pour les fêtes
+     de Noël par rapport à l'année dernière ?
+                                                                                                             % Envisage de réduire ses
+     (A tous)
+                                                                              % Selon l’âge
+                                                                                                                    dépenses
+                                                                                                  34        34      18  545  68
+                                                                                  Moins de 35 ans
+                                                       %  Envisage    de
+                                  3  4                                                35 à 59 ans 32        39       21  233  71
+                               3                         réduire   ses
+                                                                                    60 ans et plus 25     40        27   224 65
+                                                 30       dépenses
+                                                                             % Selon la catégorie socioprofessionnelle
+                                                               68
+                        22                                                        Cadre supérieur 25       41        29   311 66
+                                                                               Prof. Intermédiaires 35       38       21  51 73
+                                                                                       Employé     39         37     13 335  76
+                                                                                        Ouvrier   32         41      17 244  73
+                                                                                        Retraité 24       41        27   224 65
+
+                                                                             % Selon les revenus mensuels nets du foyer
+                                      38
+                                                                                  Moins de 1.200 €   52         23   11 347
+                                                                                                                             75
+                                                                                 De 1.200 - 2.000 € 33      38       18 326
+                                                                                                                              71
+                                                                                De 2.000 - 3.000 € 24      48        21  223
+                                                                                                                             72
+      Oui,       Oui,       Non, vous  Non, vous  Vous ne    Vous n’êtes     3.000 € et plus 20    42         31   331
+                                                                                                                             62
+     fortement   un peu      prévoyez de prévoyez de savez pas   pas concerné,
+                             dépenser à peu dépenser             vous ne fêtez
+                             près autant davantage               pas Noël
+     ©Ipsos bva - Baromètre politique Ipsos bva / CESI Ecole d’ingénieurs - La Tribune Dimanche – Décembre 2026 27
+
+--- page 28 ---
+
+28 ‒
+    Les    dépenses          prévues        pour    Noël     2026
+
+     Et plus précisément, prévoyez vous cette année, par rapport à Noël dernier, de dépenser plus, moins ou autant pour chacun des
+     postes suivants ?
+
+     (A ceux qui fêtent Noël)
+                                                                                                    %  Plus      %Moins
+
+               Les vêtements et tenues pour les fêtes 3 4 22  19               49           3          7           68
+
+               Les sorties et loisirs pendant les fêtes 3 6 24    26             37         4          9           63
+
+                         Les décorations de Noël 3 5  30          17            41          4          8           58
+
+                            Les cadeaux de Noël 3 6     35               35            19   2          9           54
+
+              Les repas et les boissons pour les fêtes 4 7 37             32           18   2
+                                                                                                       11          50
+
+         Les déplacements pour aller chez vos proches 3 5 44             18        24      6
+                                                                                                       8           42
+
+             Beaucoup plus   Un peu plus     Autant          Un peu moins     Beaucoup moins Vous ne savez pas
+
+     ©Ipsos bva - Baromètre politique Ipsos bva / CESI Ecole d’ingénieurs - La Tribune Dimanche – Décembre 2026 28
+
+--- page 29 ---
+
+29 ‒
+    Les    dépenses          prévues        pour    Noël     2026     -  Détails
+
+     Et plus précisément, prévoyez vous cette année, par rapport à Noël dernier, de dépenser plus, moins ou autant pour chacun des
+     postes suivants ?
+
+     (A ceux qui fêtent Noël)
+                                                                               Selon la catégorie      Selon les revenus mensuels nets du
+                                                     Selon l’âge
+                                                                              socioprofessionnelle                 foyer
+
+                                               Moins de 35 à 59 60 ans Cadre Prof.                     Moins de De 1.200 - De 2.000 - 3.000 € et
+   % MOINS
+                                                                                  Employé Ouvrier Retraité
+                                                35 ans  ans   et plus supérieur Inter.                  1.200 € 2.000 € 3.000 € plus
+                                          Ens.
+           Les vêtements et tenues pour les fêtes 68 49  71    78     60     68     69     68     80     60     74     71     67
+            Les sorties et loisirs pendant les fêtes 63 52 64   71     51    63     71     58     71     56     73     68     57
+
+                      Les décorations de Noël 58 48     58     64     50     54     57     57     66     59     63     65     49
+
+                        Les cadeaux de Noël 54   49     56     54     46     49     68     50     55     63     56     56     45
+
+           Les repas et les boissons pour les fêtes 50 51 51   50     46     52     63     42     52     56     58     53     42
+
+      Les déplacements pour aller chez vos proches 42 35 43    47     36     31     49     44     46     47     43     45     37
+
+     ©Ipsos bva - Baromètre politique Ipsos bva / CESI Ecole d’ingénieurs - La Tribune Dimanche – Décembre 2026 29
+
+--- page 30 ---
+
+30 ‒
+    L’arbitrage         prévu      entre     épargne        et  dépenses          en   2027
+
+     En pensant à 2027, laquelle des affirmations suivantes correspond le mieux à la manière dont vous envisagez de gérer votre argent ?
+     (A tous)
+
+                        Vous comptez privilégier l'épargne, quitte à devoir
+                                                                                     40
+                               réduire vos dépenses courantes
+
+                        Vous comptez privilégier vos dépenses courantes,
+                                                                                29
+                                quitte à réduire votre épargne
+
+                          Vous n’avez pas les moyens d’épargner car vous
+                           avez déjà du mal à faire face à vos dépenses          31
+                                         courantes
+
+     ©Ipsos bva - Baromètre politique Ipsos bva / CESI Ecole d’ingénieurs - La Tribune Dimanche – Décembre 2026 30
+
+--- page 31 ---
+
+31 ‒
+    L’arbitrage         prévu      entre     épargne        et  dépenses          en   2027     - Détails
+
+     En pensant à 2027, laquelle des affirmations suivantes correspond le mieux à la manière dont vous envisagez de gérer votre argent ?
+     (A tous)
+
+                                                                               Selon la catégorie      Selon les revenus mensuels nets du
+                                                     Selon l’âge
+                                                                              socioprofessionnelle                 foyer
+
+                                                                             Prof.
+                                               Moins de 35 à 59 60 ans Cadre                           Moins de De 1.200 - De 2.000 - 3.000 € et
+                                                                            Inter. Employé Ouvrier Retraité
+                                                35 ans  ans   et plus supérieur                         1.200 € 2.000 € 3.000 € plus
+                                          Ens.
+  Vous comptez privilégier l'épargne, quitte à
+                                          40     49      41    32      51    48     42     44     29     33     39     41     45
+      devoir réduire vos dépenses courantes
+
+      Vous comptez privilégier vos dépenses
+                                          29      25     21     41    24     19     21     28     42     23     28     32     32
+    courantes, quitte à réduire votre épargne
+
+   Vous n’avez pas les moyens d’épargner car
+      vous avez déjà du mal à faire face à vos 31 26    38     27     25     33     37     28     29     44     33     27     23
+                     dépenses courantes
+
+     ©Ipsos bva - Baromètre politique Ipsos bva / CESI Ecole d’ingénieurs - La Tribune Dimanche – Décembre 2026 31
+
+--- page 32 ---
+
+ANNEXES
+
+--- page 33 ---
+
+Méthodologie
+
+         ÉCHANTILLON                              DATES    DE  TERRAIN                METHODOLOGIE
+
+                                                  Du 16 au 17 décembre 2026
+         1000 personnes,                                                              Échantillon interrogé par Internet via
+         constituant un échantillon                                                   l’Access Panel Online d’Ipsos.
+         national représentatif de la
+                                                                                      Méthode  des quotas :
+         population française, âgée de 18
+                                                                                      sexe, âge, profession de la personne
+         ans et plus.
+                                                                                      interrogée, catégorie
+                                                                                      d’agglomération, région.
+
+                                                                           Note de lecture : tous les résultats sont exprimés en pourcentages (%)
+
+       Ce rapport a été réalisé pour :
+
+            Ce rapport a été élaboré dans le respect de la norme internationale ISO 20252E t«udes de marché, études sociales et d’opinio»n.
+
+            Ce rapport a été relu par Brice Teinturier, Directeur Général délégué d’Ipsos.
+
+     ©Ipsos bva - Baromètre politique Ipsos bva / CESI Ecole d’ingénieurs - La Tribune Dimanche – Décembre 2026 33
+
+--- page 34 ---
+
+NOS     ENGAGEMENTS
+
+      CODES        PROFESSIONNELS,                 CERTIFICATION             QUALITE
+
+      CONSERVATION               ET   PROTECTION            DES     DONNEES
+
+           Ipsos est membre des organismes professionnels français et
+                                                                                  Ipsos France est certifiée ISO 20252 :
+           européens des études de marché et d’opinion suivants :
+                                                                                  Market Research - version 2019
+              SYNTEC (syndicat professionnel des sociétés d’études de             par AFNOR CERTIFICATION
+              marché en france ; www.Syntec-etudes.Com )
+                                                                         Ce document est élaboré dans le respect de ces codes et normes
+              ESOMAR  (European Society for Opinion and Market
+                                                                         internationales.
+              Research, www.Esomar.Org)
+
+         Ipsos France s’engage à appliquer le code ICC/Esomar des études de marché et d’opinion. Ce code définit les règles déontologiques des professionnels
+         des études de marché et établit les mesures de protection dont bénéficient les personnes interrogées.
+                Ipsos s’engage à respecter les lois applicables. Ipsos a désigné un Data Protection Officer et a mis place un plan de conformité au Règlement
+
+                Général sur la Protection des Données (Règlement (UE) 2016/679). Pour plus d’informations sur notre politique en matière de protection des
+                données personnelles : https://www.ipsos.com/fr-fr/confidentialite-et-protection-des-donnees-personnelles
+
+         A ce titre, la durée de conservation des données personnelles des personnes interviewées dans le cadre d’une étude est, à moins d’un engagement
+         contractuel spécifique :
+
+           •  de 12 mois suivant la date de fin d’une étude Ad Hoc .
+
+           •  de 36 mois suivant la date de fin de chaque vague d’une étude récurrente.
+
+     ©Ipsos bva - Baromètre politique Ipsos bva / CESI Ecole d’ingénieurs - La Tribune Dimanche – Décembre 2026 34
+
+--- page 35 ---
+
+Fiabilité   des  résultats    :
+
+        Études        auto-administrées                     online
+
+         La fiabilité globale d’une enquête est le résultat du contrôle de toutes les composantes d’erreurs, c’est pourquoi Ipsos
+         impose des contrôles et des procédures strictes à toutes les phases de l’étude.
+
+                                                                        Suivi du terrain: La collecte est suivie et contrôlée (pénétration,
+         EN AMONT DU RECUEIL
+                                                                        durée d’interview, cohérence des réponses, suivi du comportement
+        • Echantillon : structure et représentativité                   du répondant, taux de participation, nombre de relances,…).
+        • Questionnaire : le questionnaire est rédigé en suivant un process de
+          rédaction comprenant 12 standards obligatoires. Il est relu et validé par un
+                                                                    EN AVAL DU RECUEIL
+          niveau senior puis envoyé au client pour validation finale. La
+          programmation (ou script du questionnaire) est testée par au moins 2
+                                                                   • Les résultats sont analysés en respectant les méthodes d’analyses
+          personnes puis validée.
+                                                                     statistiques (intervalle de confiance versus taille d’échantillon, tests de
+                                                                     significativité). Les premiers résultats sont systématiquement contrôlés
+                                                                     versus les résultats bruts issus de la collecte. La cohérence des résultats
+         LORS DU RECUEIL
+                                                                     est aussi contrôlée (notamment les résultats observés versus les sources de
+                                                                     comparaison en notre possession).
+        • Echantillonnage: Ipsos impose des règles d’exploitation très strictes de
+          ses bases de tirages afin de maximiser le caractère aléatoire de la
+                                                                   • Dans le cas d’une pondération de l’échantillon (méthode de calage sur
+          sélection de l’échantillon: tirage aléatoire, taux de sollicitation, taux de
+                                                                     marges), celle-ci est contrôlée par les équipes de traitement (DP) puis
+          participation, abandon en cours, hors cible…
+                                                                     validée par les équipes études.
+        • Suivi du terrain: La collecte est suivie et contrôlée (pénétration, durée
+          d’interview, cohérence des réponses, suivi du comportement du
+          répondant, taux de participation, nombre de relances,…).
+     ©Ipsos bva - Baromètre politique Ipsos bva / CESI Ecole d’ingénieurs - La Tribune Dimanche – Décembre 2026 35
+
+--- page 36 ---
+
+FIABILITÉ         DES    RÉSULTATS
+
+     Feuille   de  calcul
+
+     En  l’occurrence       s’agissant      de  cette    étude    :
+
+     • Intervalle de confiance : 95%
+
+     • Taille d’échantillon : 1000
+
+     Les   proportions       observées       sont   comprises       entre     :
+
+                     Borne Supérieure (%)
+                     Proportion observée (%)
+
+                     Borne Inférieure (%)
+
+                                  1%  2%  5% 10% 15% 20% 25% 30% 35% 40% 45% 50% 55% 60% 65% 70% 75% 80% 85% 90% 95% 98% 99%
+                     Borne Supérieure (%) 1,6% 2,9% 6,4% 11,9% 17,2% 22,5% 27,7% 32,8% 38,0% 43,0% 48,1% 53,1% 58,1% 63,0% 68,0% 72,8% 77,7% 82,5% 87,2% 91,9% 96,4% 98,9% 99,6%
+                     Proportion observée (%) 1% 2% 5% 10% 15% 20% 25% 30% 35% 40% 45% 50% 55% 60% 65% 70% 75% 80% 85% 90% 95% 98% 99%
+                     Borne Inférieure (%) 0,4% 1,1% 3,6% 8,1% 12,8% 17,5% 22,3% 27,2% 32,0% 37,0% 41,9% 46,9% 51,9% 57,0% 62,0% 67,2% 72,3% 77,5% 82,8% 88,1% 93,6% 97,1% 98,4%
+
+     ©Ipsos bva - Baromètre politique Ipsos bva / CESI Ecole d’ingénieurs - La Tribune Dimanche – Décembre 2026 36
+
+--- page 37 ---
+
+FICHE      TECHNIQUE
+
+         Étude  CAWI   sur  panel  IIS
+
+          ÉCHANTILLON                               COLLECTE  DE DONNÉES                     TRAITEMENTS   DES DONNÉES
+
+          Population cible : 1000 personnes,          Dates de terrain : Du 16 au 17 décembre 2026 Echantillon pondéré
+          constituant un échantillon national
+                                                      Taille de l’échantillon final : 1 000 individus Méthode de pondération utilisée :
+          représentatif de la population française, âgée
+                                                                                                méthode de calage sur marges par
+          de 18 ans et plus                           Mode de recueil : On line sur panel IIS
+                                                                                                itération
+          Tirage de l’échantillon : échantillon constitué Type d’incentive : Programme de fidélisation
+                                                                                                Critères de pondération : sexe, âge,
+          par tirage aléatoire dans la base des panélistes avec système de récompense par cumul de
+                                                                                                profession de la personne interrogée,
+          éligibles pour l’étude.                     points pour les panélistes
+                                                                                                catégorie d’agglomération, région,
+          Critères et sources de représentativité : sexe, Méthodes de contrôle de la qualité des
+                                                                                                vote lors du premier tour de l’élection
+          âge, profession de la personne interrogée,  réponses: surveillance des comportements de
+                                                                                                présidentielle de 2022, vote lors des
+          catégorie d’agglomération, région           réponse des panélistes (Repérage des réponses
+                                                                                                élections européennes 2024.
+                                                      trop rapides ou négligées (cochées en ligne
+                                                      droite ou zig zag par exemple)
+                                                      Contrôle de l’IP et cohérence des données
+                                                      démographiques.                               Compléments d’informations
+                                                                                               méthodologiques disponibles sur demande
+                                                      Les données seront conservées 2 ans
+     ©Ipsos bva - Baromètre politique Ipsos bva / CESI Ecole d’ingénieurs - La Tribune Dimanche – Décembre 2026 37
+
+--- page 38 ---
+
+FICHE      TECHNIQUE
+
+         Organisation   (Étude   sur panel  online)
+
+          LES ACTIVITÉS CONDUITES OU COORDONNÉES       LES ACTIVITÉS RÉALISÉES PAR LES           LES ACTIVITÉS CONFIÉES À NOS
+          PAR LES ÉQUIPES IPSOS EN FRANCE              ÉQUIPES IPSOS LOCALES EXPERTES            PARTENAIRES RÉFÉRENCÉS
+                                                       DE L’ACTIVITÉ
+           Design et méthodologie
+                                                        Scripting                                Aucune dans le cadre de cette étude
+           Elaboration du questionnaire / validation du
+           scripting                                    Echantillonnage
+           Coordination de la collecte
+                                                        Emailing
+           Traitement des données
+                                                        Collecte des données en France
+           Validation des analyses statistiques
+           Elaboration du rapport d’étude
+           Conception de la présentation des résultats
+           Mise en forme des résultats
+           Présentation orale
+
+           Analyses et synthèse
+
+     ©Ipsos bva - Baromètre politique Ipsos bva / CESI Ecole d’ingénieurs - La Tribune Dimanche – Décembre 2026 38
+
+--- page 39 ---
+
+À   PROPOS       D’IPSOS                               GAME      CHANGERS
+
+         Ipsos est l’un des leaders mondiaux des études de marché et des Dans un monde qui évolue rapidement, s’appuyer sur des
+         sondages d’opinion, présent dans 90 marchés et comptant près données fiables pour prendre les bonnes décisions n’a jamais été
+         de 20 000 collaborateurs.                              aussi important.
+
+         Nos chercheurs, analystes et scientifiques sont passionnément Chez Ipsos, nous sommes convaincus que nos clients cherchent
+
+         curieux et ont développé des capacités multi-spécialistes qui plus qu’un simple fournisseur de données. Ils ont besoin d’un
+         permettent de fournir des informations et des analyses poussées véritable partenaire qui leur procure des informations précises et
+         sur les actions, les opinions et les motivations des citoyens, des pertinentes, et les transforme en connaissances pour leur
+         consommateurs, des patients, des clients et des employés. permettre de passer à l’action.
+
+         Nos 75 solutions s’appuient sur des données primaires provenant Voilà pourquoi nos experts, curieux et passionnés, délivrent les
+         de nos enquêtes, de notre suivi des réseaux sociaux et de mesures les plus exactes pour en extraire l’information qui
+         techniques qualitatives ou observationnelles.          permettra d’avoir une vraie compréhension de la Société, des
+                                                                Marchés et des Individus.
+
+         Notre signature « Game Changers » résume bien notre ambition
+         d’aider nos 5 000 clients à évoluer avec confiance dans un monde Nous mêlons notre savoir-faire au meilleur des sciences et de la
+         en rapide évolution.                                   technologie, et appliquons nos quatre principes de sécurité,
+                                                                simplicité, rapidité et de substance à tout ce que nous
+         Créé en France en 1975, Ipsos est coté à l’Euronext Paris depuis le produisons.
+         1er juillet 1999. L’entreprise fait partie des indices SBF 120, Mid- Pour permettre à nos clients d’agir avec plus de rapidité,
+         60, STOXX Europe 600 et est éligible au service de règlement d’ingéniosité et d’audace.
+         différé (SRD).
+         ISIN code FR0000073298, Reuters ISOS.PA, Bloomberg IPS:FP La clef du succès se résume par une vérité simple :
+                                                                You act better when you are sure.
+
+         www.ipsos.com
+         35 rue du Val de Marne
+         75 628 Paris, Cedex 13 France
+         Tel. +33 1 41 98 90 00
+
+                                                                  39
