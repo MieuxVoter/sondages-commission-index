@@ -1,0 +1,2131 @@
+# notice commission des sondages
+# source_pdf: archives/2026/decembre/10443-pres-barometre-image-rn-verian-le-monde-18-decembre.pdf
+# extraction: pdfplumber (layout=True)
+
+--- page 1 ---
+
+Baromètre                        d’image
+
+     du       Rassemblement
+
+     National
+
+     Edition  Décembre      2026  – Une  enquête    Verian
+
+     Laure Salvaing
+     Guillaume Caline
+
+     Eddy Vautrin-Dumaine
+     Chloé Alexandre
+
+     Décembre 2026
+
+                                Notice    pour  le  site de  la Commission       des   Sondages
+
+      Toute reprise, totale ou partielle, des résultats de cette étude doit être accompagnée de la mention «Enquête Verian pour Le Monde »
+
+--- page 2 ---
+
+Méthodologie
+
+--- page 3 ---
+
+Notice        pour      la   Commission               des     Sondages
+
+     Précisions    sur la méthodologie
+
+       Enquête Verian pour Le MONDE
+
+       Date de publication dans LE MONDE        vendredi 18 décembre  2026
+
+       Levée d’embargo                          vendredi 18 décembre  2026 à 7h
+
+       Date de terrain                          Du 11 au 14 décembre  2026
+
+       Nombre  d’interviews                     1522
+
+       Mode  de recueil                         Les interviews ont été réalisées en ligne sur Panel. Les panélistes ayant complété le
+                                                questionnaire obtiennent des points cumulables pour une valeur inférieure à 1 euro
+
+       Echantillon                              Echantillon représentatif de la population âgée de 18 ans et plus. La
+                                                représentativité de l’échantillon est assurée par la méthode des quotas (sexe, âge,
+                                                profession de la personne de référence et région).
+
+       Redressement                             L’enquête a fait l’objet d’un redressement sociodémographique (données INSEE)
+                                                sur les variables de quotas et d’un redressement politique sur le rappel de vote au
+                                                1er tour de l’élection présidentielle de 2022
+
+       Marge  d’erreur                          Les résultats de cette enquête sont soumis aux marges d’erreurs inhérentes aux lois
+                                                statistiques, elles sont précisées plus loin.
+
+           Baromètre d’image du Rassemblement National                                                                         3
+
+--- page 4 ---
+
+La   méthodologie
+
+      Echantillon                                 Mode   de recueil                          Dates  de  terrain
+
+      Échantillon de 1522 personnes,              • Les interviews ont été réalisées         • Le terrain s’est déroulé du
+      représentatif de l’ensemble de la            en ligne sur Panel.                         11 au 14 décembre  2026
+      population âgée de  18 ans et plus
+                                                  • Questionnaire quantitatif
+                                                   autoadministré
+
+      Méthode  des quotas (sexe, âge,
+      profession de la personne de
+
+      référence) et stratification par
+      région et catégorie
+      d’agglomération
+                                                    La plupart des évolutions indiquées font référence aux résultats de la vague précédente réalisée
+                                                    selon la même méthodologie en janvier 2026.
+
+     Verian Baromètre d’image du Rassemblement National                                                                        4
+
+--- page 5 ---
+
+1
+
+     La      perception                    du       Rassemblement
+
+     National
+
+     Verian Baromètre d’image du Rassemblement National                                                                        5
+
+--- page 6 ---
+
+Les    sentiments          vis-à-vis      du   RN
+
+     Lorsque  vous pensez  au  RN, vous  ressentez …
+
+     En %
+     2 réponses maximum
+
+                                                   Cité en premier Total réponses citées
+
+                                        De la peur         22                33  (+4)
+
+                                      De la colère      14             26  (-1)            ST Sentiments négatifs
+                                                                                           49%
+                                        De l'espoir    13          22  (-7)                         (+1)
+
+                             De  l'incompréhension   8           20  (-3)
+
+                                                                                           ST Sentiments positifs
+                                        De l'intérêt   13        20  (-5)
+                                                                                           35%
+                                                                                                    (-7)
+                                  De  l'indifférence  11      16  (-2)
+                                       Du  respect  4    9 (-4)
+
+                                 De l'enthousiasme 3    8 (-1)
+
+                                      Sans opinion         13  (=)
+
+     Verian Baromètre d’image du Rassemblement National                                                                        6
+
+--- page 7 ---
+
+Le   niveau      d’adhésion          global     aux    idées     du   RN
+
+     Diriez-vous que  vous êtes tout à fait d'accord, assez  d'accord,  plutôt en désaccord   ou  tout à fait en désaccord
+     avec  les idées défendues   par le Rassemblement    National  ?
+
+     En %
+
+     Évolutions depuis 1984              86
+                 80                        80
+                              79      79
+               78
+                   77                                           77
+                     76             76          75
+                            74
+                                                   73 7 3         72
+                                               71
+                                  70                   70                        70
+           67          65                                                           68
+                                                                             63        67
+                                                                    62 6 3 62 62        62
+                                                                                           61
+                                                                         59
+       57
+                                                                                             57             Total en désaccord
+                                                                                               54
+                                                                                                    49      (+5)
+                                                                                                50
+                                                                                                  44
+                                                                                                39
+                                                                                                  42        Total d’accord
+                                                                         34
+                        32                                             32  33  33             33    39
+                                                                             31             31              (-3)
+                                  28           28       26         31                   29 29
+         26                                                                         26 2 6
+                                                   24 2 4                         24
+           23               23                                    22
+                                                 22
+                     18       19    20 20                                                                   Sans opinion: 12%
+               18                                               18
+                   17                      17
+                 16
+                                         11
+     Verian Baromètre d’image du Rassemblement National                                                                        7
+
+--- page 8 ---
+
+La   perception         du    danger       représenté         par   le  RN
+
+     Pensez-vous   que le Rassemblement     national représente  un danger   pour la démocratie   en  France  ?
+
+     En %
+
+     Évolutions depuis 1983            75
+                                 73      73 73
+                                     71
+                                                 70 70
+                     67                             67
+                         66    66                      66
+                   65      65                            65
+                                             62
+                                                                              58
+                                                                   56        56 56
+                 55                                                                55
+                                                                           54
+                                                                     53
+                                                                                                            Non, il ne représente
+                                                                                     51        51
+             50                                                52        50            49
+           44                                                          47                48 46      48      pas un danger  (-5)
+                                                                                             45
+                                                                                                 44
+         43 43                                                   42    47 43         41 42 42 41            Oui, il représente
+         38                                                        3739    38 38 38 39              39      un  danger
+                                                                                                                        (+7)
+             34                                                               36            41   41
+                 33                          33
+                                                                                              38
+                                                       30
+                               28               26   29  29
+                   27      27
+                     25  26          25   24      26
+                                 23      24                                                                 Sans opinion:  13%
+                                       19
+     Verian Baromètre d’image du Rassemblement National                                                                        8
+
+--- page 9 ---
+
+L’adhésion          aux    constats       et  solutions       proposés         par   Marine        Le   Pen
+
+     Laquelle  des propositions suivantes  se rapproche   le plus de ce que  vous pensez   de Marine  Le Pen  :
+
+     En %
+                                                          Sympathisants de gauche        Bloc central             Sympathisants LR
+                                                               15    ST 23%             7  8   ST 47%             9      ST 67%
+     Vous adhérez aux constats qu’elle exprime et aux solutions    18                                                 20
+                                                                       (-4)                       (+8)                     (-4)
+     qu’elle propose
+                                                                                                             24
+     Vous adhérez aux constats qu’elle exprime, mais pas aux
+                                                                                              39
+                                                                                    46
+     solutions qu’elle propose
+                                                           76
+     Vous n’adhérez ni aux constats qu’elle exprime, ni aux
+                                                                                                                     47
+     solutions qu’elle propose
+     Sans opinion
+                                                                            Évolutions depuis 2011
+                       (-2)
+                                                                                                    57
+                        11                                                  55                          54
+                                  25  (-2)                                     47  46     45 49  48
+                                                                                      43
+                                                                                                                     40     40
+                                                                                                                  38     38
+                                             ST adhérent a minima                  35 35  35
+                                                                            32 33            32
+                                                         49%                                     30 29  29        28 27  27
+                                             aux constats        (=)                                                        25
+                                                                                                                  18
+                  40
+               (+2)                                                            11  12 14  13 13 16      11           23  22 24
+                                  24                                                                 8
+                                                                            7
+                                     (+2)
+     Verian Baromètre d’image du Rassemblement National                                                                        9
+
+--- page 10 ---
+
+2
+
+     Le      RN        dans          la     vie      politique                d’aujourd’hui
+
+     VVeerriiaann Baromètre d’image du Rassemblement National                                                                 10
+
+--- page 11 ---
+
+Le   rôle    du   RN     dans     la  vie   politique       française
+
+     Que  vous  soyez en accord   ou en  désaccord   avec  les idées du  Rassemblement    national, selon vous  …
+     En %
+
+       C’est un parti qui a la capacité de participer à un
+       gouvernement
+       C’est seulement un parti qui a vocation à rassembler
+       les votes d’opposition
+
+       Sans opinion
+
+                 (-1)                                          Ensemble           43                  39            18
+                   18
+      Sans opinion                                                                 (-1)               (+2)          (-1)
+                                                 Sympathisants de gauche     21                   66                 13
+                                                                             (-4)                 (+4)               (=)
+                                    43
+                                                             Bloc central       31                 52               17
+                                        (-1)
+                                                                               (+2)                 (-7)            (+6)
+                                                                                    48                   43           9
+                 39                                                                (-15)                 (+12)        (+3)
+
+               (+2)                                                                           91                      7 2
+
+                                                                                              (=)                    (=) (=)
+
+     Verian Baromètre d’image du Rassemblement National                                                                       11
+
+--- page 12 ---
+
+Le   rôle    du   RN     dans     la  vie   politique       française       –   Evolutions
+
+     Que  vous  soyez en accord   ou en  désaccord   avec  les idées du  Rassemblement    national, selon vous  …
+     En %
+
+              Évolutions depuis 2011
+
+                 62                                 62   61
+                                                              59                                          Parti qui a la capacité
+                      57                                           56
+                           54   54   54   54   54
+                                                                        52                                de  participer à un
+                                                                             43  43   43   44   43        gouvernement     (-1)
+                                               38
+                           35   35   36   36                       33   34                                Parti qui a vocation  à
+                      31                            28   28   30             40  39   41   37   39        rassembler   les votes
+                 25
+                                                                                                          d'opposition
+                                                                                                                        (+2)
+
+                                                                                                          Sans opinion:  18%
+
+     Verian Baromètre d’image du Rassemblement National                                                                       12
+
+--- page 13 ---
+
+La   pratique        du   pouvoir       du    RN
+
+     De  la même   manière,  que  vous soyez  en accord   ou en désaccord    avec  les idées du Rassemblement     national, selon
+     vous …
+
+     En %
+
+        Le RN est le seul parti qui peut faire de la politique
+
+        autrement
+        Le RN est un parti qui fait de la politique comme les
+        autres partis
+        Sans opinion
+
+               (-1)
+                                                               Ensemble       27                  54               19
+                   19
+       Sans opinion               27                                           (-3)               (+4)              (-1)
+                                        (-3)     Sympathisants de gauche   11                  73                   16
+                                                                           (-4)                (+3)                 (+1)
+
+                                                             Bloc central   18                    71                 11
+                                                                             (-3)                (+7)                (-4)
+
+                                                                              24                 57                19
+                                                                              (-4)               (-4)              (+8)
+
+                      54
+                                                                                           79                     18    3
+                     (+4)                                                                  (-5)                   (+7) (-2)
+
+     Verian Baromètre d’image du Rassemblement National                                                                       13
+
+--- page 14 ---
+
+La   pratique        du   pouvoir       du    RN    –   Evolutions
+
+     De  la même   manière,  que  vous soyez  en accord   ou en désaccord    avec  les idées du Rassemblement     national, selon
+     vous …
+
+     En %
+
+                      Évolutions depuis 2023
+
+                 63
+                                        59
+                                                                                       54
+                                                                50                                        Parti qui fait de la
+
+                                                                                                          politique comme
+                                                                                                          les autres partis
+                                                                                                                           (+4)
+                                                                30
+                                                                                       27
+                                                                                                          Seul parti qui peut
+                                        25
+                                                                                                          faire de la politique
+                 19
+                                                                                                          autrement
+                                                                                                                      (-3)
+                                                                                                          Sans opinion:  19%
+
+     Verian Baromètre d’image du Rassemblement National                                                                       14
+
+--- page 15 ---
+
+La   capacité       du   RN     à  améliorer        la  situation       actuelle
+
+     Au  regard de  la situation actuelle, diriez-vous que le Rassemblement    national ferait mieux, moins bien  ou ni mieux  ni
+
+     moins  bien que  le gouvernement    actuel  pour améliorer  la situation en France ?
+
+     En %
+
+              Il ferait mieux
+              Il ne ferait ni mieux ni moins bien
+              Il ferait moins bien
+
+              Sans opinion
+
+                  (-2)                                         Ensemble        29            29            29        13
+                     13
+                                                                               (-2)          (-2)          (+6)      (-2)
+                                  29  (-2)       Sympathisants de gauche  6       31                    59             4
+                                                                          (-1)    (-2)                  (+7)           (-4)
+
+                                                             Bloc central  12          40                   45          3
+           (+6) 29                                                         (-1)        (+4)                 (+5)       (-8)
+
+                                                                                33              33          18      16
+                                                                                (-13)           (-4)        (+5)    (+12)
+
+                             29                                                              87                     6 2 5
+
+                                                                                             (=)                  (-1) (=) (+1)
+                             (-2)
+
+     Verian Baromètre d’image du Rassemblement National                                                                       15
+
+--- page 16 ---
+
+Nouvelle
+                                                                                                                              question
+     La   capacité       du   RN     à  améliorer        la  situation       actuelle       –  Evolutions
+
+     Au  regard de  la situation actuelle, diriez-vous que le Rassemblement    national ferait mieux, moins bien  ou ni mieux  ni
+
+     moins  bien que  le gouvernement    actuel  pour améliorer  la situation en France ?
+
+     En %
+
+                      Évolutions depuis 2023
+
+                                                                                                          Ferait mieux (-2)
+
+               43                     44
+                                                                                                          Ferait ni mieux ni
+                                                                                                          moins bien (-2)
+                                                              31                       29
+                                                              31                       29                 Ferait moins bien (+6)
+               22                     21
+                                                                                       29
+                                                              23
+                                      21
+               18
+                                                                                                          Sans opinion:  13%
+
+     Verian Baromètre d’image du Rassemblement National                                                                       16
+
+--- page 17 ---
+
+L’impact        anticipé       d’une     arrivée      au   pouvoir       du   RN
+
+     Et par rapport aux  sujets suivants, pensez-vous  que l’arrivée au pouvoir  du Rassemblement     national aurait un
+     impact…
+
+    En %   Sans opinion Très négatif Plutôt négatif Plutôt positif Très positif
+
+                                                       ST Négatif                                                  ST Positif
+                                        La sécurité des Français 38% (+7)     14     24     14     27       21       48%  (-6)
+
+                                  La réindustrialisation de la France 41% (+9) 20   24     17      26     13         39%  (-5)
+                                           Le pouvoir d’achat 44% (+8)     20      25      19      25    11          36%  (-4)
+
+                                    La qualité des services publics 43% (+7) 22     27     16      25    10          35%  (-5)
+                                         La liberté d’expression 50% (+8) 16      34       16     22    12           34%  (-1)
+
+                         Nouvel itemLe fonctionnement de la démocratie 48% 18      31      17     23     11          34%
+                                    L’indépendance de la justice 45% (+7) 21        30      15    22    12           34%  (-2)
+
+Nouvel item La capacité de la France à attirer des entreprises et des investissements 45% 21 28 17 22   12           34%
+
+ Nouvel item La situation des personnes immigrées ou d’origine étrangère en France 52% 15 36 16   18   15            33%
+                      La voix de la France au sein de l’Union européenne 51% (+8) 16 33    18     21    12           33%  (-3)
+                                La voix de la France dans le monde 50% (+6) 18    32       18     21    11           32%  (-3)
+
+                                     L’endettement de la France 48% (+9) 21       30       18     22    9            31%  (-2)
+
+                          Nouvel item La cohésion de la société française 53% 17  35       18     19   11            30%
+Nouvel item
+    La protection de l’environnement et la lutte contre le changement climatique 49% 25 30 19     18   8             26%
+         Le soutien financier et militaire de la France à l’Ukraine face à la Russie 58% (+11) 21 37 21 13 8         21%  (-1)
+
+     Verian Baromètre d’image du Rassemblement National                                                                       17
+
+--- page 18 ---
+
+L’impact        anticipé       d’une     arrivée      au   pouvoir       du   RN     –  selon     la  préférence
+
+     partisane
+
+     Et par rapport aux  sujets suivants, pensez-vous  que l’arrivée au pouvoir  du Rassemblement     national aurait un
+
+     impact…
+
+    En %
+
+      Plutôt positif
+      Très positif
+                                                La réindustrialisation                               La qualité des services
+
+                      La sécurité des Français  de la France               Le pouvoir d’achat        publics
+
+                                     ST Positif                ST Positif                ST Positif                 ST Positif
+
+            Ensemble  27  21           48 (-6)  26  13           39 (-5)   25 11           36  (-4)   25 10            35 (-5)
+
+         Sympathisants
+
+                       34      60      94  (=)    46     44      90 (-1)     50      39     89 (-1)      49     39     88 (-1)
+
+                        49    20       69 (-9)    36 10          46 (-8)    34  12          46 (-7)     44   6         50 (-5)
+
+           Bloc central 37 10          47 (+5)   24 5            29  (=)  17 4              21 (-2)   19 3             22 (=)
+
+             Gauche   145              19 (-13) 132              15 (-10) 12 4              16 (-5)   8 3              11 (-11)
+
+     Verian Baromètre d’image du Rassemblement National                                                                       18
+
+--- page 19 ---
+
+L’impact        anticipé       d’une     arrivée      au   pouvoir       du   RN     –  selon     la  préférence
+
+     partisane
+
+     Et par rapport aux  sujets suivants, pensez-vous  que l’arrivée au pouvoir  du Rassemblement     national aurait un
+
+     impact…
+
+    En %
+
+      Plutôt positif
+      Très positif
+                                                                                                       La capacité de la France
+                                                Le fonctionnement de la     L’indépendance  de la      à attirer des entreprises et
+                      La liberté d’expression   démocratie                  justice                    des investissements
+
+                                    ST Positif  Nouvel item    ST Positif                  ST Positif  Nouvel item    ST Positif
+
+            Ensemble  22 12            34 (-1)   23 11            34        22 12            34  (-2)  22 12           34
+
+         Sympathisants
+
+                        49     40      89 (+1)     47      41     88           49    37      86  (+1)    48      38     86
+
+                       31 11           42 (-5)    35   9          44         23 13           36 (-14)   29 11           40
+
+           Bloc central 145            19 (+4)  153               18        145              19  (+1) 135               18
+
+             Gauche   8 3              11 (-7)  7 3               10        8 3              11 (-10) 11 4              15
+
+     Verian Baromètre d’image du Rassemblement National                                                                       19
+
+--- page 20 ---
+
+L’impact        anticipé       d’une     arrivée      au   pouvoir       du   RN     –  selon     la  préférence
+
+     partisane
+
+     Et par rapport aux  sujets suivants, pensez-vous  que l’arrivée au pouvoir  du Rassemblement     national aurait un
+
+     impact…
+
+    En %
+
+      Plutôt positif
+      Très positif
+                      La situation des personnes La voix de la France au
+                      immigrées ou d’origine    sein de l’Union             La voix de la France dans  L’endettement de la
+                      étrangère en France       européenne                  le monde                   France
+
+                     Nouvel item    ST Positif                 ST Positif                  ST Positif                 ST Positif
+
+            Ensemble  1815             33        21 12            33 (-3)   2111             32  (-3)  22 9            31 (-2)
+
+         Sympathisants
+
+                        38    45       83          45     39      84 (-1)      47     42     89  (+2)     51     32     83 (+4)
+
+                      22 19            41        23 10            33 (-18)   23 11           34 (-15)   28 5            33 (-6)
+
+           Bloc central 147            21       136               19 (+1)   10 4             14  (=)  13 4              17 (=)
+
+             Gauche   7 5              12       84                12 (-7)   7 3              10  (-7) 102               12 (-5)
+
+     Verian Baromètre d’image du Rassemblement National                                                                       20
+
+--- page 21 ---
+
+L’impact        anticipé       d’une     arrivée      au   pouvoir       du   RN     –  selon     la  préférence
+
+     partisane
+
+     Et par rapport aux  sujets suivants, pensez-vous  que l’arrivée au pouvoir  du Rassemblement     national aurait un
+
+     impact…
+
+    En %
+
+      Plutôt positif                            La protection de
+      Très positif
+                                                l’environnement et la lutte Le soutien financier et
+                      La cohésion de la société contre le changement        militaire de la France à
+                      française                 climatique                  l’Ukraine face à la Russie
+
+                     Nouvel item    ST Positif  Nouvel item    ST Positif                  ST Positif
+
+            Ensemble  1911             30        18 8             26        138              21  (-1)
+
+         Sympathisants
+
+                        44     40      84          42    29       71         30   25         55  (+2)
+
+                      25 12            37        18 9             27        136              19 (-11)
+
+           Bloc central 8 3            11       131               14        5 4               9  (+1)
+
+             Gauche   7 3              10       84                12        94               13  (-3)
+
+     Verian Baromètre d’image du Rassemblement National                                                                       21
+
+--- page 22 ---
+
+Nouvelle
+                                                                                                                              question
+     La   capacité       à  appliquer        son    programme
+
+     Si le Rassemblement   national  remportait la prochaine   élection présidentielle, pensez-vous  qu’il parviendrait à
+
+     appliquer…   ?
+
+     En %
+
+         La plus grande partie de son programme
+         Une partie seulement de son programme
+         Très peu de son programme
+         Rien ou presque de son programme
+         Sans opinion
+
+                                                               Ensemble     15        30           24         19     12
+                     12       15
+
+                                                 Sympathisants de gauche  6     23           28            34         9
+
+               19
+                                                             Bloc central 4      29               41             22     4
+
+                                   30
+                                                                           10        36               33         14    7
+
+                     24                                                              55                     41         13
+
+     Verian Baromètre d’image du Rassemblement National                                                                       22
+
+--- page 23 ---
+
+3
+
+     Image             comparée                    du      RN        et     de      LFI
+
+     VVeerriiaann Baromètre d’image du Rassemblement National                                                                 23
+
+--- page 24 ---
+
+Nouvelle
+                                                                                                                              question
+     L’image       du    Rassemblement               National
+
+     Pour chacun   des  qualificatifs suivants, diriez-vous qu'il s'applique très bien, assez bien, assez mal ou très mal au
+     Rassemblement     national aujourd'hui ?
+
+    En %   Sans opinion S’applique très mal S’applique assez mal S’applique assez bien S’applique très bien
+                                                                                                      ST s’applique bien
+                                                 ST s’applique mal
+
+                    Est proche des préoccupations des Français 41%    10    24     17      28      21         49%
+
+     Propose une véritable alternative aux partis qui ont gouverné la
+                                                      44%           14     29      15     24     18           42%
+                                               France
+
+           Dispose de responsables capables d’exercer le pouvoir 47% 12    32      15     26      15          41%
+
+                       Est capable de rassembler des Français 48%  13     31       17     25     14           39%
+
+                Est capable de bien gérer les finances publiques 50% 18   34       16    20    12             32%
+
+                     Est crédible sur les questions économiques 53% 15   35        18     22   10             32%
+
+      Apporte des solutions sur les questions environnementales et le
+                                                      53%      22        33       20     17   8               25%
+                                  changement climatique
+
+     Verian Baromètre d’image du Rassemblement National                                                                       24
+
+--- page 25 ---
+
+Nouvelle
+                                                                                                                              question
+     L’image       de   la  France       Insoumise
+
+     Pour chacun   des  qualificatifs suivants, diriez-vous qu'il s'applique très bien, assez bien, assez mal ou très mal à la
+     France  insoumise  aujourd'hui ?
+
+    En %   Sans opinion S’applique très mal S’applique assez mal S’applique assez bien S’applique très bien
+                                                                                                      ST s’applique bien
+                                                 ST s’applique mal
+
+                   Est proche des préoccupations des Français 53% 12      36       17    21     14            35%
+
+     Propose une véritable alternative aux partis qui ont gouverné la
+                                                      55%        11      39        16    20    14             34%
+                                               France
+
+           Dispose de responsables capables d’exercer le pouvoir 60% 11  45        15    18   11              29%
+
+                       Est capable de rassembler des Français 60% 11    43         17    18   11              29%
+
+      Apporte des solutions sur les questions environnementales et le
+                                                      55%       17       36       19     17   11              28%
+                                  changement climatique
+                     Est crédible sur les questions économiques 60% 13   46        14    17   10              27%
+
+                Est capable de bien gérer les finances publiques 61% 13 46         15   15   11               26%
+
+     Verian Baromètre d’image du Rassemblement National                                                                       25
+
+--- page 26 ---
+
+Nouvelle
+                                                                                                                              question
+     Image       comparée         du    RN    et  de   LFI
+
+    En %
+
+                   S’applique assez bien S’applique très bien
+
+                                                                  ST s’applique bien                      ST s’applique bien
+
+              Est proche des préoccupations des Français 28 21        49%             21   14                 35%
+
+         Propose une véritable alternative aux partis qui ont
+                                                   24    18           42%             20  14                  34%
+                                gouverné la France
+      Dispose de responsables capables d’exercer le pouvoir 26 15     41%            18  11                   29%
+
+                  Est capable de rassembler des Français 25 14        39%            18  11                   29%
+
+           Est capable de bien gérer les finances publiques 20 12     32%            15 11                    26%
+
+                Est crédible sur les questions économiques 22 10      32%            17  10                   27%
+
+    Apporte des solutions sur les questions environnementales
+                                                  17  8               25%            17  11                   28%
+                         et le changement climatique
+
+     Verian Baromètre d’image du Rassemblement National                                                                       26
+
+--- page 27 ---
+
+4
+
+     La      perception                    des        personnalités                        du       RN
+
+     Verian Baromètre d’image du Rassemblement National                                                                       27
+
+--- page 28 ---
+
+Perception         du    caractère       dangereux          pour     la  démocratie          de   différentes
+
+     personnalités           politiques
+
+     Pour chacune    des personnalités  suivantes, pensez-vous   qu’elle représente  aujourd'hui un danger   pour  la
+
+     démocratie   en  France  ?
+                                             Sans opinion Non, pas du tout Non plutôt pas Oui, plutôt Oui, tout à fait Évolutions depuis 2022
+     En %
+                                      ST Non                                                         ST Oui
+                                                                                                                            70  67
+                                                                                                                    49  47
+             Jean-Luc Mélenchon       25%        8    15    10     15              52                67%    29  39
+                                       (+2)                                                           (-3)
+                                                                                                            62  68  68  59  65  65
+                    Eric Zemmour      27%        8    14     13     18               47              65%
+                                       (+1)                                                           (=)                   56  55
+               Emmanuel   Macron      38%        7    17        21        21            34           55%    31  36  38  44
+                                       (+2)                                                           (-1)
+                                                                                                            50  54  51  47  49  53
+                    Marine Le Pen     39%        8      23        16     14            39            53%
+                                       (-4)                                                           (+4)
+                  Jordan Bardella     40%        9       24        16      15          36            51%        41  39  45  47  51
+                                       (-3)                                                           (+4)
+       Nouvelle personnalité Bruno Retailleau 47%  18       17         30          18       17       35%
+      Nouvelle personnalité Edouard Philippe 52%  13      19           33           20       15      35%
+
+         Nouvelle personnalité Gabriel Attal 54% 12      19            35           18      16       34%
+
+                     David Lisnard    44%           23         20         24        17      16       33%
+        Nouvelle personnalité
+             Raphael Glucksmann       52%           21        22           30          15    12      27%
+  Nouvelle personnalité
+                                                                                                            Janv. Déc. Nov. Nov. Janv. Déc.
+                                                                                                            2022 2022 2023 2024 2026 2026
+     Verian Baromètre d’image du Rassemblement National                                                                       28
+
+--- page 29 ---
+
+Perception         de   Marine        Le   Pen
+
+     Que  pensez-vous   de  Marine  Le Pen aujourd'hui  ? Est-elle à vos yeux…
+
+                Plutôt la représentante d’une extrême droite nationaliste Plutôt la représentante d’une droite patriote et attachée aux
+    En %        et xénophobe                                        valeurs traditionnelles
+
+                    Sans opinion
+                       (-4)
+
+                           13
+
+                                                                                  Ensemble   13        45             42
+                                                                                             (-4)      (-2)           (+6)
+
+                                                                     Sympathisant de gauche  7  17              76
+                                                   45   (-2)
+                                                                                            (-2) (-8)           (+10)
+                                                                                Bloc central 4    34               62
+                                                                                            (-7)  (-3)            (+10)
+
+                                                                             Les républicains 12           66             22
+                   42                                                                        (+8)         (-10)          (+2)
+
+               (+6)                                                                     RN  3               85             12
+
+                                                                                            (=)             (-5)           (+5)
+
+     Verian Baromètre d’image du Rassemblement National                                                                       29
+
+--- page 30 ---
+
+L’évolution         de   la  perception         de   Marine        Le   Pen
+
+     Que  pensez-vous   de  Marine  Le Pen aujourd'hui  ? Est-elle à vos yeux…
+
+    En %
+
+    Évolutions depuis 2010
+
+                                                 51
+                                             49       49
+                                                                         48   48  48
+                                   47   47                                             47
+                46                                                  46                      45
+                     45       46
+                          44
+            43                          41
+                                                                                            42      Plutôt la représentante d’une droite
+                     41            41
+                                             40                                                     patriote et attachée aux valeurs
+                          43  43                      39
+                                                 38                   40                            traditionnelles (-2)
+                37
+            36                                                           36            36
+                                                                                  35
+                                                                              34
+                                                                                                    Plutôt la représentante d’une
+                                                                                                    extrême droite nationaliste et
+                                                                                                    xénophobe (+6)
+                                                                                                    Sans opinion: 13%
+
+     Verian Baromètre d’image du Rassemblement National                                                                       30
+
+--- page 31 ---
+
+L’image       de   Marine        Le   Pen
+
+     Pour chacun   des  qualificatifs suivants, diriez-vous qu’il s’applique très bien, assez bien, assez mal ou très mal à
+     l’image  que  vous avez  de Marine  Le Pen  ?
+
+    En %   Sans opinion S’applique très mal S’applique assez mal S’applique assez bien S’applique très bien
+
+                                                 ST s’applique mal                                            ST s’applique bien
+
+                          Capable de prendre des décisions 39%           10     26     13      29        22          51%
+                                                      (+5)                                                            (-4)
+
+               Comprend les problèmes quotidiens des Français 43%      10      29      14      27       20           47%
+                                                      (+5)                                                            (-3)
+
+      A de nouvelles idées pour résoudre les problèmes de la France 48% 11   31       17      24      17             41%
+                                                      (+5)                                                            (-3)
+
+                              Sympathique et chaleureuse 53%       10       36        17      21     16              37%
+                                                      (+4)                                                            (-1)
+
+                  Capable de rassembler au-delà de son camp 52%    12       34        18      22     14              36%
+                                                      (+6)                                                            (-3)
+
+                  Ferait une bonne présidente de la République 52% 12        40        12    19     17               36%
+                                                      (+4)                                                            (+2)
+
+                                Honnête, inspire confiance 55%    12        41         14    19     14               33%
+                                                      (+4)                                                            (-1)
+
+     Verian Baromètre d’image du Rassemblement National                                                                       31
+
+--- page 32 ---
+
+L’image       de   Marine        Le   Pen    –   Evolutions         (2013-2026)
+
+     Pour chacun   des  qualificatifs suivants, diriez-vous qu’il s’applique très bien, assez bien, assez mal ou très mal à
+     l’image  que  vous avez  de Marine  Le Pen  ?
+
+      ST s’applique bien
+
+      Évolutions depuis 2013
+
+                 69          69
+    69      68         67                                                  67
+
+            58
+            56    56                                            57   56    56                Capable de prendre des décisions
+                                                                                 55
+                                                    53
+     53           52   50               52       51        52  52    50    50    50    51    Comprend les problèmes quotidiens des Français
+                             49    49
+     49               49                                             48               47
+                                         45                    45                            A de nouvelles idées pour résoudre les
+                                                                                 44
+                             42                     42                     42                problèmes de la France
+          40 40                    40          39          42  3939  41          39    41
+                                                                                 38
+                  37                                37     33                          37    Sympathique et chaleureuse
+     3 3 5 7 37   34   3 3 2 5 35 36    32    36    34     32  33    34 38 3 3 9 4 34 36 36  Capable de rassembler au-delà de son camp
+     34          33    28    28    30  2828         29      32  27    32   33    34   33     Ferait une bonne présidente de la République
+                                   26
+                             24                     2244   27
+                       22        25     23    22          23
+                                                                                             Honnête, inspire confiance
+                                   19    19
+                                   16
+     Janv. Févr. Févr. Févr. Févr. Févr. Févr. Févr. Mai Janv. Déc. Nov. 2023 Nov. 2024 Janv. Déc.
+      2013 2014  2015  2016  2017 2018  2019  2020  2021 2022  2022             2026  2026
+     Verian Baromètre d’image du Rassemblement National                                                                       32
+
+--- page 33 ---
+
+L’image       de   Jordan        Bardella
+
+     Pour chacun   des  qualificatifs suivants, diriez-vous qu’il s’applique très bien, assez bien, assez mal ou très mal à
+     l’image  que  vous avez  de Jordan  Bardella  ?
+
+    En %   Sans opinion S’applique très mal S’applique assez mal S’applique assez bien S’applique très bien
+
+                                               ST s’applique mal                                            ST s’applique bien
+
+                                                     47%                                                          42%
+            Comprend les problèmes quotidiens des Français       11       34        13      23       19
+                                                      (+8)                                                         (-6)
+                                                     45%                                                          42%
+                      Capable de prendre des décisions           13        33        12     24       18
+                                                      (+6)                                                         (-5)
+                                                     48%                                                          40%
+                            Sympathique et chaleureux
+                                                                12        34        14      22       18
+                                                      (+7)                                                         (-7)
+        A de nouvelles idées pour résoudre les problèmes de la
+                                                     48%                                                          39%
+                                           France               13        34        14      22      17
+                                                      (+8)                                                         (-6)
+              Capable de rassembler au-delà de son camp 50%                                                       35%
+                                                              15         35         15     19      16
+                                                      (+8)                                                         (-7)
+                            Honnête, inspire confiance 52%                                                        34%
+                                                              14         39         13     19      15
+                                                      (+8)                                                         (-5)
+                  Ferait un bon président de la République
+                                                     54%     14          42          12   15     17               32%
+
+     Verian Baromètre d’image du Rassemblement National                                                                       33
+
+--- page 34 ---
+
+L’image       de   Jordan        Bardella       –  Evolutions         (2022-2026)
+
+     Pour chacun   des  qualificatifs suivants, diriez-vous qu’il s’applique très bien, assez bien, assez mal ou très mal à
+     l’image  que  vous avez  de Jordan  Bardella  ?
+
+      ST s’applique bien
+
+      Évolutions depuis 2022
+
+                                                                                             Comprend les problèmes quotidiens des Français
+
+                                                                                             Capable de prendre des décisions
+                                              50 52              48                          Sympathique et chaleureux
+
+                                               47                4 4 7 7                     A de nouvelles idées pour résoudre les
+                                                                 45              4242        problèmes de la France
+                                                45
+                             38                                  42               40
+                               35             41 41              39               39         Capable de rassembler au-delà de son camp
+                                                                                  35
+                                                                                             Honnête, inspire confiance
+                                                               36                 34
+         28                33
+                               30                                                            Ferait un bon président de la République
+        27                                                                       32
+         25                   28
+                            28
+         22
+       21 21
+           Déc.            Nov. 2023        Nov. 2024          Janv.            Déc.
+           2022                                                2026             2026
+     Verian Baromètre d’image du Rassemblement National                                                                       34
+
+--- page 35 ---
+
+Image       comparée         de   Marine        Le   Pen    et  de   Jordan       Bardella
+
+    En %
+
+                   S’applique assez bien S’applique très bien
+
+                                                                  ST s’applique bien                      ST s’applique bien
+
+                     Capable de prendre des décisions 29   22         51%             24    18                42%
+                                                                       (-4)                                    (-5)
+
+          Comprend les problèmes quotidiens des Français 27 20        47%             23    19                42%
+                                                                       (-3)                                    (-6)
+
+      A de nouvelles idées pour résoudre les problèmes de la
+                                                   24   17            41%             22   17                 39%
+                                         France
+                                                                       (-3)                                    (-6)
+                Sympathique et chaleureux / chaleureuse 21 16         37%             22   18                 40%
+                                                                       (-1)                                    (-7)
+
+             Capable de rassembler au-delà de son camp 22 14          36%            19   16                  35%
+                                                                       (-3)                                    (-7)
+
+     Ferait un ou une bon (ne) président (e) de la République 19 17   36%            15  17                   32%
+                                                                       (+2)                                    (-4)
+
+                           Honnête, inspire confiance 19 14           33%            19   15                  34%
+                                                                       (-1)                                    (-5)
+
+     Verian Baromètre d’image du Rassemblement National                                                                       35
+
+--- page 36 ---
+
+5
+
+     L’impact                 de      la    condamnation                            de      Marine               Le
+
+     Pen        par        la    Justice
+
+     VVeerriiaann Baromètre d’image du Rassemblement National                                                                 36
+
+--- page 37 ---
+
+Nouvelle
+                                                                                                                              question
+     Perception         de   la  décision       de   justice
+
+     En juillet 2026, la cour d’appel de Paris a reconnu  Marine  Le Pen  coupable   de  détournement    de fonds  publics dans
+     l’affaire des assistants parlementaires du  Front national au Parlement   européen.
+
+     À propos  de  cette décision  de justice, êtes-vous tout à fait d’accord, plutôt d’accord,   plutôt pas d’accord   ou pas
+     du tout d’accord   avec  chacune    des affirmations suivantes  ?
+
+    En %   Sans opinion Pas du tout d’accord Plutôt pas d’accord Plutôt d’accord Tout à fait d’accord
+
+                                                                                                                 ST D’accord
+                                                     ST Pas d’accord
+       Cette décision aurait dû conduire le Rassemblement national à
+               choisir un autre candidat pour la prochaine élection 21%       19    9  12    25         35           60%
+                                            présidentielle
+
+              Cette décision montre que les responsables politiques
+         répondent de leurs actes devant la justice comme les autres 27%     13  12   15       36         24         60%
+                                                citoyens
+
+        Cette décision renforce votre confiance dans l’indépendance
+                                                          34%             17    17    17      31       18            49%
+                                             de la justice
+             Cette décision illustre au moins en partie d’une volonté
+             d’empêcher Marine Le Pen de se présenter à l’élection 36%   16     23     13     26      22             48%
+                                            présidentielle
+
+         Cette décision risque d’accroître la défiance à l’égard de la
+                                                          37%           21     18     19      26     16              42%
+                                                 justice
+
+     Verian Baromètre d’image du Rassemblement National                                                                       37
+
+--- page 38 ---
+
+Nouvelle
+                                                                                                                              question
+     Perception         de   la  décision       de   justice      (1/2)    - selon     la  préférence         partisane
+
+     À propos  de  cette décision  de justice, êtes-vous tout à fait d’accord, plutôt d’accord,   plutôt pas d’accord   ou pas
+     du tout d’accord   avec  chacune    des affirmations suivantes  ?
+
+    En %
+                            Cette décision aurait dû     Cette décision montre que les
+      Plutôt d’accord
+      Tout à fait d’accord  conduire le Rassemblement    responsables politiques
+                            national à choisir un autre  répondent de leurs actes      Cette décision renforce votre
+                            candidat pour la prochaine   devant la justice comme les   confiance dans
+                            élection présidentielle      autres citoyens               l’indépendance de la justice
+
+                                       ST d’accord                   ST d’accord                   ST d’accord
+
+                  Ensemble  25   35          60           36   24         60           31   18         49
+
+               Sympathisants
+                             29 10           39            46    21       67           27  11          38
+
+                             41   22         63             49   21       70            34  13         47
+
+                Bloc central 21   58         79            38    37       75            37    29       66
+
+                   Gauche   24    55         79           34   29         63            36    30       66
+
+     Verian Baromètre d’image du Rassemblement National                                                                       38
+
+--- page 39 ---
+
+Nouvelle
+                                                                                                                              question
+     Perception         de   la  décision       de   justice      (2/2)    -  selon     la  préférence         partisane
+
+     À propos  de  cette décision  de justice, êtes-vous tout à fait d’accord, plutôt d’accord,   plutôt pas d’accord   ou pas
+     du tout d’accord   avec  chacune    des affirmations suivantes  ?
+
+    En %
+                            Cette décision illustre au moins
+      Plutôt d’accord
+      Tout à fait d’accord  en partie une volonté
+                            d’empêcher Marine Le Pen de  Cette décision risque
+                            se présenter à l’élection    d’accroître la défiance à
+                            présidentielle               l’égard de la justice
+
+                                       ST d’accord                   ST d’accord
+
+                  Ensemble  26  22           48           26 16           42
+
+               Sympathisants
+                             34    45        79           34   20         54
+
+                             39   25         64            35  16         51
+
+                Bloc central 24 16           40           28 6            34
+
+                   Gauche   19 11            30          20 14            34
+
+     Verian Baromètre d’image du Rassemblement National                                                                       39
+
+--- page 40 ---
+
+Nouvelle
+                                                                                                                              question
+     Impact       sur   le  vote    à  l’élection       présidentielle
+
+     Cette  décision aura-t-elle un impact  sur votre vote  à l’élection présidentielle ?
+
+     En %
+
+           Oui tout à fait
+           Oui plutôt
+           Non plutôt pas
+           Non pas du tout
+                                                                                                                 ST Oui  ST Non
+           Sans opinion
+                                   ST Oui
+                                   28%                         Ensemble    13   15     19         42         11   28%     61%
+                      11     13
+                                                 Sympathisants de gauche     22     17    12        44        5   39%     56%
+
+                                   15
+                                                             Bloc central 10    19     18           48        5   29%     66%
+
+                42                                                        4 10       36           34        16    14%     70%
+
+                                 19
+         ST Non
+         61%                                                              8   15      25            49         3  23%     74%
+
+     Verian Baromètre d’image du Rassemblement National                                                                       40
+
+--- page 41 ---
+
+6
+
+     L’impact                 des       écrits          antisémites                      attribués                à
+
+     Jordan              Bardella
+
+     VVeerriiaann Baromètre d’image du Rassemblement National                                                                 41
+
+--- page 42 ---
+
+Nouvelle
+                                                                                                                              question
+     Le   positionnement              perçu      du   RN    :  xénophobie
+
+     Et diriez-vous que le Rassemblement    national  est un parti…
+
+     En %
+                                            Sans opinion Non, pas du tout Non plutôt pas Oui, plutôt Oui, tout à fait
+                                    ST Non                                                         ST Oui
+
+                   Xénophobe         38%       14       22       16       19          29            48%
+
+                                     (-2)      (-1)     (=)      (-2)     (-4)        (+8)           (+4)
+
+                        ST Oui                            ST Oui                         ST Oui                      ST Oui
+                        87%                               76%                            33%                         5%
+                              (+11)                              (+7)                          (+3)                       (-1)
+                15                                 8                            13   11                       7 23
+               7
+                                                7
+                                                                                                                     25
+                                                           37
+                                              9
+                                                                                          22
+           23 … de gauche                        Bloc central               24
+                         64
+                                                                                                          63
+                                                 39
+                                                                                    30
+         ST Non                           ST Non                          ST Non                    ST Non
+         8%                               16%                             54%                       88%
+                (-7)                            (-6)                            (-5)                       (=)
+     Verian Baromètre d’image du Rassemblement National                                                                       42
+
+--- page 43 ---
+
+Le   positionnement              perçu      du   RN    :  antisémitisme
+
+     Et diriez-vous que le Rassemblement    national  est un parti…
+
+     En %
+                                            Sans opinion Non, pas du tout Non plutôt pas Oui, plutôt Oui, tout à fait
+                                    ST Non                                                         ST Oui
+
+                     Antisémite      41%       13       23        18       20          26           46%
+
+                                     (-6)      (-2)     (-2)      (-4)     (=)        (+8)           (+8)
+
+                        ST Oui                            ST Oui                         ST Oui                      ST Oui
+                        84%                               68%                            35%                         5%
+                              (+19)                             (+12)                          (+6)                       (=)
+                3 4                                 4                             7  10                       4 23
+              9                                 13
+                                                           34               23                                       26
+                                                                                          25
+              … de gauche                    15  Bloc central
+                          56
+            28
+                                                                                                         65
+                                                    34                            35
+         ST Non                           ST Non                          ST Non                    ST Non
+         12%                              28%                             58%                       91%
+               (-15)                            (-3)                            (-7)                       (=)
+     Verian Baromètre d’image du Rassemblement National                                                                       43
+
+--- page 44 ---
+
+Nouvelle
+                                                                                                                              question
+     Connaissance            des    messages         à  caractère       antisémite
+
+     Des  médias  ont récemment    publié  des messages   à caractère   antisémite datant  de  2013 qu'ils attribuent à Jordan
+     Bardella. Ce  dernier conteste  en être l'auteur.
+
+     Aviez-vous  entendu   parler de cette affaire avant  aujourd'hui ?
+
+     En %
+
+       Oui, et vous pensez que Jordan Bardella est bien l'auteur de ces
+       messages
+       Oui, mais vous ne savez pas si Jordan Bardella est l'auteur de ces
+       messages
+       Oui, mais vous pensez que Jordan Bardella n'est pas l'auteur de
+       ces messages
+       Non, vous n'en aviez pas entendu parler
+                                                               Ensemble        38          25      14    16   7
+       Sans opinion
+                       7
+                                                 Sympathisants de gauche             66             12  6  14  2
+               16
+
+                                   38                        Bloc central           61            16   7   15  1
+
+                                                                             26           43          17   10 4
+              14
+
+                                                                          12       32           39        13  4
+
+                        25
+
+     Verian Baromètre d’image du Rassemblement National                                                                       44
+
+--- page 45 ---
+
+Nouvelle
+                                                                                                                              question
+     Impact       sur   sa   nomination           au   poste     de   Premier        ministre
+
+     Compte    tenu des accusations   de  propos  antisémites visant Jordan  Bardella, pensez-vous   qu'il pourrait ou non être
+     nommé    Premier  ministre si Marine Le Pen remportait  l'élection présidentielle de 2027 ?
+
+     En %
+
+           Oui tout à fait
+           Oui plutôt
+           Non plutôt pas
+           Non pas du tout
+                                                                                                                 ST Oui  ST Non
+           Sans opinion
+                                   ST Oui
+                                   45%                         Ensemble      23      22     13     23      19     45%     36%
+                   19
+                                23
+                                                 Sympathisants de gauche  11    19     16         42        12    30%     58%
+
+                                                             Bloc central  14    16     25          35       10   30%     60%
+
+               23
+                                                                             24         33        19   12   12    57%     31%
+                                  22
+         ST Non
+         36%            13                                                          60              24    62  8   84%     8%
+
+     Verian Baromètre d’image du Rassemblement National                                                                       45
+
+--- page 46 ---
+
+Nouvelle
+                                                                                                                              question
+    Nomination            de   Jordan       Bardella       comme        premier        ministre       et  choix     de   vote
+
+     Si Marine Le Pen  maintenait  son intention de  nommer   Jordan   Bardella Premier  ministre en cas de  victoire à l'élection
+     présidentielle de 2027, cela  pourrait-il vous inciter à voter davantage  pour  elle, à voter moins pour elle, ou cela
+
+     n'aurait-il aucune influence  sur votre vote ?
+
+     En %
+
+                Cela pourrait vous inciter davantage      Cela n'auraitaucune influence         Cela pourrait vous dissuader de
+                à voter pour Marine Le Pen                sur votre vote                        voter pour Marine Le Pen
+
+        Sans opinion                                           Ensemble     15               58               14     13
+                   13       15
+
+                                                 Sympathisants de gauche  5                68                   23     4
+
+             14
+                                                             Bloc central  9                 69                   19    3
+
+                                                                           8                69                  12   11
+
+                           58                                                        53                   35        6  6
+
+     Verian Baromètre d’image du Rassemblement National                                                                       46
+
+--- page 47 ---
+
+7
+
+     Le      RN        et     les     relations                internationales
+
+     VVeerriiaann Baromètre d’image du Rassemblement National                                                                 47
+
+--- page 48 ---
+
+Opinion        sur   la  relation       entre    le  RN     et  la  Russie
+
+     Par rapport  à la Russie de Vladimir Poutine,  compte   tenu de  ce que  vous  en savez, diriez-vous que  le
+
+     Rassemblement     national est…
+
+     En %
+                                     Sans opinion   Trop éloigné de la Dans une bonne position Trop proche de la
+                                                    Russie de Vladimir vis-à-vis de la Russie de Russie de Vladimir
+                                                    Poutine            Vladimir Poutine        Poutine
+
+                                                   30        11       24             35
+
+   Dont sympathisants…                             (-6)      (+1)     (+1)          (+4)
+
+                                                                                                                 (-1)
+             (-2)                            (-4)
+                                                                                                                 7
+               15                               14                        (+6)                        (-7)
+                                          (+1)                               27                          25
+                                             4
+        (-3) 13                                                                           41 (=)
+              … de gauche                      Bloc central
+                                            21
+                         60             (+3)              61                 7
+            12              (+11)                            (=)         (-1)                           16           52
+                                                                                                    (+2)                (+6)
+         (-6)
+                                                                                  25
+                                                                                (-5)
+     Verian Baromètre d’image du Rassemblement National                                                                       48
+
+--- page 49 ---
+
+Opinion        sur   la  relation       entre    le  RN     et  les   Etats-Unis
+
+     Par rapport  aux Etats-Unis de Donald   Trump,  compte   tenu de  ce que  vous  en savez, diriez-vous que  le
+
+     Rassemblement     national est…
+
+     En %
+                                                    Trop éloigné des   Dans une bonne position  Trop proche des
+                                      Sans opinion
+                                                    Etats-Unis de      vis-à-vis des Etats-Unis de Etats-Unis de
+                                                    Donald Trump       Donald Trump             Donald Trump
+
+                                                    34          13        27           26
+
+   Dont sympathisants…                              (-4)       (+1)      (+2)          (+1)
+
+                                                                                                                (-3)
+           (=)                                                                           (-2)
+                                                                                                                5
+                                                                                       17             (-5)
+              21
+                                                                                                         24
+                                                                          (+3)
+                                         (+4)                (-1)            30
+                                             35           34
+        (-5) 13 … de gauche 53 (+5)            Bloc central
+                                                                                         32             17           54
+                                                                                                                        (+3)
+                                                                                            (-1)     (+5)
+                                               6
+              13                                                               21
+                                                     25
+                                           (-3)
+                                                                             (=)
+             (=)
+                                                      (=)
+     Verian Baromètre d’image du Rassemblement National                                                                       49
+
+--- page 50 ---
+
+8
+
+     Les       Français                 face        à   certaines                 opinions
+
+     concernant                     la    société             actuelle
+
+     VVeerriiaann Baromètre d’image du Rassemblement National                                                                 50
+
+--- page 51 ---
+
+Les    niveaux       d’adhésion         des    Français        à  certaines       opinions
+
+     Êtes-vous tout à fait d’accord,  plutôt d’accord,  plutôt pas  d’accord  ou  pas d’accord   du  tout avec  chacune   des
+
+     affirmations suivantes ?
+
+     Base : Ensemble
+     En %
+                                                              Plutôt d’accord Tout à fait d’accord ST d’accord Evolutions / janv. 2026 Sans opinion
+      Il faut suspendre les allocations familiales pour les parents de mineurs criminels ou 24 51 75%        +2           7
+                délinquants récidivistes coupables de défaillance
+
+   Il faut restreindre le regroupement familial qui permet de faire venir des membres de sa 25 37 62%         -3         11
+         famille lorsque l’on est un ressortissant étrangers installés en France
+                    Il faut revenir à l'âge légal de départ à la retraite à 62 ans 30 32     62%             +1          12
+
+                  Il faut interdire le port du voile islamique dans l’espace public 20 39    59%              -7          8
+
+         Il faut instaurer la présomption de légitime défense pour les forces de l’ordre 27 30 57%            -8         11
+
+                        Il faut réserver les allocations familiales aux Français 27 29       56%              -4          9
+
+     Il faut supprimer l’aide médicale d’Etat (AME), qui permet aux étrangers en situation 21 33 54%          -3          9
+                    irrégulière d’avoir accès aux soins
+    Il faut donner la priorité aux français plutôt qu'aux étrangers en matière d'embauche 22 31 53%           -3         10
+
+                                     Il faut supprimer le droit du sol 20 25                 45%              -5         18
+
+                                  Il faut privatiser l’audiovisuel public 15 13              28%              -4         23
+
+     Verian Baromètre d’image du Rassemblement National                                                                       51
+
+--- page 52 ---
+
+Les    niveaux       d’adhésion         des    Français        à  certaines       opinions        (1/3)
+
+     - selon     la  préférence         partisane
+
+     Êtes-vous tout à fait d’accord,  plutôt d’accord,  plutôt pas  d’accord  ou  pas d’accord   du  tout avec  chacune   des
+     affirmations suivantes ?
+
+                                                Il faut restreindre le
+    En %
+                      Il faut suspendre les allocations regroupement familial qui
+      Plutôt d’accord
+      Tout à fait d’accord familiales pour les parents de permet de faire venir des
+                      mineurs criminels ou      membres de sa famille lorsque
+                      délinquants récidivistes  l’on est un ressortissant  Il faut revenir à l’âge légal de Il faut interdire le port du voile
+                      coupables de défaillance  étrangers installés en France départ à la retraite à 62 ans islamique dans l’espace public
+                                  ST d’accord               ST d’accord                ST d’accord               ST d’accord
+
+            Ensemble  24    51         75  +2   25   37          62  -3    30    32        62  +1     20   39          59  -7
+
+         Sympathisants
+                      13     80        93  -3   20     70        90  -3     33     44       77 +7     22      68       90  -4
+
+                       32     60       92  +5     38     50      88  +1    29   20          49 +9     20     55        75 -10
+
+           Bloc central 34    53       87  +6     38    36       74  =    15 18             33 +4     20    45         65  -2
+
+             Gauche    27  24          51  -1   23 14            37  -3     36    36        72 -2     17 16            33 -11
+
+     Verian Baromètre d’image du Rassemblement National                                                                       52
+
+--- page 53 ---
+
+Les    niveaux       d’adhésion         des    Français        à  certaines       opinions        (2/3)
+
+     - selon     la  préférence         partisane
+
+     Êtes-vous tout à fait d’accord,  plutôt d’accord,  plutôt pas  d’accord  ou  pas d’accord   du  tout avec  chacune   des
+     affirmations suivantes ?
+
+    En %
+                                                                           Il faut supprimer l’aide
+      Plutôt d’accord
+      Tout à fait d’accord Il faut instaurer la                            médicale d’Etat (AME), qui Il faut donner la priorité aux
+                      présomption de légitime   Il faut réserver les       permet aux étrangers en   Français plutôt qu’aux
+                      défense pour les forces de allocations familiales aux situation irrégulière d’avoir étrangers en matière
+                      l’ordre                   Français                   accès aux soins           d’embauche
+
+                                  ST d’accord               ST d’accord                ST d’accord               ST d’accord
+
+            Ensemble  27   30          57  -8    27    29         56  -4  21   33          54  -3     22    31            53  -3
+
+         Sympathisants
+                      25     60        85  -6    26       60       86 -7   20    64         84 -4     20       66         86  -6
+
+                        42    41       83  -2      43     23       66 -14   41     43       84 +5       33    33          66  =
+
+           Bloc central 41   31        72  -5     32   17          49 +3   25  29           54 +4       32   19           51 +11
+
+             Gauche   18 10            28  -15   21 11             32 -6  1312              25 -7     19  12              31  -4
+
+     Verian Baromètre d’image du Rassemblement National                                                                       53
+
+--- page 54 ---
+
+Les    niveaux       d’adhésion         des    Français        à  certaines       opinions        (3/3)
+
+     - selon     la  préférence         partisane
+
+     Êtes-vous tout à fait d’accord,  plutôt d’accord,  plutôt pas  d’accord  ou  pas d’accord   du  tout avec  chacune   des
+     affirmations suivantes ?
+
+    En %
+
+      Plutôt d’accord
+      Tout à fait d’accord
+
+                      Il faut supprimer le      Il faut privatiser
+                      droit du sol              l’audiovisuel public
+
+                                  ST d’accord               ST d’accord
+
+            Ensemble  20 25            45  -5   15 13             28  -4
+
+         Sympathisants
+                       28    50        78  -6    24   22           46 -5
+
+                       34    35        69  -4    22  18            40 -2
+
+           Bloc central 28 19          47  =    17 8               25 =
+
+             Gauche   127              19  -6   115                16 -3
+
+     Verian Baromètre d’image du Rassemblement National                                                                       54
+
+--- page 55 ---
+
+Les    niveaux       d’adhésion         à  différentes         opinions       -  Evolutions
+
+     Êtes-vous tout à fait d’accord,  plutôt d’accord,  plutôt pas  d’accord  ou  pas d’accord   du  tout avec  chacune   des
+     affirmations suivantes ?
+
+     % ST D’accord
+
+                                                                         Mai     Janv.  Déc.    Nov.    Nov.   Janv.   Déc.
+                                                                         2021    2022   2022    2023    2024   2026    2026
+           Il faut suspendre les allocations familiales pour les parents de mineurs criminels ou délinquants récidivistes
+                                                                                                               73      75
+                                                     coupables de défaillance
+          Il faut restreindre le regroupement familial qui permet de faire venir des membres de sa famille lorsque l’on
+                                                                                                               65      62
+                                          est un ressortissant étrangers installés en France
+                                    Il faut revenir à l'âge légal de départ à la retraite à 62 ans             61      62
+                                  Il faut interdire le port du voile islamique dans l’espace public 51 49 45 53 56 66  59
+
+                          Il faut instaurer la présomption de légitime défense pour les forces de l’ordre 53 53 55 63 65 57
+
+                                        Il faut réserver les allocations familiales aux Français               60      56
+
+            Il faut supprimer l’aide médicale d’Etat (AME), qui permet aux étrangers en situation irrégulière d’avoir
+                                                                                 32      31     35      36     57      54
+                                                           accès aux soins
+                     Il faut donner la priorité aux Français plutôt qu'aux étrangers en matière d'embauche 44  56      53
+
+                                                   Il faut supprimer le droit du sol     29      -      40     50      45
+
+                                                 Il faut privatiser l’audiovisuel public                       32      28
+
+     Verian Baromètre d’image du Rassemblement National                                                                       55
+
+--- page 56 ---
+
+Précisions           techniques            sur     les   marges         d’erreur
+
+     Les résultats de cette étude Pour cette étude sur 1500 individus, une répartition de 50 % / 50 % a une précision de ± 2,5 %. Autrement dit, il y a 95%
+     sont  soumis  aux  marges   de chances que la proportion réelle dans l’ensemble de la population soit comprise entre 50 – 2,5 % et 50 + 2,5 %, la
+     d’erreur,  comme     toute  proportion la plus probable étant 50%.
+     enquête quantitative réalisée
+                                 Pour un échantillon de 1500 individus, à 95% de confiance les intervalles de confiance selon les proportions
+     par sondage.
+                                 observées sont :
+     Les marges d’erreurs données
+     dans les sondages se basent
+     sur    l’hypothèse    d'un
+     échantillonnage aléatoire. Si
+     les marges  d’erreurs réelles
+     dans  les  sondages   dont
+     l'échantillonnage est construit
+     selon la méthode des quotas
+     ne   sont  pas  mesurables
+
+     scientifiquement, on estime en
+     pratique qu’elles sont proches
+     de celles calculées dans le cas
+     d'un        échantillonnage
+     aléatoire.
+
+     La marge d’erreur dépend de
+     la taille de la population, ainsi
+     que de la proportion à laquelle
+     on l’applique.
+
+     Verian
+                                              )%(
+                                              ecnaifnoc
+                                              ed
+                                              ellavretni'l
+                                              ed
+                                              enroB
+                                                  1 0
+                                                  9
+                                                  8
+                                                  7
+                                                  6
+                                                  5
+                                                  4
+                                                  3
+                                                  2
+                                                  1
+                                                   0
+                                                   0
+                                                   0
+                                                   0
+                                                   0
+                                                   0
+                                                   0
+                                                   0
+                                                   0
+                                                   0
+                                                   0
+                                                     6 ,1
+                                                     3 ,95
+                                                        1 1 ,5
+                                                        8 ,5
+                                                        1 0
+                                                           In te rv
+                                                           1 6 ,8
+                                                           1 3 ,2
+                                                           1 5
+                                                             a lle d e c o n fia n c e s e lo n la p ro p o
+                                                              B orne in férieure de l'intervalle de confiance
+                                                              B orne supérieure de l'intervalle de confiance
+                                                                           4 2 ,5
+                                                                        3 7 ,4
+                                                                     3 2 ,3
+                                                                           3 7 ,5 2 7 ,2
+                                                                        3 2 ,6 2 2 ,0
+                                                                     2 7 ,7
+                                                                 2 2 ,8
+                                                              1 8 ,0
+                                                               2 0 2 5 3 0 3 5 4 0
+                                                                           P ro p
+                                                                             rtio n o
+                                                                              4 7 ,5
+                                                                              4 2 ,5
+                                                                              4 5
+                                                                             o rtio n o
+                                                                                b
+                                                                                b
+                                                                                 s e rv é
+                                                                                 5 2 ,5
+                                                                                 4 7 ,5
+                                                                                  5 0
+                                                                                 s e rvé e
+                                                                                    e
+                                                                                    5 7 ,5
+                                                                                    5 2 ,5
+                                                                                     5 5
+                                                                                    (% )
+                                                                                        6 2 ,5
+                                                                                        5 7 ,5
+                                                                                        6 0
+                                                                                           6 7 ,4
+                                                                                           6 2 ,6
+                                                                                           6 5
+                                                                                              7 2 ,3
+                                                                                              6 7 ,7
+                                                                                              7 0
+                                                                                                 7 7 ,2
+                                                                                                 7 2 ,8
+                                                                                                 7 5
+                                                                                                    8 2 ,0
+                                                                                                    7 8 ,0
+                                                                                                     8 0
+                                                                                                       8 6 ,8
+                                                                                                       8 3 ,2
+                                                                                                        8 5
+                                                                                                           9 1 ,5
+                                                                                                           8 8 ,5
+                                                                                                           9 0
+                                                                                                              9 6 ,1
+                                                                                                              9 3 ,9
+                                                                                                              9 5
+           Baromètre d’image du Rassemblement National                                                                        56
+
+--- page 57 ---
+
+Données                  socio-
+
+      démographiques
+
+BaromètreV eproialintique Verian pour le Figaro Magazine                                                                    Décembre 2026
+
+--- page 58 ---
+
+Données           sociodémographiques
+
+      Répartitionde l'échantillonavant (brut) et après redressement, sur les variables de redressement(en %)
+
+      Sexe et âge                               Brut    Redressé    Région                                     Brut    Redressé
+
+      Homme 18-24 ans                            6,0       5,3      Région parisienne                          19,2      18,4
+      Homme 25-34 ans                            7,0       7,1      Ouest                                      22,9      23,0
+
+      Homme 35-49 ans                           12,0      11,6      Nord & Est                                 21,6      21,8
+      Homme 50-64 ans                           12,1      11,8      Sud-Ouest                                  10,6      11,8
+      Homme 65 ans et plus                      12,7      12,0      Sud-Est                                    25,8      25,0
+
+      Femme 18-24 ans                            5,7       5,0
+      Femme 25-34 ans                            7,6       7,2
+      Femme 35-49 ans                           11,9      12,0
+
+      Femme 50-64 ans                           11,5      12,4
+      Femme 65 ans et plus                      13,7      15,6
+
+      CSP de la personne de référence           Brut    Redressé    Catégorie d’agglomération                  Brut    Redressé
+
+      Agriculteur, artisan, commerçant, chef d'entreprise 5,8 6,4   Rural                                      23,5      21,4
+      Cadre, profession intellectuelle          14,3      14,0      2000 à 20 000 habitants                    15,9      18,1
+      Profession intermédiaire                  17,5      16,1      20 000 à 100 000 habitants                 13,3      13,6
+
+      Employé                                   12,0      15,8      Plus de 100 000 habitants                  32,1      30,6
+      Ouvrier                                   15,3      15,0      Agglo Paris                                15,2      16,3
+      Inactif et retraités                      35,1      32,7
+
+     Verian Baromètre d’image du Rassemblement National                                                              Confidential 58
+
+--- page 59 ---
+
+Données           sociodémographiques
+
+      Répartitionde l'échantillonavant (brut) et après redressement, sur les variables de redressement(en %)
+
+      Vote au 1er tour de l'élection présidentielle 2022 Brut Redressé
+
+      Nathalie Arthaud                           0,3       0,2
+      Philippe Poutou                            1,5       0,9
+
+      Fabien Roussel                             2,5       1,5
+      Jean-Luc Mélenchon                        10,0      15,5
+      Anne Hidalgo                               3,1       1,9
+
+      Yannick Jadot                              4,1       2,6
+      Emmanuel Macron                           17,0      19,7
+      Valérie Pécresse                           4,6       3,4
+
+      Jean Lassalle                              3,5       3,5
+      Nicolas Dupont-Aignan                      2,2       2,3
+      Marine Le Pen                             19,1      16,4
+
+      Éric Zemmour                               2,8       2,8
+      Abstention, blanc, nul, sans réponse      29,2      29,3
+
+     Verian Baromètre d’image du Rassemblement National                                                              Confidential 59
+
+--- page 60 ---
+
+Annexe               –     Résultats                 avant
+
+      redressement
+
+BaromètreV eproialintique Verian pour le Figaro Magazine                                                                    Décembre 2026
+
+--- page 61 ---
+
+Lorsque vous pensez au RN, vous ressentez …
+
+         De la peur           21,0  32,1
+
+         De l'incompréhension  7,5  19,4
+                                                                Pensez-vous que le Rassemblement national représente un danger pour
+         De la colère         13,6  25,2                        la démocratie en France?
+         De l'indifférence    10,8  15,5
+                                                                Oui, il représente un danger                 46,2
+         De l'intérêt         13,8  21,5
+                                                                Non, il ne représente pas de danger          41,3
+         De l'enthousiasme     2,9   7,9                        Je ne sais pas                               12,5
+         De l'espoir          13,5  23,1
+         Du respect            4,2  10,0
+         Je ne sais pas       12,7  12,7
+                                                               Laquelle des propositions suivantes se rapproche le plus de ce que vous pensez de
+         ST Positif           34,4  37,3
+                                                               Marine Le Pen
+         ST Négatif           39,2  47,4
+                                                               Vous adhérez aux constats qu'elle exprime et aux solutions qu'elle propose 27,0
+                                                               Vous adhérez aux constats qu'elle exprime, mais pas aux solutions qu'elle propose 23,7
+         Diriez-vous que vous êtes tout à fait d’accord, assez d’accord, plutôt en Vous n'adhérez ni aux constats qu'elle exprime, ni aux solutions qu'elle propose 38,5
+         désaccord ou tout à fait en désaccord avec les idées défendues par le Je ne sais pas                       10,8
+         Rassemblement National?                               ST adhère a minima aux constats                      50,7
+
+         Tout à fait d'accord                         14,1
+                                                                Que vous soyez en accord ou en désaccord avec les idées du
+         Assez d'accord                               27,3
+                                                                Rassemblement national, selon vous…
+         Plutôt en désaccord                          15,4
+         Tout à fait en désaccord                     31,7
+         Je ne sais pas                               11,5      C'est un parti qui a la capacité de participer à un gouvernement 44,5
+         ST D'accord                                  41,4      Ou c'est seulement un parti qui a vocation à rassembler les votes
+                                                                                                             38,0
+         ST Pas d'accord                              47,1      d'opposition
+                                                                Je ne sais pas                               17,5
+     Verian Baromètre d’image du Rassemblement National                                                              Confidential 61
+
+--- page 62 ---
+
+De la même manière, que vous soyez en accord ou en désaccord avec les
+                                                              Et par rapport aux sujets suivants, pensez-vous que l'arrivée au pouvoir du Rassemblement
+     idées du Rassemblement national, selon vous…
+                                                              national aurait un impact...
+      Le RN est le seul parti qui peut faire de la politique autrement 28,8                   Très Plutôt     Plutôt Très Je ne
+                                                                                       ST Positif      ST Négatif
+                                                                                             positif positif  négatif négatif sais pas
+      Le RN est un parti qui fait de la politique comme les autres partis 53,0
+      Je ne sais pas                               18,1       L'indépendance de la justice 35,4 12,7 22,7 43,0 14,4  28,6 21,6
+                                                              La liberté d'expression    36,0 12,9  23,1  47,8 15,6  32,2 16,2
+     Au regard de la situation actuelle, diriez-vous que le Rassemblement La voix de la France dans le monde 34,4 12,0 22,4 47,8 17,6 30,2 17,8
+     national ferait mieux, moins bien ou ni mieux ni moins bien que le La voix de la France au sein de l'Union
+                                                                                         34,3 12,6  21,7  48,9 17,5  31,4 16,8
+                                                              européenne
+     gouvernement actuel pour améliorer la situation en France?
+                                                              Le soutien financier et militaire de la France
+                                                                                         21,9  8,7  13,1  56,2 19,8  36,5 21,9
+                                                              à l'Ukraine face à la Russie
+      Il ferait mieux                               31,0
+                                                              La qualité des services publics 36,9 11,1 25,8 41,9 15,6 26,3 21,2
+      Il ferait moins bien                          28,3
+                                                              Le pouvoir d'achat         38,0 11,8  26,2  42,3 18,3  24,0 19,7
+      Il ne ferait ni mieux ni moins bien           27,8
+      Je ne sais pas                                12,9      La sécurité des Français   49,4 21,9  27,5  36,8 13,8  23,0 13,8
+                                                              L'endettement de la France 32,3  9,5  22,9  46,7 17,5  29,2 21,0
+                                                              La réindustrialisation de la France 40,1 13,6 26,5 39,6 16,8 22,9 20,2
+     Si le Rassemblement national remportait la prochaine élection présidentielle,
+                                                              Le fonctionnement de la démocratie 35,9 11,5 24,4 47,2 17,3 29,9 16,9
+     pensez-vous qu’il parviendrait à appliquer… ?
+                                                              La cohésion de la société française 31,5 11,4 20,0 51,9 18,1 33,8 16,6
+                                                              La situation des personnes immigrées ou
+                                                                                         34,4 15,7  18,7  51,2 16,3  34,9 14,5
+      La plus grande partie de son programme          16,6    d'origine étrangère en France
+      Une partie seulement de son programme           30,0    La capacité de la France à attirer des
+                                                                                         35,5 12,1  23,4  43,6 17,1  26,4 21,0
+                                                              entreprises et des investissements
+      Très peu de son programme                       23,1
+      Rien ou presque de son programme                17,5    La protection de l'environnement et la lutte 27,4 8,6 18,8 48,2 18,5 29,7 24,4
+                                                              contre le changement climatique
+      Je ne sais pas                                  12,8
+      ST Au moins une partie                          46,6
+      ST Peu ou rien                                  40,6
+     Verian Baromètre d’image du Rassemblement National                                                              Confidential 62
+
+--- page 63 ---
+
+Pour chacun des qualificatifs suivants, diriez-vous qu'il s'applique très bien, assez bien, assez
+   mal ou très mal à l'image que vous avez de Marine Le Pen?        Pour chacune des personnalités suivantes, pensez-vous qu'elle représente aujourd'hui
+                                                                    un danger pour la démocratie en France ?
+                             ST               ST
+                                 S'applique S'applique S'applique S'applique Je ne
+                           S'applique       S'applique
+                                 très bien assez bien assez mal très mal sais pas      Oui tout à         Non plutôt Non pas Je ne sais
+                            bien              mal                                 ST oui      Oui plutôt ST Non
+                                                                                         fait               pas   du tout pas
+   Comprend les problèmes quotidiens des
+                             49,5  21,6 27,9  41,5  13,7  27,7  9,1 Jean-Luc Mélenchon 68,7 53,3 15,4 23,8    9,5  14,3   7,6
+   Français
+   Capable de prendre des décisions 52,3 23,3 29,0 37,5 13,2 24,3 10,2
+                                                                    Emmanuel Macron 55,0  34,2  20,8  37,4   21,2  16,2   7,6
+   Capable de rassembler au-delà de son
+                             37,1  14,7 22,3  50,6  18,1  32,5 12,4
+   camp                                                             Marine Le Pen  51,5   37,6  13,9  40,1   16,1  24,0   8,4
+   Ferait une bonne présidente de la
+                             37,3  17,7 19,6  50,1  12,4  37,8 12,5
+   République                                                       Jordan Bardella 51,0  35,5  15,4  40,2   15,5  24,7   8,8
+   A de nouvelles idées pour résoudre les
+                             43,4  18,3 25,1  45,9  16,6  29,3 10,7 Eric Zemmour   64,1   46,5  17,5  27,5   13,3  14,3   8,4
+   problèmes de la France
+   Honnête, inspire confiance 34,0 14,6 19,4  53,7  14,2  39,5 12,3 David Lisnard  32,2   15,4  16,8  44,0   24,3  19,7  23,8
+   Sympathique et chaleureuse 38,4 16,8 21,7  51,2  16,9  34,3 10,4
+                                                                    Raphaël Glucksmann 27,9 12,0 15,8 52,5   29,7  22,8  19,6
+   Pour chacun des qualificatifs suivants, diriez-vous qu'il s'applique très bien, assez bien, assez Bruno Retailleau 34,1 15,8 18,3 47,0 30,0 17,1 18,9
+   mal ou très mal à l'image que vous avez de Jordan Bardella ?
+                                                                    Gabriel Attal  33,4   15,3  18,1  54,4   35,1  19,3  12,2
+                             ST               ST
+                                 S'applique S'applique S'applique S'applique Je ne
+                           S'applique       S'applique              Edouard Philippe 33,7 14,1  19,6  53,1   33,4  19,6  13,2
+                                 très bien assez bien assez mal très mal sais pas
+                            bien              mal
+   Comprend les problèmes quotidiens des
+                             44,2  20,2 24,0  45,1  12,7  32,3 10,7
+   Français
+   Capable de prendre des décisions 42,9 19,0 23,9 44,2 12,2 32,0 12,9
+   Capable de rassembler au-delà de son
+                             37,6  17,5 20,1  49,2  15,2  34,0 13,2
+   camp                                                             Que pensez-vous de Marine Le Penaujourd'hui ? Est-elle à vos yeux...
+   Ferait un bon présidentede la
+                             33,6  17,7 16,0  52,0  11,8  40,2 14,3  Plutôt la représentante d'une extrême droite nationaliste et xénophobe 40,3
+   République
+                                                                     Ou plutôt la représentante d'une droite patriote et attachée aux valeurs
+   A de nouvelles idées pour résoudre les                                                                               47,3
+                             40,5  18,0 22,5  46,8  13,9  32,9 12,7  traditionnelles
+   problèmes de la France
+                                                                     Je ne sais pas                                     12,4
+   Honnête, inspire confiance 36,3 16,4 20,0  51,0  12,8  38,2 12,7
+   Sympathique et chaleureuse 41,2 18,8 22,4  47,2  14,3  32,9 11,6
+     Verian Baromètre d’image du Rassemblement National                                                              Confidential 63
+
+--- page 64 ---
+
+Pour chacun des qualificatifs suivants, diriez-vous qu'il s'applique très bien, assez bien, assez Pour chacun des qualificatifs suivants, diriez-vous qu'il s'applique très bien, assez bien, assez
+   mal ou très mal à l'image que vous avez de Marine Le Pen?       mal ou très mal à l'image que vous avez de Jordan Bardella ?
+                             ST               ST                                             ST                ST
+                                 S'applique S'applique S'applique S'applique Je ne               S'applique S'applique S'applique S'applique Je ne
+                           S'applique       S'applique                                     S'applique        S'applique
+                                 très bien assez bien assez mal très mal sais pas                 très bien assez bien assez mal très mal sais pas
+                            bien              mal                                            bien             mal
+   Comprend les problèmes quotidiens des                            Comprend les problèmes quotidiens des
+                             49,5  21,6 27,9  41,5  13,7  27,7  9,1                           44,2 20,2  24,0  45,1  12,7  32,3 10,7
+   Français                                                         Français
+   Capable de prendre des décisions 52,3 23,3 29,0 37,5 13,2 24,3 10,2 Capable de prendre des décisions 42,9 19,0 23,9 44,2 12,2 32,0 12,9
+   Capable de rassembler au-delà de son                             Capable de rassembler au-delà de son
+                             37,1  14,7 22,3  50,6  18,1  32,5 12,4                           37,6 17,5  20,1  49,2  15,2  34,0 13,2
+   camp                                                             camp
+   Ferait une bonne présidente de la                                Ferait un bon présidentede la
+                             37,3  17,7 19,6  50,1  12,4  37,8 12,5                           33,6 17,7  16,0  52,0  11,8  40,2 14,3
+   République                                                       République
+   A de nouvelles idées pour résoudre les                           A de nouvelles idées pour résoudre les
+                             43,4  18,3 25,1  45,9  16,6  29,3 10,7                           40,5 18,0  22,5  46,8  13,9  32,9 12,7
+   problèmes de la France                                           problèmes de la France
+   Honnête, inspire confiance 34,0 14,6 19,4  53,7  14,2  39,5 12,3 Honnête, inspire confiance 36,3 16,4 20,0  51,0  12,8  38,2 12,7
+   Sympathique et chaleureuse 38,4 16,8 21,7  51,2  16,9  34,3 10,4 Sympathique et chaleureuse 41,2 18,8 22,4  47,2  14,3  32,9 11,6
+
+     Verian Baromètre d’image du Rassemblement National                                                              Confidential 64
+
+--- page 65 ---
+
+À propos de cette décision de justice, êtes-vous tout à fait d'accord, plutôt d'accord,
+     plutôt pas d'accord ou pas du tout d'accord avec chacune des affirmations suivantes
+     ?
+                                                                    Et diriez-vous que le Rassemblement national est un parti...
+                              Tout à           Plutôt Pas du
+                        D'a S cc T o rd d'a f c a c i o t rd d P 'a l c u c t o ô r t d d S 'a T c P co a r s d d'a p c a c s o rd d'a to cc u o t r d sa Je is n p e a s ST Oui Oui f t a o it ut à Oui plutôt ST Non Non p p a l s utôt N d o u n t o p u a t s Je n p e a s sais
+      Cette décision montre que les                                 Xenophobe        46,1 27,8   18,3  40,2  16,8  23,4  13,7
+      responsables politiques 60,4 23,5 36,9 27,4 15,1 12,3 12,2    Antisemite       43,8 24,4   19,4  44,0  18,7  25,2  12,2
+      répondent de leurs actes
+      Cette décision illustre au
+      moins en partie d'une volonté
+      d'empêcher Marine Le Pen de 48,9 22,8 26,1 36,0 13,7 22,3 15,1 Des médias ont récemment publié des messages à caractère antisémite datant de 2013
+      se présenter à l'élection                                     qu'ils attribuent à Jordan Bardella. Ce dernier conteste en être l'auteur.
+      présidentielle
+                                                                    Aviez-vous entendu parler de cette affaire avant aujourd'hui ?
+      Cette décision renforce votre
+      confiance dans l'indépendance 48,0 17,3 30,7 34,2 17,1 17,1 17,7 Oui, et vous pensez que Jordan Bardella est bien l'auteur de ces messages 37,3
+      de la justice                                                  Oui, mais vous pensez que Jordan Bardella n'est pas l'auteur de ces messages 14,8
+      Cette décision risque                                          Oui, mais vous ne savez pas si Jordan Bardella est l'auteur de ces messages 25,4
+      d'accroître la défiance à 41,5 15,6 26,0 36,1 19,0 17,1 22,4
+                                                                     Non, vous n'en aviez pas entendu parler                15,4
+      l'égard de la justice
+                                                                     Je ne souhaite pas répondre                             7,2
+      Cette décision aurait dû
+                                                                     ST Oui                                                 77,5
+      conduire le Rassemblement
+      national à choisir un autre 59,5 34,1 25,4 22,9 12,9 10,0 17,7
+      candidat pour la prochaine
+      élection présidentielle
+                                                                   Compte tenu des accusations de propos antisémites visant Jordan Bardella, pensez-vous
+     Cette décision aura-t-elle un impact sur votre vote à l’élection présidentielle? qu'il pourrait ou non être nommé Premier ministre si Marine Le Pen remportait l'élection
+                                                                   présidentielle de 2027 ?
+                                                                    Oui, tout à fait                                        24,3
+      Oui tout à fait                                     12,4
+                                                                    Oui, plutôt                                             21,9
+      Oui plutôt                                          14,8
+                                                                    Non, plutôt pas                                         12,7
+      Non plutôt pas                                      18,6
+                                                                    Non, pas du tout                                        21,6
+      Non pas du tout                                     42,4
+                                                                    Je ne sais pas                                          19,4
+      Je ne sais pas                                      11,8
+                                                                    ST Oui                                                  46,2
+      ST Oui                                              27,1
+                                                                    ST Non                                                  34,4
+      ST Non                                              61,0
+     Verian Baromètre d’image du Rassemblement National                                                              Confidential 65
+
+--- page 66 ---
+
+Si Marine Le Pen maintenait son intention de nommer Jordan Bardella Premier ministre Etes-vous tout à fait d'accord, plutôt d'accord, plutôt pas d'accord ou pas d'accord du
+     en cas de victoire à l'élection présidentielle de 2027, cela pourrait-il vous inciter à voter tout avec chacune des affirmations suivantes ?
+     davantage pour elle, à voter moins pour elle, ou cela n'aurait-il aucune influence sur votre
+     vote ?
+      Cela pourrait vous inciter davantage à voter pour Marine Le Pen 16,2
+                                                                                               Tout à          Plutôt Pas du
+                                                                                          ST        Plutôt ST Pas         Je ne
+      Cela pourrait vous dissuader de voter pour Marine Le Pen 14,3                             fait            pas  tout
+                                                                                         D'accord   d'accord d'accord     sais pas
+                                                                                              d'accord         d'accord d'accord
+      Cela n'auraitaucune influence sur votre vote           57,6
+                                                                    Il faut interdire le port du voile
+      Je ne sais pas                                         11,9                         60,1  40,2  19,9 31,7  13,5 18,2 8,2
+                                                                    islamique dans l'espace public
+                                                                    Il faut instaurer la présomption de
+                                                                    légitime défense pour les forces 58,1 31,5 26,5 31,2 14,1 17,1 10,7
+                                                                    de l'ordre
+     Par rapport à la Russie de Vladimir Poutine, compte tenu de ce que vous en savez, Il faut supprimer l'aide médicale
+     diriez-vous que le Rassemblement national est…                 d'Etat (AME), qui permet aux
+                                                                                          55,1  34,7  20,4 35,9  15,2 20,7 9,0
+                                                                    étrangers en situation irrégulière
+      Trop proche de la Russie de Vladimir Poutine       34,0       d'avoir accès aux soins
+                                                                    Il faut supprimer le droit du sol 45,3 26,1 19,2 36,5 16,5 20,0 18,3
+      Trop éloigné de la Russie de Vladimir Poutine      10,7
+                                                                    Il faut donner la priorité aux
+      Dans une bonne position vis-à-vis de la Russie de Vladimir Poutine 25,5
+                                                                    français plutôt qu'aux étrangers 53,9 32,0 21,9 36,7 19,9 16,8 9,4
+      Je ne sais pas                                     29,8       en matière d'embauche
+                                                                    Il faut suspendre les allocations
+                                                                    familiales pour les parents de
+     Par rapport aux Etats-Unis de Donald Trump, compte tenu de ce que vous en savez, mineurs criminels ou délinquants 75,6 51,9 23,7 17,5 8,3 9,1 7,0
+     diriez-vous que le Rassemblement national est…                 récidivistes coupables de
+                                                                    défaillance
+      Trop proche des Etats-Unis de Donald Trump         25,8       Il faut restreindre le
+                                                                    regroupement familial qui permet
+      Trop éloigné des Etats-Unis de Donald Trump        12,9
+                                                                    de faire venir des membres de sa
+                                                                                          63,3  38,2  25,2 26,9  13,0 13,9 9,8
+      Dans une bonne position vis-à-vis des Etats-Unis de Donald Trump 28,3 famille lorsque l'on est un
+                                                                    ressortissant étrangers installés en
+      Je ne sais pas                                     33,0       France
+                                                                    Il faut réserver les allocations
+                                                                                          56,9  30,1  26,8 34,4  17,7 16,7 8,7
+                                                                    familiales aux Français
+                                                                    Il faut privatiser l'audiovisuel
+                                                                                          29,2  13,7  15,6 48,8  19,8 28,9 22,0
+                                                                    public
+                                                                    Il faut revenir à l'âge légal de
+                                                                                          61,8  31,2  30,6 26,4  14,7 11,8 11,8
+                                                                    départ à la retraite à 62 ans
+     Verian Baromètre d’image du Rassemblement National                                                              Confidential 66
+
+--- page 67 ---
+
+Votre             équipe               Verian
+
+   Laure SALVAING
+
+   Directrice générale
+   laure.salvaing@veriangroup.com
+
+   Guillaume CALINE
+
+   Directeur adjoint
+   guillaume.caline@veriangroup.com
+
+   Eddy VAUTRIN-DUMAINE
+
+   Directeur –Expertise Stratégies d’Opinion et de Confiance
+   eddy.Vautrin-Dumaine@veriangroup.com
+
+  Chloé  ALEXANDRE
+
+  Cheffe de groupe
+  chloé.alexandre@veriangroup.com
+
+     Verian
