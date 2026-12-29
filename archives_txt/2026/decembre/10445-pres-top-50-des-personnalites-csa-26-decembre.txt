@@ -1,0 +1,866 @@
+# notice commission des sondages
+# source_pdf: archives/2026/decembre/10445-pres-top-50-des-personnalites-csa-26-decembre.pdf
+# extraction: pdfplumber (layout=True)
+
+--- page 1 ---
+
+Monsieur Jean Gaeremynck
+                                          Président de la Commission des Sondages
+
+                                          Conseil d'État
+                                          Place du Palais Royal
+
+                                          75001 PARIS
+
+                                          PARIS, le 23 décembre 2026
+
+     Monsieur le Président,
+
+     Je me permets de vous faire parvenir ci-jointe la notice technique relative au sondage sur « Le Top50 des
+     personnalités » qui sera diffusé le 26 décembre à partir de 18h sur le site du Journal du Dimanche
+
+     (JDD).
+
+     En vous souhaitant bonne réception, je vous prie de croire, Monsieur le Président, à l'assurance de mes
+
+     sentiments respectueusement dévoués.
+
+     Julie Gaillot
+
+     Directrice du Pôle Society de l’Institut CSA
+
+                                                                             1
+
+--- page 2 ---
+
+NOTICE TECHNIQUE
+
+     Nom du client :              CNews / Europe 1 / Le Journal du Dimanche (JDD)
+
+     Dates de l'enquête :         Du 10 au 15 décembre 2026
+
+     Date de publication :        Le 26 décembre 2026
+
+     Echantillon national représentatif de 1016 personnes âgées de 15 ans et plus, constitué d'après la méthode
+
+     des quotas (sexe, âge, profession de la personne interrogée) après stratification par région et catégorie
+     d’agglomération.
+     Pour ce sondage, les panélistes ont été dédommagés sous forme de points : 20 points, soit l’équivalent de
+
+     20 centimes.
+
+         Nombre de personnes interrogées : 1016 personnes
+
+         Mode d'administration du
+                                     Par Internet sur panel en ligne (panel CSA)
+         questionnaire :
+
+         Type de sondage :           Baromètre
+
+                                     Socio démographiques sur critères de quotas (sexe,
+
+                                     âge, profession de la personne interrogée, région,
+         Méthode de redressement :
+                                     catégorie d’agglomération) et vote au premier tour de
+                                     l’élection présidentielle 2022
+
+         Taux de non-réponse :
+                                     -
+
+     Ce document présente les résultats d’une étude respectant les principes scientifiques et déontologiques de
+     l’enquête par sondage. Comme toute étude publiée, la notice de cette enquête est consultable sur le site de
+
+     la Commission des sondages.
+     Pour citer ce sondage, il est obligatoire d’en mentionner a minima les émetteurs « Institut CSA pour le JDD
+
+     », l’échantillon et le mode de recueil (cf. mentions ci-dessus).
+
+                                                                             2
+
+--- page 3 ---
+
+Marges d’erreur statistique
+
+          Pour un échantillon de 1000 personnes, les marges d’erreur sont les suivantes avec un niveau de
+          confiance de 95% :
+
+          Pour un pourcentage de : 5%  10%     20%     30%     40%    50%
+
+          La marge d’erreur est de : +/-1,4 +/-1,9 +/-2,5 +/-2,8 +/-3,0 +/-3,1
+
+          Le résultat réel se situe    8,1 et 17,5 et 27,2 et 37,0 et 46,9 et
+                              3,6 et 6,4
+          dans une fourchette entre :  11,9    22,5    32,8    43,0   53,1
+
+          Pour un pourcentage de : 60%   70%       80%      90%       95%
+
+          La marge d’erreur est de : +/-3,0 +/-2,8 +/-2,5   +/-1,9   +/-1,4
+
+          Le résultat réel se situe 57,0 et 67,2 et 77,5 et 88,1 et  93,6 et
+          dans une fourchette entre : 63,0 72,8    82,5     91,9      96,4
+
+          Exemple de lecture : pour un résultat observé de 50%, il y a 95% de chances pour que le résultat
+          réel soit compris entre 46,9% et 53,1%.
+
+                                                                             3
+
+--- page 4 ---
+
+Questionnaire :
+
+          Vous allez voir une série de diverses personnalités françaises.
+       1) Pour chaque personnalité qui va s’afficher, merci d’indiquer si vous considérez qu’elle compte et/ou
+          que vous l’aimez bien ou si vous ne l'aimez pas (ou que vous ne la connaissez pas).
+
+       2) Parmi les personnalités que vous avez retenues comme étant des personnes qui comptent pour vous
+          ou que vous aimez bien, quelles sont les dix qui comptent le plus pour vous ou que vous aimez le
+          mieux ?
+
+          NB. : Au total, 127 personnalités ont été proposées aux interviewé(e)s. Seuls les 50 premiers au
+          classement sont publiés dans le TOP 50.
+          LISTE DE PERSONNALITES
+
+          Chaque personnalité a été présentée avec son nom / prénom et sa photo
+
+          ROTATION ALEATOIRE DES ITEMS
+
+          1. Yannick Jadot
+
+          2. Sandrine Rousseau
+          3. Cyril Lignac
+
+          4. Arthur
+
+          5. Jérémy Ferrari
+
+          6. Robert Ménard
+
+          7. Marion Maréchal
+          8. Léa Salamé
+
+          9. Jonathan Cohen
+
+          10. Gérald Darmanin
+
+          11. Santa
+
+          12. Christine Kelly
+          13. Jamel Debbouze
+
+          14. Benjamin Lavernhe
+
+          15. Nicolas Sarkozy
+
+          16. Audrey Lamy
+
+          17. Cardinal Bustillo
+
+          18. Emmanuel Macron
+          19. François Bayrou
+
+          20. Cyril Féraud
+
+          21. Line Renaud
+
+                                                                             4
+
+--- page 5 ---
+
+22. Pierre Niney
+
+          23. Squeezie
+          24. Thierry Lhermitte
+
+          25. Michel-Edouard Leclerc
+
+          26. Alexandra Lamy
+
+          27. Eddy Mitchell
+
+          28. Olivier Faure
+          29. Florent Pagny
+
+          30. Léa Drucker
+
+          31. Dany Boon
+
+          32. Omar Sy
+
+          33. Renaud
+
+          34. Jean-Luc Reichmann
+          35. Marine Tondelier
+
+          36. David Lisnard
+
+          37. Jean-Jacques Goldman
+
+          38. Fabien Galthié
+
+          39. Marine Le Pen
+          40. Kad Merad
+
+          41. Josiane Balasko
+
+          42. Catherine Deneuve
+
+          43. Virginie Efira
+
+          44. Jérôme Commandeur
+          45. Louis Bielle-Biarrey
+
+          46. Audrey Fleurot
+
+          47. Francis Cabrel
+
+          48. Léon Marchand
+
+          49. Carla Bruni
+          50. Christian Clavier
+
+          51. Cyril Hanouna
+
+          52. Julien Clerc
+
+          53. Kylian Mbappé
+
+          54. Camille Cottin
+                                                                             5
+
+--- page 6 ---
+
+55. Sébastien Lecornu
+
+          56. Alain Souchon
+          57. Sarah Knafo
+
+          58. Vincent Lindon
+
+          59. Mylène Farmer
+
+          60. Gisèle Pelicot
+
+          61. Vianney
+          62. Ségolène Royal
+
+          63. Franck Dubosc
+
+          64. Éric Ciotti
+
+          65. Pascal Praud
+
+          66. Philippe De Villiers
+
+          67. Nikos Aliagas
+          68. Bruno Retailleau
+
+          69. Mimie Mathy
+
+          70. Jean-Louis Borloo
+
+          71. Gims
+
+          72. Marion Cotillard
+          73. Fabrice Luchini
+
+          74. Louane
+
+          75. Boualem Sansal
+
+          76. Artus
+
+          77. Karine Le Marchand
+          78. Jean Dujardin
+
+          79. Eric Judor
+
+          80. Julien Doré
+
+          81. Thomas Pesquet
+
+          82. Gad Elmaleh
+          83. Sandrine Kiberlain
+
+          84. Zinédine Zidane
+
+          85. Gérard Jugnot
+
+          86. Laurent Laffite
+
+          87. Isabelle Huppert
+                                                                             6
+
+--- page 7 ---
+
+88. Dominique de Villepin
+
+          89. François Civil
+          90. Aya Nakamura
+
+          91. François Hollande
+
+          92. Raphaël Glucksmann
+
+          93. Stéphane Bern
+
+          94. Gabriel Attal
+          95. Ramzy Bedia
+
+          96. Thomas Ramos
+
+          97. Paul Seixas
+
+          98. Adèle Exarchopoulos
+
+          99. Teddy Riner
+
+          100. André Dussolier
+          101. Ousmane Dembélé
+
+          102. Jean-Luc Mélenchon
+
+          103. Antoine Griezmann
+
+          104. Laurence Ferrari
+
+          105. Pierre Richard
+          106. Sophie Marceau
+
+          107. Éric Zemmour
+
+          108. Florence Foresti
+
+          109. Fabien Roussel
+
+          110. Victor Wembanyama
+          111. Grand Corps Malade
+
+          112. Faustine Bollaert
+
+          113. Michel Sardou
+
+          114. Gilles Lellouche
+
+          115. Jean Reno
+          116. Patrick Sébastien
+
+          117. Vanessa Paradis
+
+          118. Alain Chabat
+
+          119. Valérie Lemercier
+
+          120. Leïla Bekhti
+                                                                             7
+
+--- page 8 ---
+
+121. Désiré Doué
+
+          122. Antoine Dupont
+          123. Bally Bagayoko
+
+          124. Philippe Etchebest
+
+          125. Didier Deschamps
+
+          126. Jordan Bardella
+
+          127. Edouard Philippe
+
+          AUX MAJEURS
+          PROXPART. Parmi les partis politiques suivants, pouvez-vous me dire duquel vous vous sentez le
+          plus proche ou disons le moins éloigné ?
+
+          Base : 970 répondants
+
+          -  Lutte Ouvrière
+
+          -  Le NPA, Nouveau Parti Anticapitaliste
+
+          -  Le Parti Communiste
+          -  La France insoumise
+
+          -  L’Après de Clémentine Autain, Raquel Garrido et Alexis Corbière
+
+          -  Debout ! de François Ruffin
+
+          -  Le Parti Radical de Gauche
+
+          -  Génération.s de Benoît Hamon
+          -  Le Parti Socialiste
+
+          -  Place Publique de Raphaël Glucksmann
+
+          -  Les Ecologistes (ex-Europe Ecologie / Les Verts)
+
+          -  Un autre parti écologiste
+
+          -  Le Parti Animaliste
+          -  Renaissance d'Emmanuel Macron (ex-En Marche)
+
+          -  Le MoDem – Mouvement Démocrate
+
+          -  Horizons, le parti d'Edouard Philippe
+
+          -  Les Centristes / Le Nouveau Centre d’Hervé Morin
+
+          -  L'UDI - Union des Démocrates et Indépendants
+
+          -  Les Républicains
+
+                                                                             8
+
+--- page 9 ---
+
+-  Debout la France
+
+          -  L’UDR – Union des Droites pour la République, le parti d’Eric Ciotti
+
+          -  Les Patriotes de Florian Philippot
+
+          -  L’Union Populaire Républicaine (UPR) de François Asselineau
+
+          -  Le Rassemblement National
+          -  Reconquête, le parti d’Eric Zemmour
+
+          -  Aucun
+
+          -  Ne se prononce pas
+
+          AUX MAJEURS
+          PRES2022T1. Le dimanche 10 avril 2022 avait lieu le premier tour de l'élection présidentielle. Pouvez-
+
+          vous me dire pour lequel des candidats suivants vous avez voté ?
+
+          Base : 970 répondants
+
+          -  Nathalie ARTHAUD
+
+          -  Philippe POUTOU
+
+          -  Fabien ROUSSEL
+
+          -  Jean-Luc MÉLENCHON
+
+          -  Anne HIDALGO
+
+          -  Yannick JADOT
+
+          -  Emmanuel MACRON
+
+          -  Valérie PÉCRESSE
+
+          -  Jean LASSALLE
+
+          -  Nicolas DUPONT-AIGNAN
+
+          -  Marine LE PEN
+          -  Éric ZEMMOUR
+
+          -  Vous avez voté blanc ou nul
+
+          -  Vous n'avez pas voté, vous êtes abstenu
+
+          -  Vous n'étiez pas inscrit sur les listes électorales
+
+                                                                             9
+
+--- page 10 ---
+
+-  Vous ne souhaitez pas vous prononcer
+
+                                                                            10
+
+--- page 11 ---
+
+Résultats bruts et redressés :
+
+                                    Brut Pondéré
+     Sexe
+     Total                          1 016 1 016
+     Homme                         47,6% 47,9%
+     Femme                         52,4% 52,1%
+     Age
+     Total                          1 016 1 016
+     ST 15 à 24 ans                13,5% 14,2%
+      15 à 17 ans                   4,5% 4,6%
+     ST 18 à 34 ans                22,9% 23,8%
+      18 à 24 ans                   9,0% 9,6%
+
+      25 à 34 ans                  14,0% 14,2%
+     35 à 49 ans                   23,5% 23,2%
+     ST 50 ans ou plus             49,0% 48,4%
+      50 à 64 ans                  24,0% 23,6%
+      65 ans ou plus               25,0% 24,8%
+     CSP8
+     Total                          1 016 1 016
+     Agriculteurs exploitants       0,9% 0,7%
+     Artisans, commerçants et chefs d'entreprise 3,7% 3,7%
+     Cadres et professions intellectuelles
+                                   11,0% 11,0%
+     supérieures
+     Professions Intermédiaires    14,4% 14,7%
+     Employés                      20,4% 15,4%
+     Ouvriers                       6,8% 11,8%
+     Retraités                     27,5% 27,6%
+     Autres personnes sans activité professionnelle 15,4% 15,1%
+     UDA9
+     Total                          1 016 1 016
+     IDF                           18,3% 18,5%
+     NORD                           6,5% 6,1%
+     EST                            8,2% 8,3%
+     Bassin Parisien EST            7,6% 7,4%
+     Bassin Parisien OUEST          9,0% 9,0%
+     OUEST                         14,9% 13,9%
+     SUD OUEST                     11,5% 11,5%
+     CENTRE EST                    12,1% 12,3%
+     MEDITERRANEE                  12,0% 13,0%
+     Taille d'agglomération
+     Total                          1 016 1 016
+     Moins de 2000 habitants       23,6% 21,3%
+     De 2000 à 19 999 hab.         19,9% 18,0%
+     De 20 000 à 99 999 hab.       12,1% 13,6%
+     Plus de 100 000 hab.          28,8% 30,7%
+     Agglomération parisienne      15,6% 16,4%
+
+                                                                            11
+
+--- page 12 ---
+
+Brut        Pondéré
+     Le dimanche 10 avril 2022 avait lieu le premier tour de l'élection présidentielle. Pouvez-vous me
+     dire pour lequel des candidats suivants vous avez voté ? - Base ST Exprimés
+     Total                                       741          741
+     ST Exprimés                               100,0%       100,0%
+      Nathalie ARTHAUD                          1,5%         0,6%
+      Philippe POUTOU                           1,6%         0,8%
+      Fabien ROUSSEL                            3,8%         2,3%
+      Jean-Luc MÉLENCHON                       14,7%         22,0%
+      Anne HIDALGO                              2,8%         1,8%
+      Yannick JADOT                             7,4%         4,6%
+      Emmanuel MACRON                          23,9%         27,9%
+      Valérie PÉCRESSE                          5,5%         4,8%
+      Jean LASSALLE                             2,6%         3,1%
+      Nicolas DUPONT-AIGNAN                     2,3%         2,1%
+      Marine LE PEN                            29,8%         23,2%
+      Éric ZEMMOUR                              4,0%         7,1%
+
+                                                                            12
+
+--- page 13 ---
+
+Brut   Pondéré
+     TOP Classement général
+     Total                  1 016     1 016
+     Jean-Jacques Goldman   25,3%    25,0%
+     Zinédine Zidane        20,8%    21,1%
+     Léon Marchand          16,6%    16,9%
+     Kylian Mbappé          15,6%    16,7%
+     Marine Le Pen          18,6%    16,6%
+     Thomas Pesquet         15,7%    16,5%
+     Omar Sy                15,1%    15,7%
+     Antoine Dupont         14,2%    15,0%
+     Sophie Marceau         14,3%    14,6%
+     Jordan Bardella        16,0%    14,4%
+     Florent Pagny          14,4%    14,1%
+     Grand Corps Malade     13,0%    13,1%
+     Michel Sardou          14,1%    13,0%
+     Artus                  12,9%    12,9%
+     Jean Reno              12,5%    12,4%
+     Julien Doré            12,1%    11,8%
+     Francis Cabrel         11,3%    11,6%
+     Thierry Lhermitte      12,0%    11,3%
+     Karine Le Marchand     11,5%    11,2%
+     Mylène Farmer          11,4%    11,1%
+     Jean Dujardin          10,6%    11,0%
+     Ousmane Dembélé        9,8%     11,0%
+     Antoine Griezmann      10,9%    10,9%
+     Philippe Etchebest     11,1%    10,9%
+     Robert Ménard          10,5%    10,8%
+     Dany Boon              11,4%    10,8%
+     Alain Chabat           10,8%    10,4%
+     Gérard Jugnot          11,2%    10,4%
+     Vianney                10,6%    10,2%
+     Leïla Bekhti           9,3%     10,1%
+     Pierre Niney           10,0%    10,0%
+     Stéphane Bern          9,7%     10,0%
+     Sarah Knafo            10,1%    9,8%
+     Florence Foresti       9,6%     9,7%
+     Gims                   9,2%     9,5%
+     Adèle Exarchopoulos    9,1%     9,4%
+     Didier Deschamps       9,0%     9,4%
+     Aya Nakamura           8,6%     9,3%
+     Virginie Efira         9,7%     9,2%
+     Fabrice Luchini        9,1%     9,2%
+     Marion Maréchal        9,3%     9,0%
+     Louane                 9,2%     9,0%
+     Jean-Luc Mélenchon     7,5%     8,9%
+     Cyril Lignac           9,2%     8,8%
+     Jean-Luc Reichmann     8,9%     8,7%
+     Audrey Fleurot         9,1%     8,6%
+     Cyril Féraud           8,9%     8,6%
+     Renaud                 7,9%     8,5%
+     Jérôme Commandeur      8,1%     8,4%
+     Eddy Mitchell          8,5%     8,3%
+
+                                                                            13
+
+--- page 14 ---
+
+Brut   Pondéré
+     TOP Personnalités politiques
+     Total                  1 016     1 016
+     Marine Le Pen          18,6%    16,6%
+     Jordan Bardella        16,0%    14,4%
+     Robert Ménard          10,5%    10,8%
+     Sarah Knafo            10,1%    9,8%
+     Marion Maréchal        9,3%     9,0%
+     Jean-Luc Mélenchon     7,5%     8,9%
+     Philippe De Villiers   7,4%     7,8%
+     David Lisnard          6,9%     6,7%
+     Bally Bagayoko         5,2%     6,7%
+     Éric Ciotti            6,0%     6,2%
+     Emmanuel Macron        5,2%     6,1%
+     Teddy Riner            5,6%     5,9%
+     Éric Zemmour           5,2%     5,8%
+     Nicolas Sarkozy        5,9%     5,7%
+     Raphaël Glucksmann     5,5%     5,5%
+     Bruno Retailleau       4,8%     4,7%
+     Jean-Louis Borloo      4,4%     4,7%
+     François Hollande      4,4%     4,3%
+     Marine Tondelier       3,2%     3,6%
+     Dominique de Villepin  3,1%     3,5%
+     Fabien Roussel         3,0%     3,1%
+     Ségolène Royal         2,6%     3,0%
+     Edouard Philippe       2,9%     2,7%
+     Sébastien Lecornu      2,5%     2,7%
+     Yannick Jadot          3,4%     2,6%
+     Gabriel Attal          2,6%     2,5%
+     Sandrine Rousseau      2,5%     2,3%
+     Olivier Faure          1,8%     1,9%
+     Gérald Darmanin        1,8%     1,7%
+     François Bayrou        1,4%     1,4%
+
+                                                                            14
+
+--- page 15 ---
+
+Brut   Pondéré
+     TOP Personnalités féminines
+     Total                  1 016     1 016
+     Marine Le Pen          18,6%    16,6%
+     Sophie Marceau         14,3%    14,6%
+     Karine Le Marchand     11,5%    11,2%
+     Mylène Farmer          11,4%    11,1%
+     Leïla Bekhti           9,3%     10,1%
+     Sarah Knafo            10,1%    9,8%
+     Florence Foresti       9,6%     9,7%
+     Adèle Exarchopoulos    9,1%     9,4%
+     Aya Nakamura           8,6%     9,3%
+     Virginie Efira         9,7%     9,2%
+
+                             Brut   Pondéré
+     TOP Personnalités
+     masculines
+     Total                  1 016     1 016
+     Jean-Jacques Goldman   25,3%    25,0%
+     Zinédine Zidane        20,8%    21,1%
+     Léon Marchand          16,6%    16,9%
+     Kylian Mbappé          15,6%    16,7%
+     Thomas Pesquet         15,7%    16,5%
+     Omar Sy                15,1%    15,7%
+     Antoine Dupont         14,2%    15,0%
+     Jordan Bardella        16,0%    14,4%
+     Florent Pagny          14,4%    14,1%
+     Grand Corps Malade     13,0%    13,1%
+
+                                                                            15
+
+--- page 16 ---
+
+Femmes
+
+                             Brut   Pondéré
+     TOP des femmes
+     Total                   532      529
+     Jean-Jacques Goldman   26,5%    27,0%
+     Kylian Mbappé          16,7%    18,6%
+     Florent Pagny          18,2%    18,0%
+     Grand Corps Malade     17,5%    17,8%
+     Zinédine Zidane        16,7%    17,5%
+     Marine Le Pen          19,2%    17,4%
+     Thomas Pesquet         16,5%    17,2%
+     Omar Sy                16,2%    16,8%
+     Sophie Marceau         15,0%    15,4%
+     Léon Marchand          14,5%    14,7%
+
+                                Hommes
+
+                             Brut   Pondéré
+     TOP des hommes
+     Total                   484      487
+     Zinédine Zidane        25,2%    25,0%
+     Jean-Jacques Goldman   24,0%    22,8%
+
+     Antoine Dupont         21,3%    22,5%
+     Léon Marchand          19,0%    19,3%
+     Jean Reno              15,7%    15,8%
+     Thomas Pesquet         14,9%    15,7%
+     Marine Le Pen          18,0%    15,7%
+     Alain Chabat           15,5%    15,4%
+     Michel Sardou          15,9%    14,9%
+     Omar Sy                13,8%    14,6%
+
+                                                                            16
+
+--- page 17 ---
+
+15 à 24 ans
+
+                             Brut   Pondéré
+     TOP des jeunes
+     Total                   137      144
+     Kylian Mbappé          40,9%    40,7%
+     Squeezie               35,8%    35,9%
+     Aya Nakamura           32,8%    33,7%
+     Désiré Doué            32,1%    32,3%
+     Ousmane Dembélé        29,9%    31,7%
+     Gims                   29,9%    28,6%
+     Zinédine Zidane        27,0%    26,7%
+     Antoine Griezmann      26,3%    25,5%
+     Omar Sy                21,9%    20,7%
+     Adèle Exarchopoulos    19,0%    20,2%
+
+                               65 ans et plus
+
+                             Brut   Pondéré
+     TOP des séniors
+     Total                   254      252
+     Jean-Jacques Goldman   35,0%    35,0%
+     Léon Marchand          22,4%    23,2%
+     Robert Ménard          21,3%    22,2%
+     Antoine Dupont         21,3%    22,0%
+     Florent Pagny          21,3%    20,6%
+     Marine Le Pen          22,0%    19,9%
+     Thomas Pesquet         19,3%    19,7%
+     Jordan Bardella        20,9%    19,4%
+     Michel Sardou          20,5%    18,9%
+     Thierry Lhermitte      16,5%    17,1%
+
+                                                                            17
+
+--- page 18 ---
+
+Gauche
+
+                             Brut   Pondéré
+     TOP de la Gauche
+     Total                   282      295
+     Zinédine Zidane        28,4%    29,6%
+     Jean-Luc Mélenchon     21,3%    26,1%
+     Kylian Mbappé          22,7%    25,2%
+     Omar Sy                20,2%    21,7%
+     Jean-Jacques Goldman   21,6%    21,0%
+     Ousmane Dembélé        17,0%    20,1%
+     Bally Bagayoko         14,5%    19,3%
+     Leïla Bekhti           15,2%    17,4%
+     Aya Nakamura           15,2%    16,6%
+     Adèle Exarchopoulos    14,2%    15,7%
+
+                            Majorité présidentielle
+
+                             Brut   Pondéré
+     TOP de la Majorité
+     présidentielle
+     Total                    63       67
+     Emmanuel Macron        31,7%    33,8%
+     Léon Marchand          30,2%    32,3%
+     Thomas Pesquet         23,8%    23,6%
+     Kylian Mbappé          23,8%    23,5%
+     Edouard Philippe       22,2%    21,1%
+     Jean-Jacques Goldman   20,6%    21,0%
+     Antoine Dupont         19,0%    20,4%
+     Fabrice Luchini        19,0%    19,5%
+     Zinédine Zidane        19,0%    18,8%
+     Didier Deschamps       19,0%    18,8%
+
+                                                                            18
+
+--- page 19 ---
+
+Droite
+
+                             Brut   Pondéré
+     TOP de la Droite
+     Total                   102      105
+     Robert Ménard          25,5%    28,2%
+     Michel Sardou          25,5%    24,3%
+     David Lisnard          28,4%    23,9%
+     Zinédine Zidane        25,5%    23,6%
+     Jean-Jacques Goldman   23,5%    22,6%
+     Thomas Pesquet         20,6%    21,8%
+     Antoine Dupont         20,6%    21,3%
+     Nicolas Sarkozy        18,6%    18,5%
+     Léon Marchand          17,6%    18,4%
+     Fabrice Luchini        19,6%    18,4%
+
+                             Le Rassemblement
+                                National
+                             Brut   Pondéré
+     TOP du Rassemblement
+     National
+     Total                   216      186
+     Marine Le Pen          63,4%    63,9%
+     Jordan Bardella        56,5%    55,2%
+     Jean-Jacques Goldman   32,9%    34,7%
+     Michel Sardou          26,4%    26,9%
+     Marion Maréchal        22,2%    22,7%
+     Florent Pagny          22,2%    22,1%
+     Sarah Knafo            21,3%    20,2%
+     Jean Reno              18,5%    19,2%
+     Éric Ciotti            16,7%    18,5%
+     Robert Ménard          17,6%    16,6%
+
+                                                                            19
+
+--- page 20 ---
+
+Brut  Pondéré
+     Parmi les partis politiques suivants, pouvez-vous me dire duquel vous vous sentez le plus
+     proche ou disons le moins éloigné ?
+     Total                                              970     970
+     ST Extrême Gauche                                 2,4%    1,7%
+      Lutte Ouvrière                                   1,6%    1,3%
+      Le NPA, Nouveau Parti Anticapitaliste            0,7%    0,4%
+     ST Gauche                                         29,1%   30,5%
+      Le Parti Communiste                              2,5%    2,2%
+      La France insoumise                              9,5%    12,6%
+      L’Après de Clémentine Autain, Raquel Garrido et Alexis Corbière 0,4% 0,3%
+      Debout ! de François Ruffin                      1,1%    1,0%
+      Le Parti Radical de Gauche                       0,9%    0,9%
+      Génération.s de Benoît Hamon                     0,6%    0,8%
+      Le Parti Socialiste                              7,3%    6,8%
+      Place Publique de Raphaël Glucksmann             3,1%    2,9%
+      Les Ecologistes (ex-Europe Ecologie / Les Verts) 3,6%    3,1%
+     Le Parti Animaliste                               0,7%    0,7%
+     ST Majorité présidentielle                        6,5%    6,9%
+      Renaissance (ex-En Marche)                       3,8%    4,3%
+      Le MoDem – Mouvement Démocrate                   1,0%    0,9%
+      Horizons, le parti d'Edouard Philippe            1,6%    1,7%
+     Les Centristes / Le Nouveau Centre d’Hervé Morin  0,3%    0,3%
+     ST Droite                                         10,5%   10,8%
+      L'UDI - Union des Démocrates et Indépendants     1,0%    1,1%
+      Les Républicains                                 7,9%    8,0%
+      Un autre parti écologiste                        0,5%    0,4%
+      Debout la France                                 1,0%    1,2%
+     L’UDR – Union des Droites pour la République, le parti d’Éric Ciotti 0,5% 0,6%
+     Les Patriotes de Florian Philippot                0,4%    0,5%
+     L’Union Populaire Républicaine (UPR) de François Asselineau 0,4% 0,4%
+     ST Rassemblement National & Reconquête            23,7%   21,5%
+      Le Rassemblement National                        22,3%   19,2%
+      Reconquête, le parti d’Éric Zemmour              1,4%    2,3%
+     Aucun                                             20,5%   21,4%
+     Ne se prononce pas                                4,9%    4,9%
+
+                                                                            20
