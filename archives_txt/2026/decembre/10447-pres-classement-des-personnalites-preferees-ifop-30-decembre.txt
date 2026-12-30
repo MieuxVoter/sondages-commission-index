@@ -1,0 +1,225 @@
+# notice commission des sondages
+# source_pdf: archives/2026/decembre/10447-pres-classement-des-personnalites-preferees-ifop-30-decembre.pdf
+# extraction: pdfplumber (layout=True)
+
+--- page 1 ---
+
+Les personnalités  préférées  des Français – édition 2026
+
+        Notice   technique
+
+                                                                  FD N° 122967
+                                                                CONTACT IFOP :
+                                                                   Frédéric Dabi
+                                                              Département Opinion
+                                                            et Stratégies d'Entreprise
+                                                             prénom.nom@ifop.com
+                                                                DECEMBRE 2026
+
+--- page 2 ---
+
+1
+
+                                                  La  méthodologie
+
+        Ifop pour TF1-LCI et Paris Match                                  1
+
+        Les personnalités préférées des Français – édition 2026  Décembre 2026
+
+--- page 3 ---
+
+Méthodologie
+
+        Ce document présente les résultats d’une étude réalisée par l’Ifop. Elle respecte fidèlement
+        les principes scientifiques et déontologiques de l’enquête par sondage. Les enseignements
+        qu’elle indique reflètent un état de l’opinion à l’instant de sa réalisation et non pas une
+        prédiction.
+
+        Aucune publication totale ou partielle ne peut être faite sans l’accord exprès de l’Ifop.
+
+         Etude réalisée par Ifop pour TF1-LCI et Paris Match
+
+         Echantillon
+                            L’enquête a été menée auprès d’un échantillon de 1 500 personnes
+                            représentatif de la population française âgée de 15 ans et plus.
+
+                            La représentativité de l’échantillon a été assurée par la méthode des
+         Méthodologie
+                            quotas au regard de critères :
+                            - sociodémographiques (sexe, âge de l’individu) ;
+
+                            - socioprofessionnels (profession de l’individu) ;
+
+                            - géographiques (région, taille d’unité urbaine).
+
+            Mode de recueil
+
+                            Les interviews ont été réalisées par questionnaire auto-administré
+                            en ligne du 8 au 9 décembre 2026.
+
+        L’enquête a fait l’objet d’un redressement sociodémographique (données INSEE 2022) et d’un redressement
+        politique sur la base de la reconstitution des votes suivants : présidentielle 2022 1er tour, législatives 2024 1er
+        tour.
+        Nota bene : à la demande du commanditaire du projet, nous n’avons pas proposé d’item « Ne se prononce
+        pas », lorsqu’il n’apparait pas dans la présente notice.
+
+        NB : 101 personnalités ont été proposées aux interviewé(e)s.
+        La présente notice est consultable sur le site de la commission des sondages.
+
+        Ifop pour TF1-LCI et Paris Match                                 2
+
+        Les personnalités préférées des Français – édition 2026  Décembre 2026
+
+--- page 4 ---
+
+Questionnaire
+
+         Vous allez voir une série de diverses personnalités françaises. Nous aimerions savoir quel(le)s sont,
+         parmi les suivant(e)s, les dix Français(es) qui comptent le plus pour vous aujourd'hui, et que vous
+
+         trouvez les plus sympathiques.
+
+           1) Pour chaque personnalité qui va s’afficher, merci d’indiquer si vous considérez qu’elle
+              compte et/ou que vous l’aimez bien ou si vous ne l'aimez pas (ou que vous ne la
+
+              connaissez pas).
+
+           2) Parmi les personnalités que vous avez retenues comme étant des personnes qui
+
+              comptent pour vous ou que vous aimez bien, quelles sont les dix qui comptent le plus
+              pour vous ou que vous aimez le mieux ?
+
+        Ifop pour TF1-LCI et Paris Match                                 3
+
+        Les personnalités préférées des Français – édition 2026  Décembre 2026
+
+--- page 5 ---
+
+Précision  relative  aux marges   d’erreur
+
+        La théorie statistique permet de mesurer l’incertitude à attacher à chaque résultat
+        d’une enquête. Cette incertitude s’exprime par un intervalle de confiance situé de
+        part et d’autre de la valeur observée et dans lequel la vraie valeur a une probabilité
+
+        déterminée de se trouver. Cette incertitude, communément appelée « marge
+        d’erreur », varie en fonction de la taille de l’échantillon et du pourcentage observé
+        comme le montre le tableau ci-dessous :
+
+                    INTERVALLE DE CONFIANCE   A 95% DE CHANCE
+                  Si le pourcentage trouvé est…
+
+          Taille de 5 ou 95% 10 ou 90% 20 ou 80% 30 ou 70% 40 ou 60% 50%
+         l’échantillon
+            100      4,4       6,0      8,0      9,2       9,8      10,0
+            200      3,1       4,2      5,7      6,5       6,9      7,1
+            300      2,5       3,5      4,6      5,3       5,7      5,8
+            400      2,2       3,0      4,0      4,6       4,9      5,0
+            500      1,9       2,7      3,6      4,1       4,4      4,5
+            600      1,8       2,4      3,3      3,7       4,0      4,1
+            700      1,6       2,3      3,0      3,5       3,7      3,8
+
+            800      1,5       2,1      2,8      3,2       3,5      3,5
+            900      1,4       2,0      2,6      3,0       3,2      3,3
+           1 000     1,4       1,8      2,5      2,8       3,0      3,1
+           1 100     1,3       1,8      2,4      2,7       2,9      3,0
+           1 200     1,2       1,7      2,3      2,6       2,8      2,8
+           1 300     1,2       1,6      2,2      2,5       2,7      2,7
+           1 400     1,1       1,6      2,1      2,4       2,6      2,6
+           1 500     1,1       1,5      2,0      2,3       2,4      2,5
+           2 000     1,0       1,3      1,8      2,0       2,2      2,2
+           3 000     0,8       1,1      1,4      1,6       1,8      1,8
+
+        Exemple de lecture du tableau : dans le cas d’un échantillon de 1 500 personnes, si le pourcentage mesuré
+        est de 10%, la marge d’erreur est égale à 1,5. Le vrai pourcentage est donc compris entre 8,5% et 11,5%.
+
+        Ifop pour TF1-LCI et Paris Match                                 4
+
+        Les personnalités préférées des Français – édition 2026  Décembre 2026
+
+--- page 6 ---
+
+Le classement    général  des  personnalités
+
+        Question : Parmi les personnalités que vous avez retenues comme étant des
+                   personnes qui comptent pour vous ou que vous aimez bien, quelles
+                   sont les dix qui comptent le plus pour vous ou que vous aimez le
+
+                   mieux ?
+                   (1 419 répondants, personnes citant 10 personnalités)
+
+                                              Brut     Redressé
+                    Jean-Jacques Goldman      33,1       35,5
+
+                    Léon Marchand             24,3       21,7
+                    Florent Pagny             18,3       20,6
+                    Antoine Dupont            20,6       20,1
+                    Francis Cabrel            18,4       20,1
+                    Zinédine Zidane           20,6       18,8
+                    Omar Sy                   18,6       18,7
+                    Soprano                   17,1       18,7
+                    Thomas Pesquet            20,9       18,6
+                    Jordan Bardella           17,5       18,5
+                    Renaud                    13,6       18,1
+                    Sophie Marceau            17,0       18,0
+                    Jean Reno                 16,4       17,6
+                    Grand Corps Malade        17,1       17,5
+                    Marine Le Pen             17,0       17,0
+                    Vianney                   15,9       15,6
+                    Michel Sardou             13,8       15,6
+                    Philippe Etchebest        15,3       15,2
+                    Pierre Perret             13,5       15,1
+                    Dany Boon                 13,5       15,1
+                    Mylène Farmer             13,5       14,8
+                    Karine Le Marchand        14,0       14,1
+                    Jean-Luc Reichmann        13,1       13,4
+                    Jean Dujardin             14,0       13,4
+                    Patrick Sébastien         10,6       13,3
+                    Kylian Mbappé             15,8       13,1
+                    Julien Doré               12,0       13,1
+                    Thierry Lhermitte         13,0       13,1
+                    Pierre Niney              15,6       13,0
+                    Eddy Mitchell             10,8       12,9
+                    Louane                    11,0       12,8
+
+                    Antoine Griezmann         13,4       12,4
+                    Pierre Richard            10,9       12,3
+                    Stéphane Bern             11,5       12,0
+                    Alain Chabat              13,5       11,7
+                    Cyril Lignac              10,4       11,5
+                    Sarah Knafo               10,8       11,4
+        Ifop pour TF1-LCI et Paris Match                                 5
+        Les personnalités préférées des Français – édition 2026  Décembre 2026
+
+--- page 7 ---
+
+Brut     Redressé
+                    Florence Foresti          12,9       10,9
+                    Adèle Exarchopoulos       10,9       10,6
+                    Virginie Efira            10,4       10,4
+                    Christian Clavier         11,1       10,4
+                    Alain Souchon              9,0       10,4
+                    Audrey Fleurot            11,5       10,3
+                    Mimie Mathy                7,8       10,3
+                    Fabrice Luchini           10,5       9,9
+                    Kad Merad                  9,9       9,4
+                    Gad Elmaleh                9,4       9,3
+                    Ousmane Dembélé           10,3       9,3
+                    Orelsan                    9,5       9,0
+                    Faustine Bollaert          8,3       8,9
+                    Michel-Édouard Leclerc     7,2       8,8
+                    Les frères Lebrun / Alexis et Félix
+                                               9,7       8,6
+                    Lebrun
+                    Hugo Décrypte             10,7       8,4
+                    Jean-Luc Mélenchon         7,6       8,3
+                    Yannick Noah               7,5       8,3
+                    Victor Wembanyama          9,5       8,2
+                    Vanessa Paradis            8,4       8,0
+                    Evelyne Dhéliat            7,4       7,6
+                    Bixente Lizarazu           6,5       7,1
+                    Zazie                      7,0       7,0
+             Plusieurs réponses possibles (dix personnalités au maximum) : le total est supérieur à 100.
+             Note : 81 répondants ont exprimé moins de 10 personnalités et sont exclues du classement.
+
+        Ifop pour TF1-LCI et Paris Match                                 6
+        Les personnalités préférées des Français – édition 2026  Décembre 2026
