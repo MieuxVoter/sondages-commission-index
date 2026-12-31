@@ -1,0 +1,568 @@
+# notice commission des sondages
+# source_pdf: archives/2026/decembre/10437-pres-regard-des-francais-sur-la-transmission-ifop-valeurs-actuelles-24-decembre.pdf
+# extraction: pdfplumber (layout=True)
+
+--- page 1 ---
+
+Le regard   des   Français   sur  la notion   de
+
+        transmission
+
+        Notice   technique
+
+                                                                  FD N° 122703
+                                                                CONTACTS IFOP :
+                                                                   Frédéric Dabi
+                                                              Département Opinion
+                                                            et Stratégies d'Entreprise
+                                                             prénom.nom@ifop.com
+                                                                DECEMBRE 2026
+
+--- page 2 ---
+
+1
+
+                                                  La  méthodologie
+
+        Ifop pour Valeurs Actuelles                                       1
+
+        Le regard des Français sur la notion de transmission  Décembre 2026
+
+--- page 3 ---
+
+Méthodologie
+
+        Ce document présente les résultats d’une étude réalisée par l’Ifop. Elle respecte fidèlement
+        les principes scientifiques et déontologiques de l’enquête par sondage. Les enseignements
+        qu’elle indique reflètent un état de l’opinion à l’instant de sa réalisation et non pas une
+        prédiction.
+
+        Aucune publication totale ou partielle ne peut être faite sans l’accord exprès de l’Ifop.
+
+         Etude réalisée par Ifop pour Valeurs Actuelles
+
+         Echantillon
+                            L’enquête a été menée auprès d’un échantillon de 1 500 personnes,
+                            représentatif de la population française âgée de 18 ans et plus, dont
+                            889 personnes se positionnant idéologiquement à droite.
+
+                            La représentativité de l’échantillon a été assurée par la méthode des
+         Méthodologie
+                            quotas au regard de critères :
+                            - sociodémographiques (sexe, âge de l’individu) ;
+
+                            - socioprofessionnels (profession de l’individu) ;
+
+                            - géographiques (région, taille d’unité urbaine).
+
+            Mode de recueil
+
+                            Les interviews ont été réalisées par questionnaire auto-administré
+                            en ligne du 8 au 9 décembre 2026.
+
+        L’enquête a fait l’objet d’un redressement sociodémographique (données INSEE 2022) et d’un redressement
+        politique sur la base de la reconstitution des votes suivants : présidentielle 2022 1er tour, législatives 2024 1er
+        tour.
+        Nota bene : à la demande du commanditaire du projet, nous n’avons pas proposé d’item « Ne se prononce
+        pas », lorsqu’il n’apparait pas dans la présente notice.
+
+        La présente notice est consultable sur le site de la commission des sondages.
+
+        Ifop pour Valeurs Actuelles                                      2
+
+        Le regard des Français sur la notion de transmission  Décembre 2026
+
+--- page 4 ---
+
+Précision  relative  aux marges   d’erreur
+
+        La théorie statistique permet de mesurer l’incertitude à attacher à chaque résultat
+        d’une enquête. Cette incertitude s’exprime par un intervalle de confiance situé de
+        part et d’autre de la valeur observée et dans lequel la vraie valeur a une probabilité
+
+        déterminée de se trouver. Cette incertitude, communément appelée « marge
+        d’erreur », varie en fonction de la taille de l’échantillon et du pourcentage observé
+        comme le montre le tableau ci-dessous :
+
+                    INTERVALLE DE CONFIANCE   A 95% DE CHANCE
+                  Si le pourcentage trouvé est…
+
+          Taille de 5 ou 95% 10 ou 90% 20 ou 80% 30 ou 70% 40 ou 60% 50%
+         l’échantillon
+            100      4,4       6,0      8,0      9,2       9,8      10,0
+            200      3,1       4,2      5,7      6,5       6,9      7,1
+            300      2,5       3,5      4,6      5,3       5,7      5,8
+            400      2,2       3,0      4,0      4,6       4,9      5,0
+            500      1,9       2,7      3,6      4,1       4,4      4,5
+            600      1,8       2,4      3,3      3,7       4,0      4,1
+            700      1,6       2,3      3,0      3,5       3,7      3,8
+
+            800      1,5       2,1      2,8      3,2       3,5      3,5
+            900      1,4       2,0      2,6      3,0       3,2      3,3
+           1 000     1,4       1,8      2,5      2,8       3,0      3,1
+           1 100     1,3       1,8      2,4      2,7       2,9      3,0
+           1 200     1,2       1,7      2,3      2,6       2,8      2,8
+           1 300     1,2       1,6      2,2      2,5       2,7      2,7
+           1 400     1,1       1,6      2,1      2,4       2,6      2,6
+           1 500     1,1       1,5      2,0      2,3       2,4      2,5
+           2 000     1,0       1,3      1,8      2,0       2,2      2,2
+           3 000     0,8       1,1      1,4      1,6       1,8      1,8
+
+        Exemple de lecture du tableau : dans le cas d’un échantillon de 1 500 personnes, si le pourcentage mesuré
+        est de 10%, la marge d’erreur est égale à 1,5. Le vrai pourcentage est donc compris entre 8,5% et 11,5%.
+
+        Ifop pour Valeurs Actuelles                                      3
+
+        Le regard des Français sur la notion de transmission  Décembre 2026
+
+--- page 5 ---
+
+Structure  de l’échantillon
+
+                                                 Brut   Redressé
+                                                  %        %
+        SEXE
+           Un homme                              49,0     47,7
+           Une femme                             51,0     52,3
+
+        AGE
+           De18a24ans                            11,4     10,3
+           De25a34ans                            13,8     14,8
+           De35a49ans                            25,8     24,0
+           De50a64ans                            24,7     24,4
+           65 ans et plus                        24,3     26,5
+        REGION
+
+           GrandEst                              10,0     8,5
+           NouvelleAquitaine                      9,4     9,5
+           AuvergneRhoneAlpes1                   13,2     12,3
+           BourgogneFrancheComte1                 3,3     4,3
+           Bretagne2                              4,9     5,2
+           CentreValDeLoire1                      3,1     3,9
+
+           IleDeFrance2                          19,7     18,4
+           Occitanie                              9,1     9,4
+           HautsdeFrance                          9,3     8,9
+           Normandie1                             4,1     5,1
+           PaysDeLaLoire2                         6,3     5,8
+           PACACorse                              7,6     8,5
+        AGGLO
+
+           Commune rurale                        22,5     21,1
+           Unité urbaine de 2 000 à 19 999 hab.  16,5     18,2
+           Unité urbaine de 20 000 à 99 999 hab. 13,7     13,9
+           Unité urbaine de 100 000 à 199 999 hab. 31,9   30,6
+           Agglomération parisienne              15,4     16,3
+        PROFESSION
+
+           Agriculteurs1                          0,6     0,7
+           Artisans1                              3,8     3,8
+           Cadres1                               11,0     11,2
+           Intermediaires1                       16,1     15,0
+           Employes1                             17,6     15,8
+           Ouvriers1                             12,4     12,1
+           Inactifs                              38,5     41,3
+
+         * En raison des arrondis, les totaux sont susceptibles d’être supérieurs ou inférieurs à 100 de 0,1 point.
+
+        Ifop pour Valeurs Actuelles                                      4
+
+        Le regard des Français sur la notion de transmission  Décembre 2026
+
+--- page 6 ---
+
+L’évolution   de la situation  sur différents  thèmes   au cours
+                            des 5  dernières  années
+
+        Question : Depuis les cinq dernières années, avez-vous le sentiment que la
+                   situation en France a changé plutôt en bien, plutôt en mal ou qu’elle
+                   n’a pas changé, dans chacun des domaines suivants… ?
+
+                   (1500 répondants)
+
+                                                  Brut     Redressé
+               La transmission des règles de vie, du respect et
+               de l’autorité aux jeunes générations
+               Plutôt en bien                      8,3       7,8
+               Plutôt en mal                      77,6       76,9
+               Elle n’a pas changé                14,1       15,3
+               La transmission des savoirs fondamentaux à
+               l’école
+               Plutôt en bien                      8,7       7,7
+               Plutôt en mal                      76,1       75,3
+               Elle n’a pas changé                15,2       17,0
+               La possibilité pour les jeunes générations de
+               devenir propriétaires de leur logement
+               Plutôt en bien                      9,7       9,7
+               Plutôt en mal                      76,1       74,5
+               Elle n’a pas changé                14,2       15,8
+               La capacité des parents à aider financièrement
+               leurs enfants dans leur entrée dans la vie adulte
+               Plutôt en bien                     12,7       12,4
+               Plutôt en mal                      67,9       66,1
+               Elle n’a pas changé                19,4       21,5
+               La possibilité pour les jeunes générations
+               d’accéder à un niveau de vie supérieur à celui de
+               leurs parents
+               Plutôt en bien                     14,9       15,1
+               Plutôt en mal                      65,9       63,7
+               Elle n’a pas changé                19,2       21,2
+               L’égalité des chances entre les générations,
+               indépendamment du milieu social d’origine
+               Plutôt en bien                     12,4       10,7
+               Plutôt en mal                      63,6       64,2
+               Elle n’a pas changé                24,0       25,1
+               La transmission des savoir-faire et des métiers
+               entre les générations
+               Plutôt en bien                     12,5       11,7
+               Plutôt en mal                      63,7       63,3
+               Elle n’a pas changé                23,7       24,9
+
+        Ifop pour Valeurs Actuelles                                      5
+        Le regard des Français sur la notion de transmission  Décembre 2026
+
+--- page 7 ---
+
+Brut     Redressé
+               La transmission des entreprises et des
+               exploitations agricoles familiales d’une
+               génération à l’autre
+               Plutôt en bien                      9,3       10,2
+               Plutôt en mal                      64,9       63,0
+               Elle n’a pas changé                25,8       26,8
+               La transmission des traditions et des coutumes
+               familiales entre les générations
+               Plutôt en bien                     11,3       10,0
+               Plutôt en mal                      61,2       62,0
+               Elle n’a pas changé                27,5       28,0
+               La transmission du patrimoine culturel et
+               historique français
+               Plutôt en bien                     12,1       11,7
+               Plutôt en mal                      59,5       59,5
+               Elle n’a pas changé                28,5       28,8
+               La possibilité pour les familles de transmettre un
+               patrimoine à leurs enfants
+               Plutôt en bien                     10,9       12,3
+               Plutôt en mal                      60,0       58,3
+               Elle n’a pas changé                29,1       29,3
+               La préservation des liens familiaux et des
+               relations entre les générations
+               Plutôt en bien                     13,3       13,1
+               Plutôt en mal                      58,3       57,3
+               Elle n’a pas changé                28,4       29,6
+
+        Ifop pour Valeurs Actuelles                                      6
+        Le regard des Français sur la notion de transmission  Décembre 2026
+
+--- page 8 ---
+
+La satisfaction  détaillée  sur différents  thèmes
+
+        Question : Et plus précisément, êtes-vous plutôt satisfait ou plutôt mécontent du
+                   travail accompli par Emmanuel Macron et ses gouvernements au
+
+                   cours de ses deux mandats concernant… ?
+                   (1500 répondants)
+
+                                                  Brut     Redressé
+               La transmission des savoirs fondamentaux à
+               l’école
+               Tout à fait satisfait               4,4       4,4
+               Plutôt satisfait                   14,5       13,7
+               Plutôt mécontent                   43,8       40,6
+               Tout à fait mécontent              37,3       41,4
+               La possibilité pour les jeunes générations de
+               devenir propriétaires de leur logement
+               Tout à fait satisfait               4,3       3,6
+               Plutôt satisfait                   14,5       13,9
+               Plutôt mécontent                   45,5       44,2
+               Tout à fait mécontent              35,7       38,3
+               La transmission des règles de vie, du respect et
+               de l’autorité aux jeunes générations
+               Tout à fait satisfait               4,5       3,5
+               Plutôt satisfait                   16,5       15,4
+               Plutôt mécontent                   43,4       42,0
+               Tout à fait mécontent              35,6       39,1
+               La possibilité pour les jeunes générations
+               d’accéder à un niveau de vie supérieur à celui de
+               leurs parents
+               Tout à fait satisfait               4,5       4,0
+               Plutôt satisfait                   17,4       16,3
+               Plutôt mécontent                   44,5       43,4
+               Tout à fait mécontent              33,6       36,3
+               L’égalité des chances entre les générations,
+               indépendamment du milieu social d’origine
+               Tout à fait satisfait               4,5       3,4
+               Plutôt satisfait                   18,0       16,8
+               Plutôt mécontent                   44,5       44,5
+               Tout à fait mécontent              33,0       35,2
+               La capacité des parents à aider financièrement
+               leurs enfants dans leur entrée dans la vie adulte
+               Tout à fait satisfait               4,7       4,2
+               Plutôt satisfait                   17,0       16,9
+               Plutôt mécontent                   45,9       43,8
+               Tout à fait mécontent              32,4       35,1
+
+        Ifop pour Valeurs Actuelles                                      7
+        Le regard des Français sur la notion de transmission  Décembre 2026
+
+--- page 9 ---
+
+Brut     Redressé
+               La transmission des entreprises et des
+               exploitations agricoles familiales d’une
+               génération à l’autre
+               Tout à fait satisfait               4,2       3,4
+               Plutôt satisfait                   18,3       19,0
+               Plutôt mécontent                   47,2       43,5
+               Tout à fait mécontent              30,3       34,1
+               La possibilité pour les familles de transmettre un
+               patrimoine à leurs enfants
+               Tout à fait satisfait               4,3       3,4
+               Plutôt satisfait                   20,6       18,7
+               Plutôt mécontent                   43,1       42,3
+               Tout à fait mécontent              32,1       35,6
+               La transmission des traditions et des coutumes
+               familiales entre les générations
+               Tout à fait satisfait               4,6       3,8
+               Plutôt satisfait                   23,2       20,4
+               Plutôt mécontent                   44,0       43,0
+               Tout à fait mécontent              28,2       32,8
+               La transmission des savoir-faire et des métiers
+               entre les générations
+               Tout à fait satisfait               4,7       3,7
+               Plutôt satisfait                   21,3       20,3
+               Plutôt mécontent                   47,3       45,1
+               Tout à fait mécontent              26,8       30,9
+               La préservation des liens familiaux et des
+               relations entre les générations
+               Tout à fait satisfait               4,2       3,2
+               Plutôt satisfait                   23,1       21,8
+               Plutôt mécontent                   46,0       42,8
+               Tout à fait mécontent              26,7       32,2
+               La transmission du patrimoine culturel et
+               historique français
+               Tout à fait satisfait               4,6       4,4
+               Plutôt satisfait                   25,3       22,6
+               Plutôt mécontent                   41,7       39,0
+               Tout à fait mécontent              28,4       33,9
+
+        Ifop pour Valeurs Actuelles                                      8
+        Le regard des Français sur la notion de transmission  Décembre 2026
+
+--- page 10 ---
+
+La  capacité  de différents  candidats   sur différentes
+
+                                  thématiques
+
+        Question : Parmi les candidats potentiels à l’élection présidentielle 2027
+                   suivants, lequel vous semble le mieux capable d’améliorer la situation
+                   concernant… ?
+
+                   (1500 répondants)
+
+                                                  Brut     Redressé
+               L’égalité des chances entre les générations,
+               indépendamment du milieu social d’origine
+               Jean-Luc Mélenchon                 21,5       20,3
+               François Hollande                   6,3       6,4
+               Raphaël Glucksmann                 11,3       11,8
+               Gabriel Attal                       7,1       7,5
+               Édouard Philippe                    8,2       7,5
+               Bruno Retailleau                    4,2       4,2
+               David Lisnard                      13,2       11,3
+               Marine Le Pen                      26,0       27,0
+               Éric Zemmour                        2,3       4,0
+               La possibilité pour les jeunes générations
+               d’accéder à un niveau de vie supérieur à celui de
+               leurs parents
+               Jean-Luc Mélenchon                 19,5       20,2
+               François Hollande                   5,6       6,1
+               Raphaël Glucksmann                  9,4       9,0
+               Gabriel Attal                       7,0       6,8
+               Édouard Philippe                    8,9       8,0
+               Bruno Retailleau                    4,3       4,3
+               David Lisnard                      16,5       15,3
+               Marine Le Pen                      26,1       25,1
+               Éric Zemmour                        2,7       5,4
+               La possibilité pour les jeunes générations de
+               devenir propriétaires de leur logement
+               Jean-Luc Mélenchon                 17,8       18,5
+               François Hollande                   6,5       6,3
+               Raphaël Glucksmann                 10,6       10,0
+               Gabriel Attal                       7,1       7,5
+               Édouard Philippe                    8,9       7,9
+               Bruno Retailleau                    4,6       4,5
+               David Lisnard                      15,5       13,2
+               Marine Le Pen                      27,2       28,8
+               Éric Zemmour                        1,9       3,2
+
+        Ifop pour Valeurs Actuelles                                      9
+        Le regard des Français sur la notion de transmission  Décembre 2026
+
+--- page 11 ---
+
+Brut     Redressé
+               La capacité des parents à aider financièrement
+               leurs enfants dans leur entrée dans la vie adulte
+               Jean-Luc Mélenchon                 17,2       18,2
+               François Hollande                   6,7       6,5
+               Raphaël Glucksmann                  9,5       9,7
+               Gabriel Attal                       7,3       7,1
+               Édouard Philippe                    9,2       9,8
+               Bruno Retailleau                    5,0       5,2
+               David Lisnard                      15,8       13,2
+               Marine Le Pen                      27,1       26,5
+               Éric Zemmour                        2,2       3,8
+               La préservation des liens familiaux et des
+               relations entre les générations
+               Jean-Luc Mélenchon                 15,9       17,2
+               François Hollande                   7,1       6,6
+               Raphaël Glucksmann                 10,3       9,7
+               Gabriel Attal                       6,7       6,6
+               Édouard Philippe                   10,0       10,0
+               Bruno Retailleau                    4,5       5,1
+               David Lisnard                      13,1       10,7
+               Marine Le Pen                      29,2       29,4
+               Éric Zemmour                        3,1       4,8
+               La transmission des entreprises et des
+               exploitations agricoles familiales d’une
+               génération à l’autre
+               Jean-Luc Mélenchon                 16,5       17,1
+               François Hollande                   7,2       6,3
+               Raphaël Glucksmann                  8,9       8,3
+               Gabriel Attal                       5,2       5,5
+               Édouard Philippe                   11,0       11,2
+               Bruno Retailleau                    5,5       5,3
+               David Lisnard                      15,6       14,1
+               Marine Le Pen                      27,5       27,7
+               Éric Zemmour                        2,5       4,5
+               La transmission des savoir-faire et des métiers
+               entre les générations
+               Jean-Luc Mélenchon                 15,6       16,5
+               François Hollande                   6,4       6,3
+               Raphaël Glucksmann                 10,4       10,0
+               Gabriel Attal                       6,8       7,9
+               Édouard Philippe                    9,5       9,2
+               Bruno Retailleau                    5,8       5,5
+               David Lisnard                      15,3       13,0
+               Marine Le Pen                      27,4       27,5
+               Éric Zemmour                        2,7       4,1
+               La possibilité pour les familles de transmettre un
+               patrimoine à leurs enfants
+               Jean-Luc Mélenchon                 15,8       16,5
+               François Hollande                   6,1       6,2
+               Raphaël Glucksmann                  8,5       8,0
+               Gabriel Attal                       7,0       6,8
+               Édouard Philippe                   10,5       10,3
+               Bruno Retailleau                    4,9       5,5
+               David Lisnard                      15,5       13,0
+               Marine Le Pen                      28,4       29,0
+               Éric Zemmour                        3,2       4,7
+        Ifop pour Valeurs Actuelles                                      10
+        Le regard des Français sur la notion de transmission  Décembre 2026
+
+--- page 12 ---
+
+Brut     Redressé
+               La transmission des savoirs fondamentaux à
+               l’école
+               Jean-Luc Mélenchon                 16,1       16,5
+               François Hollande                   5,9       5,9
+               Raphaël Glucksmann                 10,5       10,5
+               Gabriel Attal                       9,3       8,9
+               Édouard Philippe                    7,7       8,2
+               Bruno Retailleau                    5,1       5,9
+               David Lisnard                      13,4       10,7
+               Marine Le Pen                      28,3       28,8
+               Éric Zemmour                        3,6       4,7
+               La transmission des règles de vie, du respect et
+               de l’autorité aux jeunes générations
+               Jean-Luc Mélenchon                 15,3       16,3
+               François Hollande                   6,1       5,7
+               Raphaël Glucksmann                  7,9       7,0
+               Gabriel Attal                       6,8       7,0
+               Édouard Philippe                    8,6       8,5
+               Bruno Retailleau                    6,6       7,3
+               David Lisnard                      13,9       11,5
+               Marine Le Pen                      31,1       31,2
+               Éric Zemmour                        3,7       5,4
+               La transmission des traditions et des coutumes
+               familiales entre les générations
+               Jean-Luc Mélenchon                 14,9       16,0
+               François Hollande                   6,7       7,2
+               Raphaël Glucksmann                  8,5       7,7
+               Gabriel Attal                       6,3       6,7
+               Édouard Philippe                    9,9       9,2
+               Bruno Retailleau                    5,7       5,8
+               David Lisnard                      12,9       10,5
+               Marine Le Pen                      30,9       31,2
+               Éric Zemmour                        4,3       5,8
+               La transmission du patrimoine culturel et
+               historique français
+               Jean-Luc Mélenchon                 14,9       15,7
+               François Hollande                   7,7       7,5
+               Raphaël Glucksmann                  9,5       8,4
+               Gabriel Attal                       6,7       7,2
+               Édouard Philippe                    9,5       9,5
+               Bruno Retailleau                    4,5       4,4
+               David Lisnard                      12,3       10,0
+               Marine Le Pen                      30,3       30,8
+               Éric Zemmour                        4,7       6,5
+
+        Ifop pour Valeurs Actuelles                                      11
+        Le regard des Français sur la notion de transmission  Décembre 2026
+
+--- page 13 ---
+
+L'adhésion   à différentes  mesures    concernant   l'école
+
+        Question : Vous personnellement, êtes-vous favorable ou pas favorable à
+                   chacune des mesures suivantes concernant l'école ?
+
+                   (1500 répondants)
+
+                                                  Brut     Redressé
+               L'affectation des élèves exclus à plusieurs
+               reprises de leur établissement dans des
+               internats disciplinaires publics, sur décision du
+               rectorat
+               Tout à fait favorable              36,9       37,8
+               Plutôt favorable                   43,1       43,0
+               Plutôt pas favorable               13,3       12,8
+               Pas du tout favorable               6,7       6,4
+               Le recrutement des nouveaux enseignants
+               comme contractuels, toujours par concours
+               national, et non plus comme fonctionnaires (les
+               enseignants déjà en poste pourraient choisir
+               entre leur statut actuel et un contrat)
+               Tout à fait favorable              26,4       25,5
+               Plutôt favorable                   48,4       48,6
+               Plutôt pas favorable               16,5       16,6
+               Pas du tout favorable               8,7       9,3
+               La suppression de la carte scolaire : les parents
+               pourraient inscrire leur enfant dans
+               l'établissement public de leur choix, quel que
+               soit leur lieu de domicile
+               Tout à fait favorable              26,3       25,3
+               Plutôt favorable                   43,5       45,0
+               Plutôt pas favorable               22,4       22,4
+               Pas du tout favorable               7,8       7,2
+               La création d'un « chèque éducation » : chaque
+               élève recevrait le même financement public, que
+               sa famille choisisse un établissement public ou
+               un établissement privé agréé par l'État
+               Tout à fait favorable              23,3       23,6
+               Plutôt favorable                   42,3       42,5
+               Plutôt pas favorable               21,0       20,3
+               Pas du tout favorable              13,4       13,6
+               La formation de tous les élèves à l'utilisation de
+               l'intelligence artificielle
+               Tout à fait favorable              20,3       19,3
+               Plutôt favorable                   45,0       41,4
+               Plutôt pas favorable               23,1       24,8
+               Pas du tout favorable              11,6       14,4
+
+        Ifop pour Valeurs Actuelles                                      12
+        Le regard des Français sur la notion de transmission  Décembre 2026
